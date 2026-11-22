@@ -1,6 +1,6 @@
 # events
 
-A list of upcoming business events around Bandung, and Jakarta when worth the trip,
+A list of upcoming business events in Bandung and Jakarta,
 for one goal: **meeting more people who could become clients** for custom business
 software.
 
@@ -33,9 +33,9 @@ revenue?), and a pitch only if there's real pain.
 
 In Claude Code, from this folder, say **"find event"** (or "cari event").
 
-1. The `find-event` skill (`.claude/skills/find-event/`) runs four `event-scanner`
+1. The `find-event` skill (`.claude/skills/find-event/`) runs two `event-scanner`
    subagents in parallel (`.claude/agents/event-scanner.md`), one per location:
-   Bandung, Jabodetabek, other West Java, online. Each searches the web, checks
+   Bandung and Jakarta. Each searches the web, checks
    every event on organizer and ticket pages, scores it for client potential, and
    writes networking prep. `scripts/merge_scans.py` merges them into
    `scans/<date>/events.json`.

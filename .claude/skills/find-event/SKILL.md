@@ -1,6 +1,6 @@
 ---
 name: find-event
-description: Find the nearest worthwhile business events (UMKM/SME, export-import, manufacturing, property/finance/franchise) around Bandung — and Jakarta/Jabodetabek when worth the trip — where a software engineer can meet business owners and land clients. Runs the scan in a separate event-scanner subagent, writes networking prep, keeps a log, publishes events to GitHub Pages, and runs post-event debriefs that re-weight future rankings. Use when the user says "find event", "cari event", "what events are coming up", "debrief", or "mark event as going/attended".
+description: Find the nearest worthwhile business events (UMKM/SME, export-import, manufacturing, property/finance/franchise, operations/supply chain, business training, business communities) in Bandung and Jakarta only where a software engineer can meet business owners and land clients. Runs the scan in a separate event-scanner subagent, writes networking prep, keeps a log, publishes events to GitHub Pages, and runs post-event debriefs that re-weight future rankings. Use when the user says "find event", "cari event", "what events are coming up", "debrief", or "mark event as going/attended".
 ---
 
 # Find Event: finding clients at business events
@@ -13,8 +13,10 @@ not tech events, to meet business owners and domain experts in rooms where an en
 is rare and memorable. Every scan, score and prep note serves that one goal.
 
 **Who counts as a potential client:**
-- **Buyers:** owners, founders, directors and managers of businesses that could pay
-  for custom software (UMKM/SME, exporters/importers, factories, property, franchise).
+- **Buyers:** **owners first**: founders, owners and directors of UMKM/SMEs,
+  exporters/importers, factories, property and franchise businesses, who can decide on
+  the spot. Managers at mid/large companies (ops, supply chain, finance, HR,
+  procurement) are secondary: harder to win as an unknown, but still welcome.
 - **Referrers:** people who can introduce the user to buyers: association and
   community heads (HIPMI, KADIN, TDA, IWAPI, API), business consultants and coaches,
   bank relationship managers, and government program officers (Dinas KUKM, Kemendag, BI).
@@ -57,17 +59,23 @@ Work from `F:\Personal\event`. Read first:
 
 **Every run spawns a separate `event-scanner` subagent for each location, all in
 parallel**, so each region gets a full search and their pages stay out of this
-conversation. Send all four Agent calls in **one message**, with
+conversation. **Only two regions: Bandung and Jakarta.** No other West Java, no online
+events (user's rule, 2026-11-22). Send both Agent calls in **one message**, with
 `subagent_type: "event-scanner"` and `run_in_background: true`:
 
 | Region | Covers | Output |
 |---|---|---|
 | `bandung` | Bandung, Cimahi, Kab. Bandung, Bandung Barat, Sumedang/Jatinangor | `scans/<today>/bandung.json` |
-| `jabodetabek` | Jakarta, Bogor, Depok, Tangerang, Bekasi | `scans/<today>/jabodetabek.json` |
-| `jabar` | Other West Java: major expos and business matching only | `scans/<today>/jabar.json` |
-| `online` | Online events, only when clearly useful | `scans/<today>/online.json` |
+| `jabodetabek` | **DKI Jakarta only** (JIExpo, JIS, JCC, Smesco, Balai Kartini…), same priority as Bandung. Key kept for old scans | `scans/<today>/jabodetabek.json` |
 
-If the user named another home base, center the four regions on it. If they asked
+Event types in scope (category in brackets): UMKM/SME (`umkm`), export/import
+(`export`), manufacturing (`manufacturing`), property/finance/franchise (`property`),
+operations/supply chain/logistics incl. Lean/Six Sigma/ISO/K3/procurement/HR training
+(`ops`), business training for owners and managers, e.g. leadership, finance/tax/legal,
+AI for business (`training`), and open business-community gatherings such as TDA kopdar
+(`community`). Never tech or developer events.
+
+If the user named another home base, center the regions on it. If they asked
 for only one region, spawn only that one. Give **each** scanner in its prompt:
 
 - **its region** (search only that one) and its output path
@@ -79,7 +87,7 @@ for only one region, spawn only that one. Give **each** scanner in its prompt:
 - the full text of `data/profile.md`, which the prep needs
 - any event the user asked prep for
 
-While they run, tell the user in one line that four scanners are running. Wait for
+While they run, tell the user in one line that the scanners are running. Wait for
 **all** completion notifications rather than polling, then merge:
 
 ```bash
@@ -111,7 +119,8 @@ English; event names stay in their original language.
 3. Count of the rest by region, plus any unverified ones
 4. Links to the viewer (local `scans/viewer.html`) and the public site
    (https://nandazman.github.io/events/)
-5. Ask: *"Which are you going to? Want prep for any of the others?"*
+5. The user aims for **1–2 events a month**: name the 1–2 you'd pick and why.
+6. Ask: *"Which are you going to? Want prep for any of the others?"*
 
 ### 4. Log, build, publish
 

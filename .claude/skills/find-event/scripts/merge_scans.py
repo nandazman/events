@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-REGIONS = ["bandung", "jabodetabek", "jabar", "online"]
+REGIONS = ["bandung", "jabodetabek"]  # user: Bandung + Jakarta only
 
 
 def main():

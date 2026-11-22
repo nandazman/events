@@ -20,7 +20,7 @@ The viewer (`assets/viewer.template.html`) reads exactly these keys. Unknown →
       "worth_reason": "",               // shown when worth = "no"
       "region": "bandung",              // "bandung" | "jabodetabek" | "jabar" | "online"
       "city": "Bandung",
-      "category": "umkm",               // "umkm" | "export" | "manufacturing" | "property"
+      "category": "umkm",               // "umkm" | "export" | "manufacturing" | "property" | "ops" | "training" | "community"
       "format": "Expo",                 // expo / seminar / workshop / business matching / bazaar / coaching cohort ...
       "description": "1–3 sentences",
       "start": "2026-11-22",            // ISO date
@@ -38,7 +38,7 @@ The viewer (`assets/viewer.template.html`) reads exactly these keys. Unknown →
       "crowd": "Expected size and who actually attends",
       "speakers": "Notable speakers or exhibitor count",
       "price": "Free (register) / Rp 150.000 regular, Rp 100.000 early bird",
-      "price_flag": false,              // true when > Rp 500k
+      "price_flag": false,              // true when > Rp 250k (still shown; user decides)
       "access": "open",                 // "open" = anyone can register | "apply" = anyone can apply, organizer selects
       "access_note": "",                // for "apply": who qualifies, how to apply, selection deadline
       "book_url": "https://...",        // registration / ticket page
