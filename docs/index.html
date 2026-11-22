@@ -425,9 +425,11 @@ main { padding-top:22px; padding-bottom:64px; }
   var REGION = { bandung:"Bandung", jabodetabek:"Jakarta area", jabar:"West Java", online:"Online" };
   var REGION_ORDER = ["bandung", "jabodetabek", "jabar", "online"];
   var CATS = { umkm:"UMKM / SME", export:"Export / import", manufacturing:"Manufacturing", property:"Property & finance", ops:"Ops & supply chain", training:"Training & self-improvement", community:"Communities" };
+  var SCANNERS = { claude:"Claude", "qwen4-max":"Qwen4 Max", "kimi-k3.1-pro":"Kimi K3.1 Pro", "glm-5.3":"GLM 5.3" };
+  function foundBy(e, m) { return e.scanned_with === m || (e.also_found_by || []).indexOf(m) >= 0; }
   var STATUS_LBL = { going:"Going", attended:"Attended", skipped:"Skipped" };
 
-  var state = { run:0, view:"events", region:"all", cat:"all", price:"all", worth:false, q:"", order:"date", open:{}, first:true };
+  var state = { run:0, view:"events", region:"all", cat:"all", price:"all", scanner:"all", worth:false, q:"", order:"date", open:{}, first:true };
 
   /* ---------- helpers ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -526,6 +528,7 @@ main { padding-top:22px; padding-bottom:64px; }
   function matches(e) {
     if (state.region !== "all" && e.region !== state.region) return false;
     if (state.cat !== "all" && e.category !== state.cat) return false;
+    if (state.scanner !== "all" && !foundBy(e, state.scanner)) return false;
     if (state.price !== "all") {
       var b = priceBand(e) || "unknown";
       if (state.price === "budget" ? (b !== "free" && b !== "budget") : b !== state.price) return false;
@@ -703,6 +706,7 @@ main { padding-top:22px; padding-bottom:64px; }
     var all = r.events || [], shown = all.filter(matches);
     var regs = REGION_ORDER.filter(function (k) { return all.some(function (e) { return e.region === k; }); });
     var cats = Object.keys(CATS).filter(function (k) { return all.some(function (e) { return e.category === k; }); });
+    var scanners = Object.keys(SCANNERS).filter(function (k) { return all.some(function (e) { return foundBy(e, k); }); });
     var from = parse(r.window && r.window.from), to = parse(r.window && r.window.to);
 
     var h = '<div class="edition' + (state.first ? " enter" : "") + '"><p class="ed-line">Scan of ' + esc(fmt(parse(r.date)) || r.date) + " <span class=\"sep\" aria-hidden=\"true\">·</span> " +
@@ -714,6 +718,7 @@ main { padding-top:22px; padding-bottom:64px; }
       seg("Region", [["all", "All places"]].concat(regs.map(function (k) { return [k, REGION[k]]; })), state.region) +
       seg("Cat", [["all", "All categories"]].concat(cats.map(function (k) { return [k, CATS[k]]; })), state.cat) +
       seg("Price", [["all", "Any price"], ["free", "Free"], ["budget", "Up to Rp250k"], ["over", "Over Rp250k"], ["unknown", "Price not stated"]], state.price) +
+      seg("Scanner", [["all", "All scanners"]].concat(scanners.map(function (k) { return [k, SCANNERS[k]]; })), state.scanner) +
       '<div class="ctl-row"><button class="toggle" aria-pressed="' + state.worth + '" data-worth="1"><span class="sw" aria-hidden="true"></span>Worth going only</button>' +
       seg("Order", [["date", "By date"], ["score", "By score"]], state.order) +
       '<input type="search" id="q" placeholder="Search events" aria-label="Search events" value="' + esc(state.q) + '">' +
@@ -821,6 +826,7 @@ main { padding-top:22px; padding-bottom:64px; }
       if (d.region) { state.region = d.region; renderEvents(); }
       else if (d.cat) { state.cat = d.cat; renderEvents(); }
       else if (d.price) { state.price = d.price; renderEvents(); }
+      else if (d.scanner) { state.scanner = d.scanner; renderEvents(); }
       else if (d.order) { state.order = d.order; renderEvents(); }
       else if (d.worth) { state.worth = !state.worth; renderEvents(); }
       else if (d.toggle) { toggle(d.toggle); }
