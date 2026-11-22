@@ -424,10 +424,10 @@ main { padding-top:22px; padding-bottom:64px; }
 
   var REGION = { bandung:"Bandung", jabodetabek:"Jakarta area", jabar:"West Java", online:"Online" };
   var REGION_ORDER = ["bandung", "jabodetabek", "jabar", "online"];
-  var CATS = { umkm:"UMKM / SME", export:"Export / import", manufacturing:"Manufacturing", property:"Property & finance", ops:"Ops & supply chain", training:"Business training", community:"Communities" };
+  var CATS = { umkm:"UMKM / SME", export:"Export / import", manufacturing:"Manufacturing", property:"Property & finance", ops:"Ops & supply chain", training:"Training & self-improvement", community:"Communities" };
   var STATUS_LBL = { going:"Going", attended:"Attended", skipped:"Skipped" };
 
-  var state = { run:0, view:"events", region:"all", cat:"all", worth:false, q:"", order:"date", open:{}, first:true };
+  var state = { run:0, view:"events", region:"all", cat:"all", price:"all", worth:false, q:"", order:"date", open:{}, first:true };
 
   /* ---------- helpers ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -443,6 +443,20 @@ main { padding-top:22px; padding-bottom:64px; }
   function shortName(n) { return String(n || "").split(/\s\(|\s[–—-]\s/)[0]; }
   function subName(n) { var m = /\(([^)]+)\)/.exec(n || ""); return m ? m[1] : ""; }
   function shortPrice(p) { if (!p || /^not stated/i.test(p)) return ""; var s = p.split(/\s\(/)[0]; return s.length > 34 ? s.slice(0, 32) + "…" : s; }
+  /* Price band for the filter: "free", "budget" (<= Rp250k, the user's budget), "over", or "" when unknown. */
+  function priceBand(e) {
+    var p = String(e.price || "");
+    if (/^\s*(free|gratis)(?![a-z])/i.test(p)) return "free";
+    var m = p.match(/Rp\s*([\d.,]+)\s*(jt|juta|rb|ribu|k)?/i);
+    if (m) {
+      var n = parseFloat(m[1].replace(/\.(?=\d{3}(?!\d))/g, "").replace(",", "."));
+      var u = (m[2] || "").toLowerCase();
+      if (u === "jt" || u === "juta") n *= 1e6; else if (u === "rb" || u === "ribu" || u === "k") n *= 1e3;
+      if (n === 0) return "free";
+      return n <= 250000 ? "budget" : "over";
+    }
+    return e.price_flag ? "over" : "";
+  }
   function scoreWord(n) { return n >= 70 ? "Strong" : n >= 55 ? "Good" : n >= 45 ? "Fair" : "Weak"; }
   function scoreTier(n) { return n >= 70 ? "hi" : n >= 55 ? "mid" : "lo"; }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (_) { return null; } }
@@ -512,6 +526,10 @@ main { padding-top:22px; padding-bottom:64px; }
   function matches(e) {
     if (state.region !== "all" && e.region !== state.region) return false;
     if (state.cat !== "all" && e.category !== state.cat) return false;
+    if (state.price !== "all") {
+      var b = priceBand(e) || "unknown";
+      if (state.price === "budget" ? (b !== "free" && b !== "budget") : b !== state.price) return false;
+    }
     if (state.worth && !worthGoing(e)) return false;
     if (state.q) {
       var hay = [e.name, e.organizer, e.audience, e.city, e.venue, e.description, e.format, e.crowd].join(" ").toLowerCase();
@@ -693,7 +711,8 @@ main { padding-top:22px; padding-bottom:64px; }
 
     h += '<div class="controls" role="group" aria-label="Filters">' +
       seg("Region", [["all", "All places"]].concat(regs.map(function (k) { return [k, REGION[k]]; })), state.region) +
-      seg("Cat", [["all", "All sectors"]].concat(cats.map(function (k) { return [k, CATS[k]]; })), state.cat) +
+      seg("Cat", [["all", "All categories"]].concat(cats.map(function (k) { return [k, CATS[k]]; })), state.cat) +
+      seg("Price", [["all", "Any price"], ["free", "Free"], ["budget", "Up to Rp250k"], ["over", "Over Rp250k"], ["unknown", "Price not stated"]], state.price) +
       '<div class="ctl-row"><button class="toggle" aria-pressed="' + state.worth + '" data-worth="1"><span class="sw" aria-hidden="true"></span>Worth going only</button>' +
       seg("Order", [["date", "By date"], ["score", "By score"]], state.order) +
       '<input type="search" id="q" placeholder="Search events" aria-label="Search events" value="' + esc(state.q) + '">' +
@@ -800,6 +819,7 @@ main { padding-top:22px; padding-bottom:64px; }
       var d = t.dataset;
       if (d.region) { state.region = d.region; renderEvents(); }
       else if (d.cat) { state.cat = d.cat; renderEvents(); }
+      else if (d.price) { state.price = d.price; renderEvents(); }
       else if (d.order) { state.order = d.order; renderEvents(); }
       else if (d.worth) { state.worth = !state.worth; renderEvents(); }
       else if (d.toggle) { toggle(d.toggle); }
