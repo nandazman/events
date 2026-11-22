@@ -74,7 +74,8 @@
         "follow_up": "Minta nomor WhatsApp. Dalam 24 jam kirim pesan yang menyebut masalah spesifik mereka (misalnya selisih stok atau update harga ke reseller), lalu tawarkan ngobrol gratis 15 menit untuk melihat alur kerja mereka sekarang."
       },
       "access": "open",
-      "access_note": "Trade visitor pre-registration online (free to register)."
+      "access_note": "Trade visitor pre-registration online (free to register).",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-11-kickfest-bdg",
@@ -150,7 +151,8 @@
         "one_liner": "Saya software engineer di Bandung, bikin aplikasi kasir dan stok buat toko, contohnya Nota Toko yang dipakai toko bahan kue dan plastik buat kasir sama nota. Saya juga bikin otomatisasi WhatsApp buat broadcast dan follow-up pelanggan.",
         "solution": "Satu aplikasi stok + kasir sederhana yang dipakai di booth, gudang, dan untuk catat konsinyasi, plus broadcast WhatsApp otomatis ke pembeli lama setiap ada drop baru.",
         "follow_up": "Minta nomor WhatsApp di booth. Dalam 24 jam kirim pesan yang menyebut brand dan masalah spesifiknya (misal: 'rekap stok konsinyasi manual'), lalu tawarkan lihat gratis 15 menit ke cara mereka catat stok sekarang."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-02-manufacturing-indonesia-jkt",
@@ -218,7 +220,8 @@
         "follow_up": "Minta nomor WhatsApp. Dalam 24 jam kirim pesan yang mengingatkan obrolan soal masalah mereka (misalnya quotation yang lama atau stok yang tidak cocok), lalu tawarkan ngobrol gratis 15 menit untuk melihat alur kerja mereka sekarang."
       },
       "access": "open",
-      "access_note": "Professional/trade visitor registration online."
+      "access_note": "Professional/trade visitor registration online.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-17-aplf-asean-jkt",
@@ -286,7 +289,8 @@
         "one_liner": "Saya engineer dari Bandung yang bikin aplikasi bisnis custom: kasir dan nota, stok, invoice. Salah satunya dipakai toko bahan kue dan plastik untuk nota dan stok harian. Saya juga bikin katalog web yang cepat untuk buyer ekspor.",
         "solution": "A simple stock-by-lot and costing app (web, works on a phone in the warehouse), plus a fast English product catalog for export buyers.",
         "follow_up": "Ask for their WhatsApp number. Within 24h, message them recalling their specific problem (for example 'selisih stok kulit per lot'). Offer a free 15-minute look at how they track it today, by call or at the factory if it is in Bandung."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-25-indobuildtech-jkt",
@@ -354,7 +358,8 @@
         "follow_up": "Minta nomor WhatsApp. Dalam 24 jam kirim pesan soal masalah leads atau penawaran yang mereka ceritakan, lalu tawarkan ngobrol gratis 15 menit untuk melihat alur kerja mereka sekarang."
       },
       "access": "open",
-      "access_note": "Open online registration; trade and public visitors."
+      "access_note": "Open online registration; trade and public visitors.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-25-intex-jkt",
@@ -399,7 +404,8 @@
       "verified": true,
       "verified_note": "Dates 25–28 Nov 2026, JIExpo Kemayoran and organizer confirmed on intexexpo.com. Hall (C3 per one aggregator), hours, price and exhibitor count not confirmed. Instagram not checked.",
       "access": "open",
-      "access_note": "Trade visitor registration online."
+      "access_note": "Trade visitor registration online.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-25-china-homelife-indonesia-jkt",
@@ -467,7 +473,8 @@
         "one_liner": "Saya bikin aplikasi kasir, stok dan invoice custom untuk toko dan distributor, plus otomatisasi WhatsApp: pengingat dan broadcast terjadwal ke pelanggan. Contohnya Nota Toko untuk toko bahan kue dan plastik.",
         "solution": "A shared stock + order app with an online catalog for resellers and scheduled WhatsApp messages for new-arrival and restock alerts.",
         "follow_up": "Ask for their WhatsApp number. Within 24h, message them about the exact problem they named (for example 'stok gudang vs toko beda'). Offer a free 15-minute look at their current spreadsheet or flow."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-10-pertamina-smexpo-jkt",
@@ -512,7 +519,8 @@
       "verified": false,
       "verified_note": "Dates and venue confirmed by 11 Nov 2026 news reports (RMOL, journalarta). No official Pertamina event page found. Hours, entry price and contact not confirmed. Instagram not checked.",
       "access": "open",
-      "access_note": "Public exhibition; ends 15 Nov."
+      "access_note": "Public exhibition; ends 15 Nov.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-13-pekan-kebudayaan-bdg",
@@ -576,7 +584,8 @@
         "one_liner": "Saya bikin aplikasi kasir dan nota sederhana buat UMKM, misalnya Nota Toko yang dipakai toko bahan kue di Bandung, plus bantu otomatisasi WhatsApp supaya pelanggan lama nggak hilang.",
         "solution": "Kasir dan nota di HP yang sekaligus menyimpan kontak pembeli, ditambah pesan WhatsApp terjadwal untuk promo dan pengingat pesan ulang.",
         "follow_up": "Minta nomor WhatsApp, lalu dalam 24 jam kirim pesan yang menyebut produknya dan masalah yang dia ceritakan. Tawarkan lihat gratis 15 menit ke cara catat penjualan atau order mereka sekarang."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-04-jakarta-coffee-week-tng",
@@ -648,7 +657,8 @@
         "one_liner": "Saya bikin aplikasi kasir dan nota custom untuk toko, misalnya Nota Toko untuk toko bahan kue dan plastik, dan otomatisasi WhatsApp terjadwal untuk pengingat dan promo ke pelanggan.",
         "solution": "A light POS with stock deduction per recipe, a wholesale order and invoice page, and scheduled WhatsApp messages to regulars.",
         "follow_up": "Ask for their WhatsApp number (or their Instagram, then WA). Within 24h, message them about the pain they mentioned (for example 'stok susu sering habis'). Offer a free 15-minute look; if they're in Bandung, offer to visit."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-12-ks-fun-run-umkm-fest-bdg",
@@ -712,7 +722,8 @@
         "one_liner": "Saya engineer di Bandung yang bikin aplikasi kasir, nota dan pembukuan sederhana untuk UMKM, contohnya Nota Toko dan aplikasi invoice/keuangan, supaya catatan usaha rapi dan gampang dilaporkan.",
         "solution": "Pembukuan + nota digital sederhana yang bisa langsung diekspor jadi laporan rapi untuk bank, plus WhatsApp otomatis untuk pelanggan tetap.",
         "follow_up": "Ambil nomor WhatsApp (juga dari staf BPR sebagai referrer). Dalam 24 jam kirim pesan yang menyebut masalah yang dia ceritakan, tawarkan lihat gratis 15 menit."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-25-indonesia-supply-chain-tng",
@@ -758,7 +769,8 @@
       "why": "Ops and logistics managers at manufacturers and distributors, who are referrers for internal tools. Weak for SME owners.",
       "verified": false,
       "verified_note": "Dates and venue confirmed on indosupplychain.com. Visitor price not stated (one aggregator says free entry). Hours from an aggregator only. The registration page did not render in the headless browser.",
-      "prep": {}
+      "prep": {},
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-17-umkm-go-ekspor-webinar-online",
@@ -830,7 +842,8 @@
         "one_liner": "Saya engineer software di Bandung. Saya bikinkan katalog/website ekspor yang cepat dan muncul di Google (di Rumah123 saya kecilkan halaman dari 2MB ke 200-an KB), plus aplikasi nota dan invoice sederhana seperti yang saya buat untuk toko bahan kue.",
         "solution": "A lightweight English product catalog site with an inquiry form and WhatsApp follow-up reminders, plus a simple quote/proforma-invoice app.",
         "follow_up": "Ask for their WhatsApp in the chat or a DM. Within 24h, message them with the problem they described (e.g. 'katalog belum ada' or 'invoice masih manual') and offer a free 15-minute look at their current catalog or invoicing flow."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-12-expo-clean-laundry-tng",
@@ -876,7 +889,8 @@
       "why": "Laundry owners need order tracking, nota, WhatsApp 'cucian sudah siap' notifications and branch reporting, which fits Nota Toko and WA Scheduler exactly.",
       "verified": true,
       "verified_note": "Dates, hours and venue confirmed on expo-clean.com and the ICE BSD listing. Visitor price not stated.",
-      "prep": {}
+      "prep": {},
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-propvaganza-central-park-jkt",
@@ -921,7 +935,8 @@
       "verified": false,
       "verified_note": "Only the month (December 2026) comes from a May 2026 news article. rumah123.com/events shows only the 2025 Central Park edition (2–7 Dec 2025) and '2027 coming soon'. 2026 dates are unconfirmed and may fall outside the window.",
       "access": "open",
-      "access_note": "Free public property expo."
+      "access_note": "Free public property expo.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-27-imbex-jkt",
@@ -963,7 +978,8 @@
       "why": "Small baby-product brands sell online and offline and could use catalog, stock and WhatsApp tools, but this is a weak room for conversations.",
       "verified": false,
       "verified_note": "Dates (27–29 Nov) and venue are from aggregator listings only. Listings disagree on venue (JICC vs JCC) and organizer (Reed Panorama / RX). No official 2026 page found.",
-      "prep": {}
+      "prep": {},
+      "scanned_with": "claude"
     }
   ]
 }

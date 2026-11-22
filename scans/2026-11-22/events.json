@@ -5,9 +5,793 @@
     "from": "2026-11-22",
     "to": "2026-12-22"
   },
-  "sources": "bandung: WebSearch ~55 queries (standard + extended) · ~30 pages read (infobdg, jabarprov, Spectra, GIP, loket via headless browser) · jabodetabek: WebSearch ~55 queries · ~25 pages read (WebFetch + gstack headless browse for Instagram)",
-  "note": "bandung: Thin month for open business events in Bandung Raya: no UMKM expo, business matching, HIPMI/TDA/KADIN open forum or export coaching found for 22 Nov-22 Dec. Two picks (Bandung Fair, Weekend For Love) end TODAY. The rest are expensive commercial public trainings (small classes of company managers). · jabodetabek: Scope narrowed mid-scan to DKI Jakarta only (NICE PIK 2, ICE BSD, Bogor, Depok, Bekasi dropped). The late Nov-Dec 2026 Jakarta calendar is thin: the big JIExpo shows (INTEX, Manufacturing Indonesia, China Homelife, IMBEX) are already logged.",
+  "sources": "bandung/glm-5.3: Bing/Bing News 20+ kueri (ID+EN) · infobdg.com kalender event (3 halaman + 4 subkategori + 3 artikel) · detikEvent & jadwal.events sweep · prideindustri.web.id · detikJabar · Pikiran Rakyat · TCC & venue cek · 30+ halaman dibaca · bandung/kimi-k3.1-pro: WebFetch 40+ searches across all seven categories · 60+ organizer/ticket/listing pages read (DuckDuckGo via Jina, infobdg, PRIDE, LYNK, Training Center, Expertindo, GIP, SQN, Mitra Solusi) · bandung/qwen4-max: Bing web + Bing News 12 queries; 24 pages read: infobdg.com (event/seminar/pameran), prideindustri.web.id, spectracentre.com (jadwal Bandung + detail Incoterms), infoagendabimtek.com, tangandiatas.com (events pages 1-6 + daerah Bandung), tribunjabar, eventbrite, loket · bandung/claude: WebSearch ~55 queries (standard + extended) · ~30 pages read (infobdg, jabarprov, Spectra, GIP, loket via headless browser) · jabodetabek/glm-5.3: Bing web + Bing News ~30 queries (ID/EN) · 16 pages read (Antara, Garuda TV, Bisnis.com, eventguide.id, store.kontan.co.id, manufacturingindonesia.com, jadwal.events, event.detik.com, event.kompas.com, infoagendabimtek.com) · jabodetabek/kimi-k3.1-pro: ~90 direct organizer, ticket, venue and listing page fetches via WebFetch: Eventbrite filtered listings, Meorient, INBC, GIPA, TDA, PQM, Supply Chain Indonesia, DJPEN/LPEI, JIExpo/JCC and others · jabodetabek/qwen4-max: webfetch ~45 halaman: kalender ICS JIExpo + halaman event, situs organizer Meorient (expobde/defuexpo/aesmexpo/abcmexpo/homelifexpo) + Eventbrite, Kontan Academy + Kontan Store, portal registrasi PPM Manajemen, Eventbrite Jakarta, Balai Kartini. Bing/DuckDuckGo/Google/Ecosia/Mojeek sebagian besar terblokir atau degraded; loket/JCC/Smesco/TDA/IWAPI JS-only atau unreachable. · jabodetabek/claude: WebSearch ~55 queries · ~25 pages read (WebFetch + gstack headless browse for Instagram)",
+  "note": "bandung/glm-5.3: Mode coverage (Claude sudah scan pagi ini). Bulan tipis: event bisnis Bandung untuk Desember belum diumumkan online per 22 Nov. Setelah skip 37 id ter-log dan buang event yang sudah lewat/teknik/konsumen murni, hanya 3 kandidat baru ditemukan (2 layak prioritas). Sumber gagal: DuckDuckGo/Ecosia/Mojeek/Brave/Google (transport error/403), Instagram (login wall), loket.com & goers (JS-only), promobdg (down), TCC what's-on (stale 2020). Roeang Kita UMKM Fest & FinExpo OJK ternyata sudah lewat (Okt–Nov awal). · bandung/kimi-k3.1-pro: 12 new candidates; all logged ids skipped. PRIDE is the strongest open networking event. Commercial classes dominate; Manajer SDM and Industrial Relation Manager are Almost Running. SkillBridge fee is unconfirmed. Kelas Ekspor and Bandung Toys Art Market were dropped because tickets are sold out. · bandung/qwen4-max: Coverage mode: Claude already scanned Bandung today; these are NEW finds. Bulan ini tipis: temuan utama festival IKM gratis Pride Industri (27-29 Nov) dan kopdar TDA hari ini; sisanya kelas publik Spectra Centre (Rp8-9jt, jauh di atas budget) dan bimtek MMD. HIPMI Jabar leadership (9 Nov) dan Misi Dagang Jatim-Jabar (18-19 Nov) sudah lewat; tidak ada property/franchise expo Bandung dalam window. · bandung/claude: Thin month for open business events in Bandung Raya: no UMKM expo, business matching, HIPMI/TDA/KADIN open forum or export coaching found for 22 Nov-22 Dec. Two picks (Bandung Fair, Weekend For Love) end TODAY. The rest are expensive commercial public trainings (small classes of company managers). · jabodetabek/glm-5.3: Coverage mode: all 39 logged ids skipped; Jakarta December calendar beyond the logged expos is thin. Blocked/unreachable: duckduckgo.com, mojeek.com, jakarta.bisnis.com (403), pelaikartini.aei.co.id, jakartacc.com, smesco.go.id, aftech.or.id; loket.com/goers.co/jktgo render JS-only. IFBC 2026 ran 6-8 Nov at ICE BSD (Tangerang, out of scope). Co-located shows Machine Tool/Industrial Automation/Fastener/Paint & Coatings share one registration with logged Manufacturing Indonesia and are folded into the Production Logistics entry. · jabodetabek/kimi-k3.1-pro: Coverage scan: 12 new DKI-only candidates; all supplied logged ids skipped. Four Meorient expos share JIExpo on 25-28 Nov and three INBC summits share Hotel Bidakara, so treat each cluster as one trip, not separate travel. IE exact venue and the biogas start date need confirmation. Search engines and several government/venue sites were blocked or JS-only. · jabodetabek/qwen4-max: Coverage mode: melengkapi scan Claude hari ini (skip semua logged ids). Temuan baru: 4 expo klaster Meorient di JIExpo 25-28 Nov (BDE/DEFU/AES/ABC&MOM, Free, belum ter-log), 6 workshop Kontan Academy (25 Nov-17 Des), sertifikasi CPOf PPM (30 Nov-18 Des), masterclass IE Family Offices (23 Nov), Waste/WtE Summit (25-27 Nov), GIPA Global Connect (26 Nov), workshop digital marketing Erudite (berulang). Bulan ini tipis untuk event UMKM/komunitas terbuka di DKI Jakarta. Workshop Kontan & sertifikasi PPM jauh di atas budget Rp250rb (price_flag true). Beberapa event verified:false karena harga/venue persis belum dicantumkan. · jabodetabek/claude: Scope narrowed mid-scan to DKI Jakarta only (NICE PIK 2, ICE BSD, Bogor, Depok, Bekasi dropped). The late Nov-Dec 2026 Jakarta calendar is thin: the big JIExpo shows (INTEX, Manufacturing Indonesia, China Homelife, IMBEX) are already logged. · parent cleanup: 8 cross-model slug duplicates merged; ABC&MOM and Production Logistics dropped as duplicates of logged co-located shows.",
   "events": [
+    {
+      "id": "2026-11-27-pride-industri-bdg",
+      "name": "PRIDE Industri 2026 (Pergelaran Ragam Inovasi dan Eksistensi Industri)",
+      "score": 90,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "manufacturing",
+      "format": "IKM expo, business matching, booths and industry talks",
+      "description": "Disdagin Kota Bandung's three-day festival for small and medium industries (IKM), with 200+ fostered businesses across fashion, culinary and craft. Public expo, business matching, industry experience, seminar, fashion show and awards; the official site targets business owners, investors/buyers, universities and government stakeholders.",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "time": "Fri 27 Nov 13:30–21:00; Sat 28 Nov 10:00–21:00 WIB; Sun 29 Nov TBA",
+      "deadline": "",
+      "venue": "Atrium, Braga City Walk",
+      "address": "Jl. Braga No. 99–101, Braga, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40111",
+      "maps_url": "https://maps.google.com/?q=Braga+City+Walk+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "Dinas Perdagangan dan Perindustrian (Disdagin) Kota Bandung",
+      "organizer_url": "https://prideindustri.web.id/",
+      "co_organizers": "RRD Organizer, Braga City Walk, Akademi UMKM, bank bjb, Tactlink, Gajiya by JOOB, Perintis Berdaya",
+      "audience": "IKM owners and participants, business/investor buyers, universities, government and the general public",
+      "crowd": "200+ IKM binaan plus buyers, investors, Disdagin officers, business partners and public visitors",
+      "speakers": "Business Matching (Amanda Group); Industry Experience (Queen Craft, Studio AKS, Sepatu Custom, Makiik.kin, KEMILAU)",
+      "price": "Free entry to public exhibition and stage; competitions also free",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "All public exhibition and stage sessions are free without an entry ticket. Optional Visitor Umum and Visitor Booth forms are available; competitions are open to students and the general public.",
+      "book_url": "https://prideindustri.web.id/visitor-umum",
+      "contact": "rumahkemasan.disdaginbdg@gmail.com; Instagram @bdg.perdaganganindustri; TikTok @disdagin.bandung",
+      "links": [
+        {
+          "label": "Official PRIDE Industri 2026",
+          "url": "https://prideindustri.web.id/"
+        },
+        {
+          "label": "General visitor form",
+          "url": "https://prideindustri.web.id/visitor-umum"
+        },
+        {
+          "label": "Business visitor form",
+          "url": "https://prideindustri.web.id/visitor-booth"
+        },
+        {
+          "label": "infobdg event report",
+          "url": "https://www.infobdg.com/pride-industri-2026-braga-citywalk/"
+        }
+      ],
+      "why": "Best new room for meeting actual IKM owners and Disdagin/bank/UMKM-program referrers. Business matching and owner booths create natural conversations about stock, orders, packaging, production and sales admin without needing a sales pitch.",
+      "verified": true,
+      "verified_note": "Official 2026 PRIDE site confirms dates, venue, free public access, target audience and programme; visitor forms and infobdg corroborate. Sunday hours are still TBA.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "glm-5.3",
+        "qwen4-max"
+      ],
+      "prep": {
+        "who": "Owners of Bandung IKM in fashion, food and craft who manage production and booth sales themselves, plus Disdagin program staff and bank bjb/UMKM partners. Typical pains: stock across workshop/store/event, manual order recap, WhatsApp orders scattered, packaging/SKU tracking, no simple record of best-selling products or daily profit.",
+        "icebreakers": [
+          "Produknya produksi sendiri di Bandung? Yang paling laku di sini yang mana?",
+          "Kalau jualan di event begini, stok untuk booth sama stok di workshop dipisah atau digabung?",
+          "Saya lihat ada business matching—targetnya cari buyer baru atau partner distribusi?"
+        ],
+        "questions": {
+          "cost": [
+            "Penjualan dari booth, marketplace, dan WhatsApp sekarang direkapnya bagaimana? Siapa yang biasanya ngumpulin?",
+            "Stok bahan baku dan produk jadi pernah selisih saat opname? Biasanya berapa item atau nilai kerugian per bulan?",
+            "Dalam seminggu, berapa jam yang habis untuk bikin nota, cek pembayaran, dan rekap pesanan masuk?"
+          ],
+          "revenue": [
+            "Pembeli dari event seperti ini biasanya jadi pelanggan tetap nggak? Datanya disimpan dan di-follow up lewat apa?",
+            "Produk yang paling cepat habis biasanya dari mana: Instagram, reseller, marketplace, atau pembeli langsung?",
+            "Kalau mau masuk buyer atau toko baru, katalog dan harga grosirnya sekarang dikirim dalam bentuk apa?"
+          ]
+        },
+        "one_liner": "Saya bikin aplikasi kasir, nota, stok, dan katalog online sederhana untuk UMKM—salah satunya sudah dipakai toko bahan kue dan plastik untuk transaksi harian dan invoice.",
+        "solution": "Kalau rekap pesanan dan stoknya masih tersebar, kita bisa coba satu aplikasi kasir + stok untuk toko dan booth event, dengan pesan WhatsApp otomatis untuk follow-up pembeli lama.",
+        "follow_up": "Minta WhatsApp pemilik usaha atau petugas program. Dalam 24 jam kirim pesan yang menyebut masalah spesifik yang dia ceritakan (mis. selisih stok booth), lalu tawarkan review gratis 15 menit di tempatnya/online—bukan demo jualan."
+      }
+    },
+    {
+      "id": "2026-11-22-tda-kopdar-liwet-bdg",
+      "name": "Kopdar & Liwet Day TDA Bandung",
+      "score": 80,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "community",
+      "format": "Kopdar komunitas + makan liwet bersama",
+      "description": "Kopdar komunitas pengusaha Tangan Di Atas (TDA) Bandung yang digelar hari ini, 22 November 2026, dengan makan liwet bersama — networking santai antar owner UMKM lintas sektor.",
+      "start": "2026-11-22",
+      "end": "",
+      "time": "",
+      "deadline": "",
+      "venue": "Rumah Teh Nina",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung",
+      "organizer": "TDA (Tangan Di Atas) Bandung — Wilayah Jawa Barat 2",
+      "organizer_url": "https://www.tangandiatas.com/daerah/5",
+      "co_organizers": "",
+      "audience": "Member TDA Bandung (pengusaha UMKM); tamu/non-member umumnya bisa ikut kopdar — konfirmasi dulu ke pengurus",
+      "crowd": "",
+      "speakers": "",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Tercatat di listing event publik tangandiatas.com. Detail (jam, HTM, alamat lengkap, aturan tamu non-member) ada di TDA Passport yang butuh login member — konfirmasi ke pengurus TDA Bandung sebelum datang.",
+      "book_url": "https://passport.tangandiatas.com/event/EVT4500",
+      "contact": "Via https://www.tangandiatas.com/contact; Ketua Daerah TDA Bandung: Mujiono",
+      "links": [
+        {
+          "label": "Listing event resmi TDA",
+          "url": "https://www.tangandiatas.com/events"
+        },
+        {
+          "label": "Detail event (TDA Passport, perlu login)",
+          "url": "https://passport.tangandiatas.com/event/EVT4500"
+        }
+      ],
+      "why": "Kopdar owner UMKM paling cepat dan murah di Bandung, hari ini juga; makan liwet bersama menciptakan percakapan panjang yang natural; engineer sangat langka di ruangan ini.",
+      "verified": false,
+      "verified_note": "Nama, tanggal (22 Nov 2026), dan venue parsial ('Rumah teh Nina, Kopp…' — terpotong di listing) terkonfirmasi di listing resmi tangandiatas.com; jam, HTM, alamat lengkap, dan kebijakan non-member tidak terbaca karena detail di balik login member TDA Passport.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": [],
+      "prep": {
+        "who": "Member TDA Bandung — owner UMKM lintas sektor (kuliner, fashion, jasa, retail) yang datang untuk networking santai sambil makan liwet. Pain: omzet stuck, admin manual, susah dapat pelanggan baru, belum punya sistem.",
+        "icebreakers": [
+          "Bisnisnya di bidang apa, Kang/Teh? Sudah berapa lama jalan?",
+          "Kopdar begini biasanya dapat insight apa yang paling kepakai buat bisnis?",
+          "Lagi fokus gedein omzet atau beresin operasional dulu sekarang?"
+        ],
+        "questions": {
+          "cost": [
+            "Pencatatan order dan keuangan masih manual atau sudah ada sistem?",
+            "Berapa orang yang ngurus admin, dan berjam-jam per hari?",
+            "Stok/opname masih cocok atau sering selisih?"
+          ],
+          "revenue": [
+            "Pelanggan baru paling banyak datang dari channel mana?",
+            "Ada database pelanggan buat di-follow up lagi, atau hilang begitu saja?",
+            "Kalau order via WA banyak, siapa yang balas — kewalahan tidak?"
+          ]
+        },
+        "one_liner": "Saya engineer yang bikin aplikasi bisnis buat UMKM — kasir/nota, stok, sampai WA otomatis; contohnya Nota Toko buat toko bahan kue & plastik di Bandung.",
+        "solution": "Kalau admin/order masih manual dan makan waktu, saya bisa bikin aplikasi sederhana yang memangkas itu, biasanya jadi dalam sekitar sebulan.",
+        "follow_up": "Tukeran WA di akhir kopdar; kirim pesan dalam 24 jam membahas pain spesifik mereka, tawarkan ngopi atau cek proses gratis 15 menit."
+      }
+    },
+    {
+      "id": "2026-11-25-building-decoration-expo-jkt",
+      "name": "Building & Decoration Expo Indonesia 2026",
+      "score": 79,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "property",
+      "format": "B2B trade expo",
+      "description": "B2B platform for building materials and furniture in Indonesia, organized by PT Meorient Exhibition International with separate 2026 visitor registration. Runs alongside other Meorient trade floors at JIExpo.",
+      "start": "2026-11-25",
+      "end": "2026-11-28",
+      "time": "10:00–17:00 (doors 09:30)",
+      "deadline": "",
+      "venue": "Jakarta International Expo (JIExpo) Kemayoran",
+      "address": "Jalan Benyamin Suaeb, Kemayoran, Jakarta Pusat 10720",
+      "maps_url": "https://maps.google.com/?q=Jakarta+International+Expo+Kemayoran",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "PT. MEORIENT EXHIBITION INTERNATIONAL",
+      "organizer_url": "https://www.eventbrite.hk/o/83176507233",
+      "co_organizers": "",
+      "audience": "B2B trade visitors for building materials and furniture; ages 18+",
+      "crowd": "Trade buyers and suppliers; exhibitor and visitor counts not stated on the fetched 2026 pages",
+      "speakers": "",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration through the organizer-managed Eventbrite page. Combine with the co-located shows; do not buy separate Bandung–Jakarta travel for each listed expo.",
+      "book_url": "https://www.eventbrite.hk/e/building-decoration-expo-indonesia-2026-tickets-1993889806084",
+      "contact": "Organizer contact button on Eventbrite",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.hk/e/building-decoration-expo-indonesia-2026-tickets-1993889806084"
+        },
+        {
+          "label": "PT Meorient organizer page",
+          "url": "https://www.eventbrite.hk/o/83176507233"
+        }
+      ],
+      "why": "Building-material shops, contractors and furniture suppliers have quotation, supplier-order, stock and project-billing pains. The user's Rumah123 property background makes their workflows easier to understand.",
+      "verified": true,
+      "verified_note": "2026 dates, hours, venue, age limit and organizer confirmed on the organizer-managed ticket page; free registration confirmed on PT Meorient's organizer page. Exhibitor count and Instagram post were not confirmed.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "qwen4-max"
+      ],
+      "prep": {
+        "who": "Pemilik toko bahan bangunan, distributor material, kontraktor kecil dan supplier proyek. Masalah harian: harga supplier berubah, penawaran proyek dibuat manual, stok material sulit dicocokkan dengan pemakaian, invoice dan termin proyek tersebar di WhatsApp/Excel.",
+        "icebreakers": [
+          "Bapak/Ibu lebih banyak supply ke toko, kontraktor, atau langsung pemilik proyek?",
+          "Produk yang paling banyak dicari tahun ini apa, material untuk renovasi atau bangun baru?",
+          "Kalau proyek seperti ini, biasanya customer minta penawaran sampai berapa kali revisi?"
+        ],
+        "questions": {
+          "cost": [
+            "Penawaran dan termin proyek sekarang dibuat pakai apa? Berapa jam staf habis untuk rekap dan revisi tiap minggu?",
+            "Stok di gudang dan pemakaian ke proyek dicatat terpisah? Selisih atau material sisa biasanya seberapa besar per bulan?",
+            "Pesanan ke supplier masih lewat WhatsApp dan rekap manual? Berapa orang admin yang menanganinya?"
+          ],
+          "revenue": [
+            "Calon pembeli biasanya minta katalog lengkap atau langsung tanya harga per item di WhatsApp?",
+            "Customer proyek lama biasanya order ulang atau mereferensikan? Bagaimana Bapak/Ibu menjaga follow-upnya?"
+          ]
+        },
+        "one_liner": "Saya engineer yang bikin aplikasi penawaran, invoice, dan stok custom untuk usaha; pernah membuat aplikasi kasir-nota untuk toko dan bekerja di portal properti Rumah123.",
+        "solution": "Jika rekap manualnya nyata, sistem penawaran–order–stok–termin dalam satu alur bisa mengurangi administrasi dan membuat status tiap proyek terlihat tanpa mengejar banyak spreadsheet.",
+        "follow_up": "Minta WhatsApp, kirim dalam 24 jam dengan menyebut masalah spesifik (misalnya revisi penawaran atau stok proyek), lalu tawarkan review alur kerja gratis 15 menit tanpa demo panjang."
+      }
+    },
+    {
+      "id": "2026-11-25-decoration-furniture-expo-jkt",
+      "name": "Decoration & Furniture Expo Indonesia 2026 (DeFu Expo)",
+      "score": 78,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "property",
+      "format": "B2B trade expo",
+      "description": "B2B show for luxury furniture and interior decoration, organized by PT Meorient Exhibition International with separate 2026 visitor registration. The same organizer runs business matchmaking and a VIP buyer program.",
+      "start": "2026-11-25",
+      "end": "2026-11-28",
+      "time": "10:00–17:00 (doors 09:30)",
+      "deadline": "",
+      "venue": "Jakarta International Expo (JIExpo) Kemayoran",
+      "address": "Jalan Benyamin Suaeb, Kemayoran, Jakarta Pusat 10720",
+      "maps_url": "https://maps.google.com/?q=Jakarta+International+Expo+Kemayoran",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "PT. MEORIENT EXHIBITION INTERNATIONAL",
+      "organizer_url": "https://www.eventbrite.hk/o/83176507233",
+      "co_organizers": "",
+      "audience": "B2B trade visitors for luxury furniture and interior decoration; ages 17+",
+      "crowd": "Trade buyers and suppliers; exhibitor and visitor counts not stated on the fetched 2026 pages",
+      "speakers": "",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration through the organizer-managed Eventbrite page. Same dates and venue as INTEX, Homelife, BDE and the other already logged Meorient floors.",
+      "book_url": "https://www.eventbrite.hk/e/decoration-furniture-expo-indonesia-2026-tickets-1993891131047",
+      "contact": "Organizer contact button on Eventbrite",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.hk/e/decoration-furniture-expo-indonesia-2026-tickets-1993891131047"
+        },
+        {
+          "label": "PT Meorient organizer page",
+          "url": "https://www.eventbrite.hk/o/83176507233"
+        }
+      ],
+      "why": "Furniture workshops and interior studios often manage custom quotations, many product variants, deposits and client approvals manually. Those are contained custom-software jobs with clear owners.",
+      "verified": true,
+      "verified_note": "2026 dates, hours, venue, age limit and organizer confirmed on the organizer-managed ticket page; free registration and business-matchmaking focus confirmed on PT Meorient's organizer page. Exhibitor count and Instagram post were not confirmed.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "qwen4-max"
+      ],
+      "prep": {
+        "who": "Pemilik workshop furniture, studio desain interior, merek dekorasi dan distributor. Pains: varian bahan/warna banyak, bill of materials dan harga custom dihitung ulang, DP dan revisi desain tersebar, jadwal produksi sulit dipantau.",
+        "icebreakers": [
+          "Produknya lebih banyak ready stock atau custom berdasarkan proyek?",
+          "Customer-nya kebanyakan pemilik rumah, desainer, atau developer?",
+          "Kalau custom, dari penawaran sampai produksi biasanya berapa lama?"
+        ],
+        "questions": {
+          "cost": [
+            "Perhitungan harga custom dan daftar bahan masih di spreadsheet? Berapa jam untuk satu penawaran dan berapa kali biasanya direvisi?",
+            "Bagaimana tim mengetahui status produksi tiap pesanan tanpa menelepon atau chat satu per satu?",
+            "Dalam sebulan, berapa jam admin habis untuk mencocokkan DP, invoice, dan perubahan pesanan?"
+          ],
+          "revenue": [
+            "Apakah calon customer bisa melihat katalog dan varian harga sebelum chat, atau semua harus dijelaskan ulang?",
+            "Setelah proyek selesai, apakah ada follow-up untuk foto, referensi, atau order berikutnya?"
+          ]
+        },
+        "one_liner": "Saya membuat katalog web dan aplikasi penawaran-invoice custom untuk usaha; pengalaman saya di Rumah123 juga membantu memahami percakapan seputar properti dan interior.",
+        "solution": "Untuk alur custom yang masih manual, katalog varian plus penawaran, DP, persetujuan desain, dan status produksi dalam satu sistem dapat memangkas kerja ulang.",
+        "follow_up": "Minta WhatsApp, follow-up dalam 24 jam dengan mengingat contoh alur custom yang mereka ceritakan, tawarkan audit gratis 15 menit pada satu penawaran nyata yang sudah disamarkan."
+      }
+    },
+    {
+      "id": "2026-12-12-skillbridge-export-paskal-bdg",
+      "name": "SkillBridge Export Mini Class — Bandung Paskal",
+      "score": 77,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "export",
+      "format": "Half-day export class with on-site check-in",
+      "description": "In-person SkillBridge export mini class covering export foundations. The organizer's Bandung schedule uses YELLO Hotel Paskal on Saturday morning and includes on-site registration/check-in, welcome, and the first export session.",
+      "start": "2026-12-12",
+      "end": "",
+      "time": "08:30–12:30 WIB (on-site check-in 08:00–08:45)",
+      "deadline": "",
+      "venue": "YELLO Hotel Paskal, Bandung",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=YELLO+Hotel+Paskal+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "LYNK / SkillBridge",
+      "organizer_url": "https://lynk.id/skillbridge",
+      "co_organizers": "",
+      "audience": "People who want practical export training, including new exporters and business owners",
+      "crowd": "Commercial mini class; expected size and owner-versus-staff mix not published",
+      "speakers": "",
+      "price": "Not stated",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Organizer schedule provides on-site check-in at 08.00–08.45. Class fee and whether advance booking is required are not stated; reconfirm with SkillBridge before travel.",
+      "book_url": "https://lynk.id/skillbridge/page/jadwal-bandung",
+      "contact": "",
+      "links": [
+        {
+          "label": "Official Bandung class schedule",
+          "url": "https://lynk.id/skillbridge/page/jadwal-bandung"
+        },
+        {
+          "label": "SkillBridge programme",
+          "url": "https://lynk.id/skillbridge"
+        }
+      ],
+      "why": "Export-focused classroom should bring SME owners and staff dealing with international orders, catalogs, buyer questions and manual quotations—good discovery conversations for an engineer who can build export catalogs and admin tools.",
+      "verified": false,
+      "verified_note": "Organizer schedule lists 12 Dec 2026 at YELLO Hotel Paskal and on-site check-in. Class fee, exact street address, crowd size and any advance booking requirement are unconfirmed; direct LYNK page is CAPTCHA-blocked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [],
+      "prep": {
+        "who": "Owners and export/marketing staff of small manufacturers, crafts, food and fashion businesses exploring their first foreign buyers. Daily pains: buyer emails scattered, quotations made manually, inconsistent product data and prices, no record of follow-ups or which buyers are active.",
+        "icebreakers": [
+          "Baru mulai ekspor atau sudah ada buyer dari negara lain?",
+          "Produk yang paling diminati buyer luar negeri apa? Custom atau ready stock?",
+          "Buyer biasanya kontak lewat email, WhatsApp, atau marketplace/agent?"
+        ],
+        "questions": {
+          "cost": [
+            "Kalau ada buyer minta katalog, price list, dan dokumen perusahaan, biasanya siapa yang siapin dan berapa lama?",
+            "Quotation dan follow-up buyer sekarang dicatat di mana? Pernah ada buyer yang terlewat dibalas?",
+            "Data produk, MOQ, harga, dan lead time sering berubah? Update-nya dibuat ulang tiap kali atau ada template?"
+          ],
+          "revenue": [
+            "Calon buyer paling sering datang dari mana: pameran, Instagram, Google, referral, atau agent?",
+            "Setelah kirim katalog, berapa persen buyer yang lanjut tanya harga atau sampel?",
+            "Buyer lama pernah repeat order? Biasanya diingatkan lewat apa supaya tidak hilang kontak?"
+          ]
+        },
+        "one_liner": "Saya membangun website katalog produk yang cepat dan SEO-friendly untuk buyer luar negeri, plus aplikasi sederhana untuk quotation, invoice, dan follow-up WhatsApp—dengan pengalaman optimasi besar di Rumah123.",
+        "solution": "Bila pencarian buyer dan quotation masih manual, saya bisa bantu satu katalog export-ready sekaligus pipeline kecil untuk melacak buyer dan pengingat follow-up.",
+        "follow_up": "Minta WhatsApp calon eksportir, lalu dalam 24 jam kirim konteks masalah yang dia sebut (mis. quotation lama atau buyer terlewat). Tawarkan audit gratis 15 menit terhadap katalog dan alur follow-up buyer, bukan paksaan beli software."
+      }
+    },
+    {
+      "id": "2026-12-13-skillbridge-export-cordela-bdg",
+      "name": "SkillBridge Export Mini Class — Grand Cordela Bandung",
+      "score": 77,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "export",
+      "format": "Half-day export class with on-site check-in",
+      "description": "Sunday-morning SkillBridge export mini class at Grand Cordela Hotel Bandung. The organizer lists the same practical export foundation format as the Paskal session, with on-site check-in and an introduction to SkillBridge.",
+      "start": "2026-12-13",
+      "end": "",
+      "time": "08:30–12:30 WIB (on-site check-in 08:00–08:45)",
+      "deadline": "",
+      "venue": "Grand Cordela Hotel, Bandung",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Grand+Cordela+Hotel+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "LYNK / SkillBridge",
+      "organizer_url": "https://lynk.id/skillbridge",
+      "co_organizers": "",
+      "audience": "People who want practical export training, including new exporters and business owners",
+      "crowd": "Commercial mini class; expected size and owner-versus-staff mix not published",
+      "speakers": "",
+      "price": "Not stated",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Organizer schedule provides on-site check-in at 08.00–08.45. Class fee and whether advance booking is required are not stated; reconfirm with SkillBridge before travel.",
+      "book_url": "https://lynk.id/skillbridge/page/jadwal-bandung",
+      "contact": "",
+      "links": [
+        {
+          "label": "Official Bandung class schedule",
+          "url": "https://lynk.id/skillbridge/page/jadwal-bandung"
+        },
+        {
+          "label": "SkillBridge programme",
+          "url": "https://lynk.id/skillbridge"
+        }
+      ],
+      "why": "Second date option for the same export classroom. Useful for owners who cannot attend Saturday: discuss buyer acquisition, quotation admin and follow-up with businesses learning to export.",
+      "verified": false,
+      "verified_note": "Organizer schedule lists 13 Dec 2026 at Grand Cordela Hotel and on-site check-in. Class fee, exact street address, crowd size and any advance booking requirement are unconfirmed; direct LYNK page is CAPTCHA-blocked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [],
+      "prep": {
+        "who": "SME owners and export/marketing staff comparing options for first overseas sales. They often answer buyer questions manually, translate product details piecemeal, and lose prospective buyers because there is no shared buyer database or follow-up routine.",
+        "icebreakers": [
+          "Hari ini belajar ekspor untuk produk apa? Sudah ada calon buyer atau masih cari yang pertama?",
+          "Dokumen ekspor dan katalog produknya sudah siap semua atau masih bertahap?",
+          "Buyer paling sering tanya apa: harga, komposisi, sertifikasi, atau kapasitas produksi?"
+        ],
+        "questions": {
+          "cost": [
+            "Kalau buyer minta spesifikasi dan quotation, biasanya perlu berapa orang dan berapa jam untuk menyiapkan?",
+            "Data harga, stok, dan kapasitas produksi sekarang disimpan di file terpisah atau sudah satu sistem?",
+            "Ada berapa calon buyer per bulan yang tidak kelanjutan karena terlambat di-follow up?"
+          ],
+          "revenue": [
+            "Saat ini calon buyer paling efektif didapat dari channel apa? Pameran, komunitas, website, atau referral?",
+            "Apa yang membuat buyer akhirnya mau sampel atau order: respons cepat, kelengkapan dokumen, atau harga?",
+            "Setelah buyer pertama selesai, biasanya ada repeat order nggak? Follow-up berikutnya dijadwalkan bagaimana?"
+          ]
+        },
+        "one_liner": "Saya membuat katalog digital dan sistem sederhana untuk menyiapkan quotation serta follow-up buyer, sehingga pemilik usaha tidak perlu menyusun ulang data produk setiap kali ada inquiry.",
+        "solution": "Saya bisa bantu merapikan katalog export dan alur quotation–follow-up supaya calon buyer lebih cepat mendapat jawaban dan tidak mudah hilang.",
+        "follow_up": "Catat produk dan kendala buyer-nya, minta WhatsApp, lalu kirim pesan dalam 24 jam dengan satu observasi konkret. Tawarkan review gratis 15 menit atas katalog dan proses quotation yang dia miliki sekarang."
+      }
+    },
+    {
+      "id": "2026-11-25-appliance-electronics-show-jkt",
+      "name": "Appliance & Electronics Show Indonesia 2026",
+      "score": 77,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "manufacturing",
+      "format": "B2B trade expo",
+      "description": "B2B expo for appliances and electronics organized by PT Meorient Exhibition International, with its own 2026 visitor registration. The organizer specializes in business matchmaking and a VIP buyer program.",
+      "start": "2026-11-25",
+      "end": "2026-11-28",
+      "time": "10:00–17:00 (doors 09:30)",
+      "deadline": "",
+      "venue": "Jakarta International Expo (JIExpo) Kemayoran",
+      "address": "Jalan Benyamin Suaeb, Kemayoran, Jakarta Pusat 10720",
+      "maps_url": "https://maps.google.com/?q=Jakarta+International+Expo+Kemayoran",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "PT. MEORIENT EXHIBITION INTERNATIONAL",
+      "organizer_url": "https://www.eventbrite.hk/o/83176507233",
+      "co_organizers": "",
+      "audience": "B2B trade visitors for appliances and electronics; ages 17+",
+      "crowd": "Trade buyers and suppliers; exhibitor and visitor counts not stated on the fetched 2026 pages",
+      "speakers": "",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration through the organizer-managed Eventbrite page. Combine with the other Meorient floors at JIExpo on the same dates rather than booking separate travel.",
+      "book_url": "https://www.eventbrite.hk/e/appliance-electronics-show-indonesia-2026-tickets-1994122698672",
+      "contact": "Organizer contact button on Eventbrite",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.hk/e/appliance-electronics-show-indonesia-2026-tickets-1994122698672"
+        },
+        {
+          "label": "PT Meorient organizer page",
+          "url": "https://www.eventbrite.hk/o/83176507233"
+        }
+      ],
+      "why": "Appliance and electronics distributors and retailers carry many SKUs, warranties and supplier orders; those operational pains fit inventory, invoicing and after-sales workflow software.",
+      "verified": true,
+      "verified_note": "2026 dates, hours, venue, age limit and organizer confirmed on the organizer-managed ticket page; free registration and business-matchmaking focus confirmed on PT Meorient's organizer page. Exhibitor count and Instagram post were not confirmed.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "qwen4-max"
+      ]
+    },
+    {
+      "id": "2026-11-26-biofuels-saf-asia-summit-jkt",
+      "name": "Biofuels & SAF Asia Summit 2026 Indonesia Focus",
+      "score": 76,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Selatan",
+      "category": "ops",
+      "format": "Conference, boutique exhibition + one-to-one business matching",
+      "description": "Indonesia-focused biofuels and sustainable aviation fuel summit for government, airlines, fuel producers, technology providers, investors and project developers. Co-located with waste, biogas and biomass summits under the ASEAN Energy Transition & Decarbonization program.",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "time": "10:00–17:30",
+      "deadline": "Sales ending soon on 22 Nov 2026",
+      "venue": "Hotel Bidakara Jakarta Indonesia",
+      "address": "Jakarta 12870 (street address not stated on ticket page)",
+      "maps_url": "https://maps.google.com/?q=Hotel+Bidakara+Jakarta",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "INBC Global",
+      "organizer_url": "https://www.eventbrite.com/o/121851291834",
+      "co_organizers": "Co-located with Waste to Energy Asia Summit and Biogas Biomass Bioenergy Asia Summit",
+      "audience": "Government authorities, airlines, airports, refiners, fuel producers, technology providers, investors, project developers, EPC contractors and financial institutions",
+      "crowd": "Organizer states 400+ attendees across the co-located program, 25 boutique exhibitions and 20+ potential project updates",
+      "speakers": "20+ eminent speakers listed as expected; individual names not stated",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration on INBC Global's Eventbrite. Participation/cooperation inquiries: dl@inbcglobal.com. This Biofuels & SAF ticket is for 26–27 Nov; related co-located sessions start 25 Nov.",
+      "book_url": "https://www.eventbrite.com/e/biofuels-saf-asia-summit-2026-indonesia-focus-tickets-2003274201062",
+      "contact": "dl@inbcglobal.com",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.com/e/biofuels-saf-asia-summit-2026-indonesia-focus-tickets-2003274201062"
+        },
+        {
+          "label": "INBC Global organizer page with free price",
+          "url": "https://www.eventbrite.com/o/121851291834"
+        }
+      ],
+      "why": "Explicit one-to-one matching and project updates create direct conversations with industrial decision-makers. Feedstock logistics, project reporting and cross-company manual workflows are potential secondary-company leads, though this is not an UMKM room.",
+      "verified": true,
+      "verified_note": "2026 dates, venue, expected scale, audience and one-to-one matching confirmed on INBC Global's ticket page; free registration confirmed on its organizer page. Exact street address and Instagram were not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-11-23-ie-family-offices-masterclass-jkt",
+      "name": "IE Experience Day: Masterclass on Family Offices",
+      "score": 76,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Masterclass / networking",
+      "description": "Masterclass IE University (IE Center for Families in Business) tentang family office - struktur kekayaan, suksesi & legacy keluarga bisnis. Pembicara Prof. Stefano Orioli. Untuk founder, advisor, finance professional & keluarga pemilik bisnis; alumni IE hadir. Kursi terbatas, venue detail dikirim setelah registrasi.",
+      "start": "2026-11-23",
+      "end": "",
+      "time": "19:00-21:30 WIB",
+      "deadline": "23 Nov 2026 (kursi terbatas, daftar segera)",
+      "venue": "Central Jakarta (venue dikonfirmasi setelah registrasi)",
+      "address": "Central Jakarta, Jakarta 10110",
+      "maps_url": "https://maps.google.com/?q=Central+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb); acara malam",
+      "organizer": "IE University - Southeast Asia and Oceania",
+      "organizer_url": "https://www.eventbrite.com/o/17457249286",
+      "co_organizers": "IE Center for Families in Business",
+      "audience": "Founder, pemilik bisnis keluarga, family office, advisor kekayaan, finance professional, alumni IE",
+      "crowd": "Kursi terbatas (masterclass intim); campuran pemilik bisnis keluarga & profesional penasihat",
+      "speakers": "Prof. Stefano Orioli (IE Center for Families in Business)",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Registrasi via Eventbrite (kursi terbatas); venue detail dikirim setelah registrasi berhasil. Harga tidak dicantumkan di halaman (kemungkinan RSVP gratis).",
+      "book_url": "https://www.eventbrite.com/e/ie-experience-day-masterclass-on-family-offices-the-industry-everyones-talking-about-and-few-tickets-2002423288961",
+      "contact": "IE University - Southeastasia and Oceania (via Eventbrite organizer)",
+      "links": [
+        {
+          "label": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/ie-experience-day-masterclass-on-family-offices-the-industry-everyones-talking-about-and-few-tickets-2002423288961"
+        }
+      ],
+      "why": "Keluarga pemilik bisnis (founder/next-gen) + penasihat kekayaan berkumpul - buyer kelas atas yang memutuskan sendiri, dan referrer (advisor) yang bisa merekomendasikan ke klien mereka. Engineer sangat jarang di ruangan ini.",
+      "verified": false,
+      "verified_note": "Tanggal 23 Nov 19:00-21:30, organizer IE University & pembicara dikonfirmasi di Eventbrite. Venue persis & harga belum dicantumkan (venue dikirim setelah registrasi; harga tidak stated).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": [
+        "kimi-k3.1-pro"
+      ],
+      "prep": {
+        "who": "Pemilik bisnis keluarga & next-gen leader, founder, family office, penasihat kekayaan/keuangan. Pain: bisnis keluarga yang administrasinya masih manual, suksesi & transparansi keuangan antar generasi, serta kebutuhan sistem yang rapi sebelum membawa investor/sukses.",
+        "icebreakers": [
+          "Bisnis keluarganya di bidang apa, Pak/Bu? Lagi mikirin suksesi atau ekspansi?",
+          "Menarik ya family office - di bisnis keluarga sendiri, laporan keuangannya sudah rapi atau masih spreadsheets terpisah?",
+          "Saya engineer, bantu bisnis keluarga bikin sistem keuangan & operasional yang transparan. Biasanya generasi kedua yang paling butuh itu."
+        ],
+        "questions": {
+          "cost": [
+            "Berapa entitas/toko yang dikelola keluarga? Laporan keuangannya digabung manual tiap bulan?",
+            "Berapa jam tim finance habis buat rekonsiliasi antar bisnis keluarga?",
+            "Pernah ada selisih atau kebocoran karena pencatatan manual? Kira-kira berapa?"
+          ],
+          "revenue": [
+            "Ada rencana fundraising atau bawa investor? Data keuangannya sudah siap due diligence?",
+            "Generasi penerus butuh dashboard real-time buat pantau semua unit bisnis?",
+            "Apa yang paling ngerepotin saat mengembangkan bisnis keluarga ke cabang/entitas baru?"
+          ]
+        },
+        "one_liner": "Saya bikin aplikasi keuangan & operasional custom untuk bisnis - contohnya aplikasi Finance & Invoice (Cloudflare) dan Nota Toko, supaya pemilik bisa pantau semua unit dari satu dashboard, bukan spreadsheet terpisah.",
+        "solution": "Kalau laporan keuangan antar unit bisnis keluarga masih manual, saya bisa bikinkan dashboard konsolidasi + invoicing yang rapi dan siap due diligence investor.",
+        "follow_up": "Minta WA/kartu nama, dalam 24 jam kirim pesan mengingat pain konsolidasi/suksesi mereka, tawarkan sesi lihat-lihat gratis 15 menit."
+      }
+    },
+    {
+      "id": "2026-11-26-bfn-fest-2026-jkt",
+      "name": "BFN Fest 2026 (Bulan Fintech Nasional Fest)",
+      "score": 74,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Selatan",
+      "category": "umkm",
+      "format": "Expo & conference",
+      "description": "Puncak acara Bulan Fintech Nasional 2026 oleh AFTECH dengan dukungan OJK dan Bank Indonesia, tema 'Fintech All Around You'. Dua hari berisi expo ~40 booth ekosistem fintech, Digital x Real Sector Workshop, conference dengan 100+ pembicara nasional dan internasional, Connection Lounge, Startup & UMKM Corner, serta Jakarta Fintech Connect (27 Nov) sebagai ruang jejaring lintas ekosistem. Secara eksplisit ditujukan bagi UMKM dan pelaku sektor riil (logistik, kesehatan, pertanian, F&B) yang mencari solusi pembayaran, pembiayaan, dan pengelolaan usaha.",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "time": "",
+      "deadline": "",
+      "venue": "Balai Kartini",
+      "address": "Jl. Gatot Subroto Kav. 37, Jakarta Selatan",
+      "maps_url": "https://maps.google.com/?q=Balai+Kartini+Jakarta",
+      "distance": "Dari Bandung ~150 km, sekitar 3 jam (kereta/mobil)",
+      "organizer": "Asosiasi Fintech Indonesia (AFTECH)",
+      "organizer_url": "https://aftech.or.id/",
+      "co_organizers": "Otoritas Jasa Keuangan (OJK), Bank Indonesia",
+      "audience": "UMKM, pelaku sektor riil, profesional dan pelaku industri, akademisi, guru, mahasiswa, fintech enthusiast, pencari kerja",
+      "crowd": "~40 peserta pameran dari ekosistem fintech, 100+ pembicara (CEO dan pemimpin perusahaan); pengunjung campuran pelaku usaha dan publik umum",
+      "speakers": "100+ pembicara nasional dan internasional, termasuk CEO dan tokoh industri fintech (nama belum dirilis saat pemindaian)",
+      "price": "Belum diumumkan (tidak ada halaman registrasi yang dapat diakses saat pemindaian)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Terbuka untuk masyarakat umum dari berbagai latar belakang (AFTECH mengajak publik luas hadir). Link registrasi belum ditemukan; cek Instagram AFTECH/@bulanfinteknasional sebelum berangkat.",
+      "book_url": "",
+      "contact": "",
+      "links": [
+        {
+          "label": "Antara News (rilis penyelenggara, 21 Nov 2026)",
+          "url": "https://megapolitan.antaranews.com/berita/563975/bfn-fest-2026-ajak-publik-mengenal-fintech-lebih-dekat"
+        },
+        {
+          "label": "Garuda TV (21 Nov 2026)",
+          "url": "https://garuda.tv/dari-umkm-hingga-pencari-kerja-bfn-fest-2026-kenalkan-fintech/"
+        },
+        {
+          "label": "Bisnis.com Jakarta (21 Nov 2026)",
+          "url": "https://jakarta.bisnis.com/read/20261121/384/2023330/ragam-acara-di-bfn-fest-2026-untuk-umkm-belajar-hingga-peluang-kerjasama"
+        }
+      ],
+      "why": "Ruang penuh pemilik UMKM dan pelaku sektor riil yang datang khusus mencari cara mendigitalkan pembayaran, modal, dan pengelolaan usaha — persis momen 'problem discovery' untuk menawarkan kasir, pembukuan, dan WA otomatis custom; program DRSL dan Connection Lounge membangun interaksi bisnis, bukan sekadar pameran.",
+      "verified": false,
+      "verified_note": "Tanggal (26-27 Nov 2026), venue (Balai Kartini), penyelenggara (AFTECH, dukungan OJK/BI) serta isi acara dikonfirmasi oleh tiga rilis pers 21-22 Nov 2026 (Antara, Garuda TV, Bisnis.com). Harga tiket, jam buka, dan link registrasi belum dipublikasikan di sumber yang dapat diakses (aftech.or.id tidak dapat dijangkau pemindai).",
+      "scanned_with": "glm-5.3",
+      "also_found_by": [],
+      "prep": {
+        "who": "Pemilik UMKM dan pelaku sektor riil (logistik, kesehatan, F&B, pertanian) yang datang mencari solusi keuangan digital. Keseharian mereka: pembayaran sudah pakai QRIS tetapi pencatatan masih buku/Excel, piutang pelanggan susah ditagih, laporan bulanan disusun berhari-hari, stok sering tidak cocok.",
+        "icebreakers": [
+          "Booth-nya ramai ya, Pak/Bu — pembayaran pelanggan di tempat Pak/Bu sudah pakai QRIS semua atau masih campur tunai?",
+          "Dari semua demo fintech di sini, yang paling dicari di usaha Pak/Bu apa: pembayaran, modal, atau pencatatan?",
+          "Usahanya di sektor apa, Pak/Bu? Saya mau dengar langsung dari pelaku, bukan dari banner pameran."
+        ],
+        "questions": {
+          "cost": [
+            "Sekarang pencatatan penjualan dan stok masih manual atau sudah pakai aplikasi? Kalau manual, habis berapa jam sehari?",
+            "Pernah kejadian stok tidak cocok atau barang hilang karena pencatatan telat? Kira-kira berapa nilai ruginya per bulan?",
+            "Laporan keuangan bulanan biasanya siapa yang menyusun dan butuh berapa lama sampai jadi?"
+          ],
+          "revenue": [
+            "Kalau ada cara otomatis mengikuti pelanggan yang sudah order lewat WhatsApp, order berulang bisa naik tidak menurut Pak/Bu?",
+            "Pembeli baru biasanya datang dari mana — marketplace, pelanggan datang langsung, atau rekomendasi?",
+            "Sudah coba katalog online untuk pembeli lama supaya gampang pesan lagi?"
+          ]
+        },
+        "one_liner": "Saya bikin aplikasi bisnis kecil-menengah — kasir, nota, sampai laporan keuangan otomatis; contohnya aplikasi kasir untuk toko bahan kue yang sekarang pemiliknya cukup lihat laporan dari HP.",
+        "solution": "Kalau pencatatan masih manual dan memakan waktu, saya bisa bikin sistem kasir + stok + laporan yang ringan, data tetap milik Bapak/Ibu, plus notifikasi WhatsApp otomatis untuk follow-up order.",
+        "follow_up": "Minta nomor WhatsApp saat obrolan, kirim pesan dalam 24 jam: 'Kemarin di BFN Fest kita sempat ngobrol soal pencatatan yang masih manual — boleh saya lihat alurnya 15 menit gratis? Nanti saya kasih gambaran solusi plus biayanya.'"
+      }
+    },
+    {
+      "id": "tbd-kopdar-tda-jakbar-jkt",
+      "name": "Kopdar TDA Jakarta Barat (komunitas wirausaha, rutin)",
+      "score": 72,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Barat",
+      "category": "community",
+      "format": "Kopdar / meetup komunitas",
+      "description": "Kopdar rutin komunitas Tangan Di Atas (TDA) Jakarta Barat: sesi sharing bisnis dan networking terbuka bagi pengusaha maupun tamu non-anggota. TDA adalah komunitas pengusaha terbesar di Indonesia; Pesta Wirausaha Nasional (PWN) TDA digelar di JCC 20-21 Juni 2026 dan kopdar lanjutan digelar tiap periode untuk menjaga semangat kolaborasi.",
+      "start": "",
+      "end": "",
+      "time": "",
+      "deadline": "",
+      "venue": "Diumumkan per sesi (biasanya kafe/ruang komunitas Jakarta Barat)",
+      "address": "",
+      "maps_url": "",
+      "distance": "Dari Bandung ~150 km; waktu tempuh tergantung lokasi sesi",
+      "organizer": "Komunitas TDA Jakarta Barat (Tangan Di Atas)",
+      "organizer_url": "",
+      "co_organizers": "",
+      "audience": "Pengusaha dan calon pengusaha (anggota dan non-anggota TDA)",
+      "crowd": "Pengusaha UMKM anggota dan tamu; ukuran peserta tidak dipublikasikan (kopdar TDA umumnya puluhan orang)",
+      "speakers": "Anggota komunitas bergiliran berbagi studi kasus bisnis",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Kopdar TDA terbuka bagi non-anggota; umumnya cukup konfirmasi ke admin komunitas via Instagram sebelum hadir.",
+      "book_url": "",
+      "contact": "",
+      "links": [
+        {
+          "label": "Tribunnews (Jul 2026, kopdar TDA Jakbar pasca-PWN)",
+          "url": "https://www.tribunnews.com/bisnis/7849842/entrepreneur-community-tda-jakarta-barat-gelar-kopdar-sharing-pasca-pesta-wirausaha-nasional-2026"
+        }
+      ],
+      "why": "Ruangan nyaris 100% pemilik usaha — jaringan pengusaha paling murni yang bisa dimasuki orang luar; bagi software engineer, kopdar TDA adalah tempat paling langka untuk 'stand out' dan mendengar langsung pain operasional UMKM.",
+      "verified": false,
+      "verified_note": "Kopdar TDA Jakarta Barat terbukti berlangsung rutin (Tribunnews, Juli 2026, menyusul Pesta Wirausaha Nasional TDA di JCC 20-21 Juni 2026), tetapi jadwal sesi Desember 2026 belum dipublikasikan online saat pemindaian — tanggal, venue, dan harga kosong; cek Instagram komunitas TDA Jakarta Barat untuk jadwal terdekat.",
+      "scanned_with": "glm-5.3",
+      "also_found_by": [],
+      "prep": {
+        "who": "Pengusaha UMKM anggota TDA (retail, F&B, jasa, konveksi) yang aktif menjalankan bisnis; banyak yang sudah punya karyawan dan mulai kewalahan dengan admin manual, rekap multi-channel, dan follow-up pelanggan.",
+        "icebreakers": [
+          "Pertama kali ikut kopdar TDA — biasanya topik sharing yang paling sering diminta apa?",
+          "Usaha Bapak/Ibu di bidang apa dan sudah berjalan berapa lama?",
+          "Dari sesi sharing tadi, ada yang langsung ingin Bapak/Ibu terapkan minggu ini?"
+        ],
+        "questions": {
+          "cost": [
+            "Sekarang pekerjaan admin-nya siapa yang mengerjakan — masih Bapak/Ibu sendiri atau sudah ada khusus? Habis berapa jam sehari?",
+            "Nota dan stok masih dicatat manual? Pernah selisih barang dan bingung mencari penyebabnya?",
+            "Kalau ada satu karyawan admin penuh waktu, biayanya berapa per bulan — dan kira-kira berapa persen pekerjaannya yang sebenarnya bisa diotomatisasi?"
+          ],
+          "revenue": [
+            "Pelanggan tetap biasanya dihubungi lewat apa — WhatsApp manual? Pernah kelewat follow-up order?",
+            "Order masuk dari WhatsApp, marketplace, dan toko — semuanya tercatat di satu tempat atau terpisah-pisah?",
+            "Kalau pelanggan lama bisa reorder dengan gampang, kira-kira frekuensi belinya bisa naik?"
+          ]
+        },
+        "one_liner": "Saya engineer yang membuat aplikasi usaha — kasir, nota, stok, sampai WhatsApp otomatis; sudah dipakai toko bahan kue di Bandung dan memotong waktu admin mereka lebih dari separuh.",
+        "solution": "Kalau masih merekap manual dari banyak sumber, saya bisa membuat satu sistem ringan yang mencatat semua channel plus WhatsApp otomatis untuk follow-up — selesai sekitar 1 bulan.",
+        "follow_up": "Tambah kontak WhatsApp saat sesi networking, kirim pesan dalam 24 jam menyebut topik sharing kemarin dan menawarkan review gratis 15 menit alur admin usahanya."
+      }
+    },
+    {
+      "id": "2026-11-26-biogas-biomass-bioenergy-jkt",
+      "name": "10th Biogas Biomass Bioenergy Asia Summit 2026 – Indonesia Focus",
+      "score": 72,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Selatan",
+      "category": "ops",
+      "format": "Industry conference + networking",
+      "description": "Regional biogas and biomethane summit connecting palm-oil mills and POME project owners with developers, technology providers, EPC companies, investors and policymakers. Part of the co-located ASEAN Energy Transition & Decarbonization Summit 2026.",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "time": "10:00–17:30",
+      "deadline": "Sales ending soon on 22 Nov 2026",
+      "venue": "Hotel Bidakara Jakarta Indonesia",
+      "address": "Jakarta 12870 (street address not stated on ticket page)",
+      "maps_url": "https://maps.google.com/?q=Hotel+Bidakara+Jakarta",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "INBC Global",
+      "organizer_url": "https://www.eventbrite.com/o/121851291834",
+      "co_organizers": "Co-located with Biofuels & SAF and Waste Management & Waste to Energy summits",
+      "audience": "Palm-oil mills, POME project owners, biogas developers, IPPs, EPC contractors, technology providers, energy companies, investors and government policymakers",
+      "crowd": "Organizer states 350+ industry leaders, project owners, technology providers, investors, EPC companies and policymakers",
+      "speakers": "Program covers biomethane, POME, CHP, carbon credits and circular agriculture; individual speakers not stated",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration on INBC Global's Eventbrite. Participation/cooperation inquiries: dl@inbcglobal.com. Confirm the start date before booking because the page header and description disagree.",
+      "book_url": "https://www.eventbrite.com/e/biogas-biomass-bioenergy-asia-summit-2026-indonesia-focus-tickets-2003273355533",
+      "contact": "dl@inbcglobal.com",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.com/e/biogas-biomass-bioenergy-asia-summit-2026-indonesia-focus-tickets-2003273355533"
+        },
+        {
+          "label": "INBC Global organizer page with free price",
+          "url": "https://www.eventbrite.com/o/121851291834"
+        }
+      ],
+      "why": "Project owners and industrial operators can champion systems for feedstock records, supplier coordination, reporting and operating costs. The audience is senior but much larger-company and more specialized than the user's SME-first target.",
+      "verified": false,
+      "verified_note": "The 2026 ticket header says 25–27 Nov, while the event description says the summit is 26–27 Nov; 26 Nov is used here pending organizer confirmation. Venue, audience, 350+ expected attendees and free registration are confirmed. Instagram was not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
     {
       "id": "2026-11-25-jakarta-pet-expo-jkt",
       "name": "JPE Jakarta Pet Expo 2026",
@@ -73,7 +857,8 @@
         "one_liner": "Saya bikin aplikasi kasir, stok, dan pengingat WhatsApp otomatis untuk toko; salah satunya dipakai toko bahan kue dan plastik buat nota dan stok harian.",
         "solution": "Kasir + stok dengan peringatan expired dan pengingat WhatsApp otomatis ke pelanggan saat jadwal beli ulang/vaksin/grooming tiba.",
         "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang menyebut masalahnya (misal: stok pakan expired / rekap pesanan reseller), tawarkan lihat gratis 15 menit alur toko mereka."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-26-brightspot-utopia-jkt",
@@ -140,6 +925,81 @@
         "one_liner": "Saya engineer yang bikin sistem kasir-stok dan katalog website buat brand lokal, plus WhatsApp otomatis buat follow up pembeli; pernah bikin aplikasi kasir dan nota buat toko retail.",
         "solution": "Satu kasir + stok yang nyambung untuk bazaar dan online, plus pesan WhatsApp terjadwal ke pembeli bazaar supaya beli ulang.",
         "follow_up": "Minta WhatsApp, kirim dalam 24 jam yang menyebut masalahnya (misal: rekap stok setelah bazaar), tawarkan lihat gratis 15 menit."
+      },
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-12-05-bandung-toys-art-market-bdg",
+      "name": "Bandung Toys Art Market 2026",
+      "score": 68,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "umkm",
+      "format": "Bazar / marketplace kreatif",
+      "description": "Pasar kreatif dan community gathering dua hari: diecast, action figure, art toys, trading card, LEGO, handmade, ilustrasi, dan merchandise. Mem pertemukan kolektor, seniman, brand kreatif, dan pelaku industri kreatif dalam satu venue.",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "time": "10.00–20.00 WIB",
+      "deadline": "Tiket online dibuka s.d. 4 Des 2026 23.59 WIB (status SOLD OUT per 22 Nov)",
+      "venue": "Graha Manggala Siliwangi",
+      "address": "Jl. Aceh, Merdeka, Kec. Sumur Bandung, Kota Bandung",
+      "maps_url": "https://maps.google.com/?q=Graha+Manggala+Siliwangi+Bandung",
+      "distance": "Di kota, ±15 menit",
+      "organizer": "NEO Organizer",
+      "organizer_url": "https://event.detik.com/partner/neo-organizer",
+      "co_organizers": "detikEvent (ticketing partner)",
+      "audience": "Terbuka untuk umum: kolektor, komunitas pecinta toys/art, brand kreatif, seniman, pelaku usaha kreatif",
+      "crowd": "Pengunjung akhir pekan yang didominasi kolektor/hobbyis; ratusan tenant brand kreatif, reseller diecast & trading card yang memamerkan dan menjual produk",
+      "speakers": "Marketplace & community gathering (tidak ada pembicara utama); brand kreatif memakai event untuk brand awareness & product activation",
+      "price": "Rp 20.000 (listing detikEvent); tiket online status SOLD OUT per 22 Nov 2026",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Siapa pun bisa beli tiket online (kini sold out — cek halaman tiket detikEvent untuk slot tambahan atau beli on the spot bila dibuka)",
+      "book_url": "https://event.detik.com/1595/bandung-toys-art-market-2026",
+      "contact": "Via detikEvent / IG penyelenggara @neoorganizer (tidak bisa dibaca langsung)",
+      "links": [
+        {
+          "label": "Tiket detikEvent",
+          "url": "https://event.detik.com/1595/bandung-toys-art-market-2026"
+        },
+        {
+          "label": "infobdg.com",
+          "url": "https://www.infobdg.com/bandung-toys-art-market-2026-graha-manggala-siliwangi/"
+        },
+        {
+          "label": "detikJabar",
+          "url": "https://www.detik.com/jabar/wisata/d-8758804/bingung-mau-ke-mana-akhir-pekan-di-bandung-coba-kunjungi-toys-art-market-2026"
+        }
+      ],
+      "why": "Tenant-nya pemilik brand kreatif dan reseller koleksi — pengguna potensial kasir/stok/katalog (stok koleksi bernilai, sering transaksi cepat di event). Kerugian: pengunjung didominasi hobbyis, bukan pemilik usaha, jadi density pembeli lebih rendah dari PRIDE Industri.",
+      "verified": true,
+      "verified_note": "Tanggal, jam & venue dikonfirmasi di halaman tiket detikEvent dan infobdg.com/detikJabar (18–21 Nov 2026). Harga tiket dari listing detikEvent; detail tiket online menunjukkan SOLD OUT per 22 Nov.",
+      "scanned_with": "glm-5.3",
+      "also_found_by": [],
+      "prep": {
+        "who": "Pemilik brand art toys kecil dan reseller diecast/trading card yang jualan via IG live, WA, dan event keliling. Stok koleksi bernilai tinggi tapi sering tercatat di kepala/Excel; margin tipis, jam ramai hanya saat event.",
+        "icebreakers": [
+          "Item yang paling laris yang mana? Stoknya gampang dilacak nggak?",
+          "Jualannya lebih banyak lewat event kayak gini atau IG live?",
+          "Booth-nya rame — rekap penjualan per hari event biasanya pakai apa?"
+        ],
+        "questions": {
+          "cost": [
+            "Nyatet ratusan SKU koleksi gimana caranya? Pernah janji beli barang yang ternyata sudah habis?",
+            "Setelah event, berapa lama rekap dan cocokkan stok?",
+            "Kalau ada 2 hari event, catatan penjualannya di mana semua?"
+          ],
+          "revenue": [
+            "Repeat customer biasanya balik lewat apa — WA broadcast atau IG?",
+            "Kalau ada katalog online yang gampang dibagi ke komunitas, membantu jualan lanjutan nggak?",
+            "Sudah nyoba jual ke luar kota? Kendalanya di katalog atau packing?"
+          ]
+        },
+        "one_liner": "Saya bikin aplikasi kasir & stok untuk toko bahan kue & plastik dengan ratusan SKU — semua tercatat rapi; saya juga bikin web katalog cepat untuk penjual produk koleksi.",
+        "solution": "Kalau stok koleksi masih dicatat manual, saya bisa bikin sistem stok + katalog sederhana yang bisa dibuka dari HP — demo 1 jam, gratis.",
+        "follow_up": "Tukar kontak di booth, WA dalam 24 jam sebut item yang mereka jual, tawarkan demo stok/katalog 15 menit via WA."
       }
     },
     {
@@ -215,7 +1075,61 @@
         "one_liner": "Saya bikin aplikasi kasir, nota, dan stok yang simpel buat toko dan UMKM di Bandung, salah satunya dipakai toko bahan kue dan plastik buat kasir dan invoice harian.",
         "solution": "Satu aplikasi kasir + stok yang dipakai di toko maupun booth event, plus pesan WhatsApp otomatis ke pembeli lama.",
         "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang menyebut ulang masalah spesifik yang dia ceritakan (mis. 'stok ukuran M sering selisih'), lalu tawarkan lihat-lihat gratis 15 menit (online atau mampir ke tokonya), tanpa jualan."
-      }
+      },
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-26-global-connect-series-jkt",
+      "name": "Global Connect Series 2026",
+      "score": 67,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "community",
+      "format": "Keynote, fireside chat, panel + networking reception",
+      "description": "GIPA event on securing roles and winning in competitive job markets with US and international alumni. It brings together alumni, industry leaders and professionals, ending with a networking reception for professional connections and US–Indonesia collaboration.",
+      "start": "2026-11-26",
+      "end": "",
+      "time": "09:00–11:30",
+      "deadline": "",
+      "venue": "Georgetown SFS Asia Pacific, Level 37",
+      "address": "Jalan M.H. Thamrin No. 15, Menteng, Jakarta Pusat 10350",
+      "maps_url": "https://maps.google.com/?q=Georgetown+SFS+Asia+Pacific+Jakarta",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "Global Indonesia Professionals' Association (GIPA)",
+      "organizer_url": "https://gipa.co/",
+      "co_organizers": "Henley & Partners; Georgetown SFS Asia-Pacific",
+      "audience": "Alumni, industry leaders and Indonesian professionals interested in international careers and collaboration",
+      "crowd": "Professional association network; GIPA represents more than 6,000 Indonesian professionals and executives abroad, but expected attendance for this session is not stated",
+      "speakers": "Keynote, fireside chat and panel; individual names not stated on the ticket page",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free Eventbrite registration; no alumni-school restriction is stated on the ticket page.",
+      "book_url": "https://www.eventbrite.com/e/global-connect-series-2026-tickets-2004798558456",
+      "contact": "Organizer contact button on Eventbrite",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.com/e/global-connect-series-2026-tickets-2004798558456"
+        },
+        {
+          "label": "GIPA official site",
+          "url": "https://gipa.co/"
+        },
+        {
+          "label": "GIPA organizer page with free price",
+          "url": "https://www.eventbrite.com/o/30162505852"
+        }
+      ],
+      "why": "The networking reception can yield senior-manager and diaspora-executive contacts, including possible referrers to Indonesian businesses. It is less owner-dense than the trade expos and career-focused, so treat it as a secondary option.",
+      "verified": true,
+      "verified_note": "2026 date, time, venue, program, audience and organizer confirmed on GIPA's ticket page; free registration confirmed on its Eventbrite organizer page and official GIPA site checked. Instagram was not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "qwen4-max"
+      ]
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -278,7 +1192,8 @@
         "one_liner": "Saya engineer senior yang bikin sistem invoice, keuangan, dan stok custom buat usaha, supaya angka bisnis rapi dan siap dilihat investor tanpa rekap manual.",
         "solution": "Dashboard keuangan dan stok yang menarik data otomatis dari kasir/invoice, sehingga laporan bulanan siap dalam hitungan menit, bukan hari.",
         "follow_up": "Minta WhatsApp, kirim dalam 24 jam yang menyebut masalahnya (misal: closing bulanan lama), tawarkan lihat gratis 15 menit."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -319,7 +1234,198 @@
       ],
       "why": "Owners preparing a business for sale must reduce owner dependency and systemize operations, which is what custom software does.",
       "verified": true,
-      "verified_note": "Date, time, venue, price, speaker confirmed on academy.kontan.co.id; no Instagram post checked."
+      "verified_note": "Date, time, venue, price, speaker confirmed on academy.kontan.co.id; no Instagram post checked.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-25-waste-management-energy-summit-jkt",
+      "name": "10th Waste Management & Waste to Energy Asia Summit 2026 Indonesia Focus",
+      "score": 65,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Selatan",
+      "category": "ops",
+      "format": "Industry conference + supplier exhibition",
+      "description": "Waste-management and waste-to-energy summit on municipal treatment, RDF, recycling, conversion plants, tenders and environmental issues in Southeast Asia. Co-located with the biogas, biomass, biofuels and SAF summits.",
+      "start": "2026-11-25",
+      "end": "2026-11-27",
+      "time": "10:00–17:30",
+      "deadline": "Sales ending soon on 22 Nov 2026",
+      "venue": "Hotel Bidakara Jakarta Indonesia",
+      "address": "Jakarta 12870 (street address not stated on ticket page)",
+      "maps_url": "https://maps.google.com/?q=Hotel+Bidakara+Jakarta",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "INBC Global",
+      "organizer_url": "https://www.eventbrite.com/o/121851291834",
+      "co_organizers": "Co-located with Biogas Biomass Bioenergy and Biofuels & SAF Asia Summits",
+      "audience": "Government and municipal waste authorities, recycling and landfill operators, waste companies, industrial-estate developers, farm companies, consultants, researchers and technology suppliers",
+      "crowd": "Organizer expects 350+ industry leaders and specialists from across the world",
+      "speakers": "Program covers policy, tenders, urban waste, recycling and waste-to-energy case studies; individual names not stated",
+      "price": "Free (registration)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free registration on INBC Global's Eventbrite. Related co-located programs run on overlapping dates, so check the session schedule before choosing a day.",
+      "book_url": "https://www.eventbrite.com/e/10th-waste-management-waste-to-energy-asia-summit-2026-indonesia-focus-tickets-2003274102768",
+      "contact": "Organizer contact button on Eventbrite",
+      "links": [
+        {
+          "label": "Organizer-managed ticket page",
+          "url": "https://www.eventbrite.com/e/10th-waste-management-waste-to-energy-asia-summit-2026-indonesia-focus-tickets-2003274102768"
+        },
+        {
+          "label": "INBC Global organizer page with free price",
+          "url": "https://www.eventbrite.com/o/121851291834"
+        }
+      ],
+      "why": "Recycling and waste operators have route, collection, supplier and reporting workflows that may justify custom software. Free entry makes exploration reasonable, but the audience is specialist and mostly larger organizations.",
+      "verified": true,
+      "verified_note": "2026 dates, venue, expected audience size and topics confirmed on INBC Global's ticket page; free registration confirmed on its organizer page. Exact street address and Instagram were not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": [
+        "qwen4-max"
+      ]
+    },
+    {
+      "id": "2026-12-15-kontan-design-thinking-finance-jkt",
+      "name": "Design Thinking for Finance (Kontan Academy)",
+      "score": 65,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Workshop hands-on 1 hari",
+      "description": "Workshop menerapkan design thinking pada laporan/proses finance nyata (Bring Your Own Report): empathize-define-map-ideate-prototype-test, membangun prototype dashboard 1 halaman di Excel, menghitung business case (jam & Rupiah dihemat), pair critique, dan action plan 30 hari. Fasilitator berlatar Group CFO.",
+      "start": "2026-12-15",
+      "end": "",
+      "time": "09:00-16:00 WIB",
+      "deadline": "",
+      "venue": "Gedung Kompas Gramedia Palmerah",
+      "address": "Jl. Palmerah Selatan No. 26-28, Jakarta Pusat 10270",
+      "maps_url": "https://maps.google.com/?q=Gedung+Kompas+Gramedia+Palmerah+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Kontan Academy (KG Media / KONTAN)",
+      "organizer_url": "https://academy.kontan.co.id/workshop",
+      "co_organizers": "",
+      "audience": "FA/finance manager, controller, head/supervisor accounting, FP&A, finance business partner, staf senior AP/AR/GL, serta pemilik usaha & manajer yang ingin laporan keuangannya cepat & dipakai",
+      "crowd": "Kelas workshop kecil hands-on (bawa laptop + laporan kantor); profesional finance + pemilik usaha",
+      "speakers": "Dr. Ikin Solihin, MBA, AFM, CTP, FPAC, CMA, FRM, FMVA (praktisi keuangan & data/AI, latar Group CFO)",
+      "price": "Rp 1.750.000 (2 tiket Rp 3.000.000 dari Rp 3.500.000)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar & bayar via Kontan Store. Peserta bawa laptop dengan Excel + satu laporan/proses kantor yang disamarkan.",
+      "book_url": "https://store.kontan.co.id/product/design-thinking-for-finance",
+      "contact": "WA 0819-9889-1119 (Kontan Academy)",
+      "links": [
+        {
+          "label": "Detail workshop",
+          "url": "https://academy.kontan.co.id/detail/design-thinking-for-finance"
+        },
+        {
+          "label": "Beli tiket",
+          "url": "https://store.kontan.co.id/product/design-thinking-for-finance"
+        }
+      ],
+      "why": "Sangat selaras dengan pitch user: pain laporan keuangan manual yang tebal & telat. Pemilik usaha + manajer finance yang frustrasi dengan reporting adalah buyer ideal untuk dashboard/finance app; format hands-on & pair critique memudahkan percakapan.",
+      "verified": true,
+      "verified_note": "Tanggal 15 Des, jam, venue KG Palmerah, fasilitator & harga dikonfirmasi di halaman detail Kontan Academy + Kontan Store.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-14-ppic-gip-bandung-bdg",
+      "name": "Training Production Planning & Inventory Control (GIP System)",
+      "score": 63,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "manufacturing",
+      "format": "Two-day public workshop with case exercises",
+      "description": "Public PPIC workshop for manufacturing planners and supply staff. Covers sales & operation planning, master production scheduling, rough-cut capacity, ATP, BOM, MRP and detailed work-center planning through practical exercises.",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "time": "09:00–16:00 (14 hours total)",
+      "deadline": "",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+berbintang+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "PT Ganesha Inti Persada (GIP System)",
+      "organizer_url": "https://gip-system.com/",
+      "co_organizers": "",
+      "audience": "Manufacturing managers, production planners, material managers/controllers, master schedulers, demand/supply planners and sales managers",
+      "crowd": "Commercial public class of manufacturing and planning staff; expected size not published",
+      "speakers": "GIP consultant team",
+      "price": "Rp 4.250.000 per participant (accommodation excluded)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public registration via GIP form; hotel name and whether this cohort is offline or online are not stated.",
+      "book_url": "https://bit.ly/FormRegistrasiPTGIP",
+      "contact": "021-22830080; WA 0811-996-1224; WA 0812-9679-1324",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "https://gip-system.com/index.php/industrial/87-production-planning-inventory-control/172-production-planning-inventory-control"
+        },
+        {
+          "label": "GIP registration form",
+          "url": "https://bit.ly/FormRegistrasiPTGIP"
+        }
+      ],
+      "why": "Direct access to people fighting schedule changes, inventory mismatches and manual production planning. Their daily pain is a strong fit for custom MRP-lite, inventory and reporting tools, albeit at a high ticket price.",
+      "verified": false,
+      "verified_note": "Organizer lists 14–15 Dec 2026 in Bandung and the Rp4.25m price. Hotel name, address and exact delivery mode are not stated; reconfirm before paying.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-15-kontan-kepailitan-pkpu-jkt",
+      "name": "Kepailitan & PKPU dalam Turbulensi Perekonomian: Ancaman atau Solusi? (Kontan Academy)",
+      "score": 63,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Workshop hukum bisnis 1 hari",
+      "description": "Workshop hukum kepailitan & PKPU untuk pelaku usaha di tengah turbulensi ekonomi: wanprestasi/force majeure, restrukturisasi utang, individual vs collective debt settlement, studi kasus Garuda & Sritex, debt-to-equity swap, dan GCG. Kelas aktif berbasis diskusi masalah terkini.",
+      "start": "2026-12-15",
+      "end": "",
+      "time": "09:00-16:30 WIB",
+      "deadline": "",
+      "venue": "Hotel Santika Premiere Slipi",
+      "address": "Jl. Letjen S. Parman Kav. 73-75, Slipi, Jakarta Barat 11410",
+      "maps_url": "https://maps.google.com/?q=Hotel+Santika+Premiere+Slipi+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Kontan Academy (KG Media / KONTAN)",
+      "organizer_url": "https://academy.kontan.co.id/workshop",
+      "co_organizers": "",
+      "audience": "Pelaku usaha (kreditor/debitur), direksi BUMN, advokat, kurator & pengurus, akademisi & pemerhati hukum kepailitan",
+      "crowd": "Kelas workshop aktif; pemilik usaha yang menghadapi risiko utang + praktisi hukum (referrer)",
+      "speakers": "Dr. Ricardo Simanjuntak, SH, LL.M, ANZIIF.CIP (pakar hukum kepailitan)",
+      "price": "Rp 2.500.000 (2 tiket Rp 4.500.000 dari Rp 5.000.000)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar & bayar via Kontan Store.",
+      "book_url": "https://store.kontan.co.id/product/kepailitan-pkpu-dalam-turbulensi-perekonomian-ancaman-atau-solusi-1",
+      "contact": "WA 0819-9889-1119 (Kontan Academy)",
+      "links": [
+        {
+          "label": "Detail workshop",
+          "url": "https://academy.kontan.co.id/detail/kepailitan-pkpu-dalam-turbulensi-perekonomian-ancaman-atau-solusi-1"
+        },
+        {
+          "label": "Beli tiket",
+          "url": "https://store.kontan.co.id/product/kepailitan-pkpu-dalam-turbulensi-perekonomian-ancaman-atau-solusi-1"
+        }
+      ],
+      "why": "Pemilik usaha yang peduli risiko utang/kelangsungan bisnis hadir bersama advokat & kurator (referrer). Pain keuangan/administrasi mereka nyata; engineer jarang di kelas hukum bisnis.",
+      "verified": true,
+      "verified_note": "Tanggal 15 Des, jam, venue Santika Slipi, pembicara & harga dikonfirmasi di halaman detail Kontan Academy + Kontan Store.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -360,7 +1466,80 @@
       ],
       "why": "Highest owner density of the Kontan series, but the price is hard to justify for client hunting.",
       "verified": true,
-      "verified_note": "Date, venue, price confirmed on academy.kontan.co.id."
+      "verified_note": "Date, venue, price confirmed on academy.kontan.co.id.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-25-kontan-sales-strategy-planning-2027-jkt",
+      "name": "Sales Strategy & Planning 2027: From Target to Execution (Kontan Academy)",
+      "score": 61,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Workshop 1 hari",
+      "description": "Workshop menyusun strategi & rencana penjualan 2027 berbasis data: evaluasi performa 2026, target beyond '+10%', Ideal Customer Profile, white space, hingga OKR & action plan eksekusi. Fasilitator Sandler Training.",
+      "start": "2026-11-25",
+      "end": "",
+      "time": "09:00-16:00 WIB",
+      "deadline": "",
+      "venue": "Gedung Kompas Gramedia Palmerah",
+      "address": "Jl. Palmerah Selatan No. 26-28, Jakarta Pusat 10270",
+      "maps_url": "https://maps.google.com/?q=Gedung+Kompas+Gramedia+Palmerah+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Kontan Academy (KG Media / KONTAN)",
+      "organizer_url": "https://academy.kontan.co.id/workshop",
+      "co_organizers": "Sandler Training",
+      "audience": "Sales leader/manager, head of sales, commercial manager, business development manager, sales supervisor, calon sales leader",
+      "crowd": "Kelas workshop; pemimpin & manajer penjualan perusahaan (sebagian pemilik bisnis menengah)",
+      "speakers": "Sandler Training (lembaga pelatihan sales & marketing)",
+      "price": "Rp 1.500.000 (2 tiket Rp 2.600.000 dari Rp 3.000.000)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar & bayar via Kontan Store.",
+      "book_url": "https://store.kontan.co.id/product/sales-strategy-planning-2027-from-target-to-execution",
+      "contact": "WA 0819-9889-1119 (Kontan Academy)",
+      "links": [
+        {
+          "label": "Detail workshop",
+          "url": "https://academy.kontan.co.id/detail/sales-strategy-planning-2027-from-target-to-execution"
+        },
+        {
+          "label": "Beli tiket",
+          "url": "https://store.kontan.co.id/product/sales-strategy-planning-2027-from-target-to-execution"
+        }
+      ],
+      "why": "Pemimpin penjualan & pemilik bisnis menengah yang menyusun target 2027 - pain revenue (order, repeat buyer, jangkauan). Bisa jadi buyer sistem CRM/katalog/WA order atau referrer.",
+      "verified": true,
+      "verified_note": "Tanggal 25 Nov, jam, venue KG Palmerah, fasilitator Sandler & harga dikonfirmasi di halaman detail Kontan Academy + Kontan Store.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": [
+        "glm-5.3"
+      ],
+      "prep": {
+        "who": "Sales/BD manager dan kepala penjualan perusahaan menengah-besar. Pain harian: forecast masih dari Excel, pipeline direkap manual dari tim, target naik tanpa data, aktivitas sales sulit diukur, laporan mingguan memakan waktu.",
+        "icebreakers": [
+          "Target 2027 sudah mulai disusun? Biasanya prosesnya turun dari atas atau dibangun dari data tim?",
+          "Dari sesi tadi, bagian mana yang paling mirip kondisi tim Bapak/Ibu?",
+          "Laporan pipeline-nya sekarang pakai CRM atau masih rekap manual dari tim?"
+        ],
+        "questions": {
+          "cost": [
+            "Tim sales habis berapa jam per minggu untuk merekap dan menyusun laporan manual ke manajemen?",
+            "Kalau forecast meleset, biayanya paling terasa di mana — stok, produksi, atau komisi?",
+            "Berapa orang yang memegang data penjualan sekarang, dan berapa lama satu laporan mingguan selesai disusun?"
+          ],
+          "revenue": [
+            "Kalau leads yang masuk otomatis dinilai dan dibagikan ke sales dalam hitungan menit, berapa peluang yang bisa diselamatkan?",
+            "Follow-up leads yang sekarang terlewat, kira-kira berapa persen dari total?",
+            "Sudah pernah mengukur konversi per sumber leads?"
+          ]
+        },
+        "one_liner": "Saya membuat sistem sales dan operasional custom — pipeline, nota, sampai laporan otomatis; di Rumah123 saya menangani produk KPR dan memangkas ukuran halaman drastis, jadi saya paham pain data penjualan dan performa.",
+        "solution": "Kalau pipeline masih di Excel dan laporan disusun manual tiap minggu, saya bisa membuat dashboard plus automasi laporan yang memotong jam kerja admin sales menjadi hitungan menit.",
+        "follow_up": "Tukar WhatsApp saat sesi diskusi; kirim pesan dalam 24 jam menyebut pain laporan manual yang mereka ceritakan, tawarkan review gratis 15 menit alur reporting mereka."
+      }
     },
     {
       "id": "2026-11-20-weekend-for-love-32-bdg",
@@ -427,7 +1606,8 @@
         "one_liner": "Saya bikin tools kasir, stok, dan WhatsApp otomatis buat brand lokal, jadi stok ukuran dan order WA nggak perlu direkap manual.",
         "solution": "Stok per varian yang nyambung antara bazaar dan online, plus broadcast WA terjadwal ke pembeli lama saat drop koleksi.",
         "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang menyebut ulang masalah spesifik yang dia ceritakan (mis. 'stok ukuran M sering selisih'), lalu tawarkan lihat-lihat gratis 15 menit (online atau mampir ke tokonya), tanpa jualan."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-03-bandung-shocking-sale-bdg",
@@ -498,7 +1678,57 @@
         "one_liner": "Saya bikin sistem kasir dan stok custom buat toko retail, termasuk yang punya beberapa outlet dan booth event, biar stok nggak selisih dan rekap nggak manual.",
         "solution": "Kasir di booth yang langsung memotong stok gudang yang sama dengan toko dan online, dengan rekap harian otomatis.",
         "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang menyebut ulang masalah spesifik yang dia ceritakan (mis. 'stok ukuran M sering selisih'), lalu tawarkan lihat-lihat gratis 15 menit (online atau mampir ke tokonya), tanpa jualan."
-      }
+      },
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-26-kontan-winning-complex-sale-jkt",
+      "name": "Winning the Complex Sale: Selling to the C-Suite (Kontan Academy)",
+      "score": 60,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Workshop 1 hari",
+      "description": "Pelatihan menjual solusi strategis ke C-Suite: strategic discovery, value proposition, business case/ROI, negosiasi eksekutif & strategic account action plan. Diskusi interaktif, simulasi percakapan eksekutif & studi kasus. Fasilitator Sandler.",
+      "start": "2026-11-26",
+      "end": "",
+      "time": "09:00-16:00 WIB",
+      "deadline": "",
+      "venue": "Gedung Kompas Gramedia Palmerah",
+      "address": "Jl. Palmerah Selatan No. 26-28, Jakarta Pusat 10270",
+      "maps_url": "https://maps.google.com/?q=Gedung+Kompas+Gramedia+Palmerah+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Kontan Academy (KG Media / KONTAN)",
+      "organizer_url": "https://academy.kontan.co.id/workshop",
+      "co_organizers": "Sandler Training",
+      "audience": "Sales director, head of sales, sales/BD manager, key/strategic account manager, enterprise/corporate sales, commercial director, account executive B2B",
+      "crowd": "Kelas workshop; profesional penjualan B2B (manajer, sebagian pemilik agency/bisnis jasa)",
+      "speakers": "Sandler Training",
+      "price": "Rp 1.350.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar & bayar via Kontan Store.",
+      "book_url": "https://store.kontan.co.id/product/winning-the-complex-sale-selling-to-the-c-suite",
+      "contact": "WA 0819-9889-1119 (Kontan Academy)",
+      "links": [
+        {
+          "label": "Detail workshop",
+          "url": "https://academy.kontan.co.id/detail/winning-the-complex-sale-selling-to-the-c-suite"
+        },
+        {
+          "label": "Beli tiket",
+          "url": "https://store.kontan.co.id/product/winning-the-complex-sale-selling-to-the-c-suite"
+        }
+      ],
+      "why": "Profesional sales B2B yang menjual ke C-Suite - mereka paham pain eksekutif dan bisa jadi referrer ke pemilik bisnis; sebagian pemilik agency/jasa B2B yang butuh sistem sendiri.",
+      "verified": true,
+      "verified_note": "Tanggal 26 Nov, jam, venue KG Palmerah, fasilitator Sandler & harga dikonfirmasi di halaman detail Kontan Academy + Kontan Store.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": [
+        "glm-5.3"
+      ]
     },
     {
       "id": "tbd-holding-umkm-expo-smesco-jkt",
@@ -539,7 +1769,72 @@
       ],
       "why": "Owners plus ministry program officers (referrers) in a business-matching format, free, if it repeats.",
       "verified": false,
-      "verified_note": "2026 edition not announced; last year's ran 22-24 Dec 2025 at Smesco. Date, venue and registration all unconfirmed."
+      "verified_note": "2026 edition not announced; last year's ran 22-24 Dec 2025 at Smesco. Date, venue and registration all unconfirmed.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-26-setiabudhi-travel-fair-bdg",
+      "name": "Setiabudhi Supermarket Travel Fair 2026",
+      "score": 59,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "umkm",
+      "format": "Bazar / pameran promo travel",
+      "description": "Travel fair akhir tahun di Home Living Lantai 3 Setiabudhi Supermarket dengan 9 agen perjalanan peserta (Bayu Buana, Wita Tour, JC Tours, Panorama JTB, Golden Rama, Ratu Tour, Sight-Seeing, Selia Tour, Sakura) dan cashback khusus dari BCA.",
+      "start": "2026-11-26",
+      "end": "2026-11-30",
+      "time": "",
+      "deadline": "",
+      "venue": "Home Living Lantai 3, Setiabudhi Supermarket",
+      "address": "Jl. Dr. Setiabudi No. 42 & 46, Hegarmanah, Cidadap, Kota Bandung",
+      "maps_url": "https://maps.google.com/?q=Setiabudhi+Supermarket+Jl.+Dr.+Setiabudi+Bandung",
+      "distance": "Utara kota (Setiabudi), ±25 menit",
+      "organizer": "Setiabudhi Supermarket",
+      "organizer_url": "https://www.infobdg.com/setiabudhi-supermarket-travel-fair-2026/",
+      "co_organizers": "BCA (exclusive bank partner), 9 agen perjalanan",
+      "audience": "Warga Bandung pemburu promo liburan; stand dikelola perwakilan 9 agen perjalanan & tour operator",
+      "crowd": "Pengunjung supermarket dan keluarga menjelang musim liburan; stand dijaga perwakilan agen travel (sales/branch manager)",
+      "speakers": "9 agen perjalanan peserta: Bayu Buana, Wita Tour, JC Tours, Panorama JTB, Golden Rama, Ratu Tour, Sight-Seeing Tour & Travel, Selia Tour, Sakura Tour & Travel",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Pameran dalam area supermarket, terbuka untuk umum; jam buka & biaya masuk belum dirinci (poster resmi via @setiabudhisupermarket)",
+      "book_url": "",
+      "contact": "WA 0811-2229-655 · IG & TikTok @setiabudhisupermarket",
+      "links": [
+        {
+          "label": "infobdg.com",
+          "url": "https://www.infobdg.com/setiabudhi-supermarket-travel-fair-2026/"
+        }
+      ],
+      "why": "Stand dikelola perwakilan 9 agen perjalanan — bisnis dengan pain booking/manual admin yang cocok untuk software follow-up WA & dashboard prospek; audiens didominasi konsumen, jadi ini fallback kalau butuh bicara dengan operator tur, bukan pengumpulan pemilik UMKM.",
+      "verified": true,
+      "verified_note": "Tanggal & venue dikonfirmasi infobdg.com (19 Nov 2026) mengutip poster resmi @setiabudhisupermarket; jam buka & tiket belum diumumkan (IG tidak bisa dibaca langsung).",
+      "scanned_with": "glm-5.3",
+      "also_found_by": [],
+      "prep": {
+        "who": "Perwakilan agen perjalanan/tour operator di stand — operasional booking harian via WA & Excel, follow-up prospek belum bayar DP sering terlewat. Pengunjung fair adalah konsumen, jadi bicara ke staf stand saat sepi.",
+        "icebreakers": [
+          "Paket paling laris tahun ini ke mana? Booking masih masuk lewat WA semua?",
+          "Musim liburan begini stand-nya justru ramai atau justru semua sudah booking duluan?",
+          "Nyatet pemesanan tur sekarang pakai sistem apa?"
+        ],
+        "questions": {
+          "cost": [
+            "Satu booking paket rata-rata bolak-balik chat berapa kali sebelum closing?",
+            "Prospek yang belum bayar DP biasanya diingatkan pakai apa — manual atau otomatis?"
+          ],
+          "revenue": [
+            "Prospek paling banyak datang dari mana — stand event, IG, atau referral?",
+            "Kalau setiap prospek otomatis dapat follow-up WA, closing kira-kira naik berapa persen?"
+          ]
+        },
+        "one_liner": "Saya bikin sistem booking & follow-up WA untuk usaha tour — sebelumnya bikin aplikasi kasir untuk toko di Bandung dan tool penjadwalan WhatsApp otomatis.",
+        "solution": "Kalau booking masih diatur lewat chat manual, saya bisa rapikan jadi satu dashboard prospek + follow-up WA otomatis.",
+        "follow_up": "Minta kartu nama/WA stand, hubungi dalam 24 jam dengan tawaran demo dashboard follow-up booking 15 menit."
+      }
     },
     {
       "id": "2026-11-25-spectra-production-planning-inventory-bdg",
@@ -606,7 +1901,8 @@
         "one_liner": "Saya bikin aplikasi custom untuk stok dan alur kerja operasional, misalnya pengganti Excel untuk inventory dan laporan, yang ringan dan bisa dipakai di HP.",
         "solution": "Aplikasi stok bahan baku dan rencana produksi sederhana yang menggantikan Excel bersama, dengan laporan otomatis ke atasan via WhatsApp.",
         "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang menyebut ulang angka masalahnya (mis. jam rekap per minggu), tawarkan sesi gratis 15 menit untuk melihat alur Excel-nya dan menghitung kasar penghematannya."
-      }
+      },
+      "scanned_with": "claude"
     },
     {
       "id": "2026-11-23-spectra-ai-for-business-bdg",
@@ -647,7 +1943,243 @@
       ],
       "why": "Managers who already want automation and are drafting an AI roadmap in class; the capstone surfaces their real processes. You would be the only builder in the room. Price is far over budget.",
       "verified": true,
-      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Bandung 23-25 Nov 2026 and price confirmed on course page."
+      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Bandung 23-25 Nov 2026 and price confirmed on course page.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-12-18-scm-sqn-bdg",
+      "name": "Training Supply Chain Management — SQN Training",
+      "score": 58,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Two-day public training",
+      "description": "SQN Training's Batch 12 SCM course on supply-chain principles, procurement, suppliers, inventory, logistics, distribution, risk, information systems, performance analysis and optimization. Bandung is listed as a delivery location, with schedules adjustable to participant needs.",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "time": "",
+      "deadline": "",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+training+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "SQN Training Center",
+      "organizer_url": "https://sqn-training.co.id/",
+      "co_organizers": "",
+      "audience": "Supply-chain managers, logistics staff, purchasing coordinators, supply-chain analysts and ERP developers",
+      "crowd": "Commercial public class; expected size and company mix not published",
+      "speakers": "Academic and practitioner instructors (unnamed on page)",
+      "price": "Not stated (2-day local training; investment depends on participant count)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Public inquiry/registration via SQN contact. Exact hotel, fee and running status are not published; date and location can be adjusted to participant needs, so reconfirm before travel.",
+      "book_url": "https://sqn-training.co.id/contact/",
+      "contact": "WA +62 823-2803-5323; cro@sqn-training.co.id",
+      "links": [
+        {
+          "label": "Organizer course and Batch 12 schedule",
+          "url": "https://sqn-training.co.id/training-supply-chain-management/"
+        },
+        {
+          "label": "Contact SQN",
+          "url": "https://sqn-training.co.id/contact/"
+        }
+      ],
+      "why": "Useful operations audience for discovery on stockouts, supplier coordination and inventory visibility. Good fit for lightweight inventory and workflow software, but hotel and current fee are unknown.",
+      "verified": false,
+      "verified_note": "Organizer lists Batch 12 on 18–19 Dec and Bandung among delivery locations. Exact hotel, fee and running status are unconfirmed; the schedule is customizable.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-16-kontan-financial-modeling-valuation-jkt",
+      "name": "[Intensive Workshop] Financial Modeling & Corporate Valuation (Kontan Academy)",
+      "score": 58,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Workshop intensif 2 hari",
+      "description": "Workshop membangun integrated 3-statement financial model lalu corporate valuation (DCF, WACC, CAPM, comparable companies, precedent transactions, Football Field Chart) langsung di Excel. Untuk keputusan IPO, akuisisi, fundraising, restrukturisasi utang & ekspansi.",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "09:00-16:30 WIB",
+      "deadline": "",
+      "venue": "Hotel Santika Premiere Slipi",
+      "address": "Jl. Letjen S. Parman Kav. 73-75, Slipi, Jakarta Barat 11410",
+      "maps_url": "https://maps.google.com/?q=Hotel+Santika+Premiere+Slipi+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Kontan Academy (KG Media / KONTAN)",
+      "organizer_url": "https://academy.kontan.co.id/workshop",
+      "co_organizers": "",
+      "audience": "Finance manager, corporate finance/planning, FP&A, investment & BD (M&A), treasury, credit analyst/relationship manager perbankan, equity analyst, auditor, konsultan, pemilik usaha yang menyiapkan fundraising/transaksi",
+      "crowd": "Kelas intensif 2 hari; profesional keuangan + bank RM (referrer) + pemilik usaha fundraising",
+      "speakers": "Dr. Ikin Solihin, MBA, AFM, CTP, FPAC, CMA, FRM, FMVA, CSCP",
+      "price": "Rp 4.900.000 (2 tiket Rp 9.000.000 dari Rp 9.800.000)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar & bayar via Kontan Store. Disarankan paham dasar Excel & laporan keuangan.",
+      "book_url": "https://store.kontan.co.id/product/intensive-workshop-financial-modeling-corporate-valuation-from-integrated-3-statement-model-to-dcf-comparables-football-field-chart",
+      "contact": "WA 0819-9889-1119 (Kontan Academy)",
+      "links": [
+        {
+          "label": "Detail workshop",
+          "url": "https://academy.kontan.co.id/detail/intensive-workshop-financial-modeling-corporate-valuation-from-integrated-3-statement-model-to-dcf-comparables-football-field-chart"
+        },
+        {
+          "label": "Beli tiket",
+          "url": "https://store.kontan.co.id/product/intensive-workshop-financial-modeling-corporate-valuation-from-integrated-3-statement-model-to-dcf-comparables-football-field-chart"
+        }
+      ],
+      "why": "Bank relationship manager & konsultan (referrer kuat) plus pemilik usaha yang fundraising. Pain data keuangan manual; tapi tiket mahal & audiens lebih teknis-keuangan.",
+      "verified": true,
+      "verified_note": "Tanggal 16-17 Des, jam, venue Santika Slipi, fasilitator & harga dikonfirmasi di halaman detail Kontan Academy + Kontan Store.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-16-scm-mitra-bdg",
+      "name": "Training Supply Chain Management (SCM) — Mitra Solusi Training",
+      "score": 57,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Two-day public training with case practice",
+      "description": "Mitra Solusi Training's Batch 12 SCM class. Topics include SCM concepts, customer value, inventory, planning and forecasting, procurement, logistics and warehousing, transportation, implementation, metrics and the Beer Game simulation.",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "",
+      "deadline": "",
+      "venue": "Hotel Golden Flower, Bandung",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+Golden+Flower+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "Mitra Solusi Training",
+      "organizer_url": "https://mitrasolusitraining.com/",
+      "co_organizers": "",
+      "audience": "Staff and managers wanting to understand supply chain management",
+      "crowd": "Commercial public class; expected size and company mix not published",
+      "speakers": "Academic and practitioner instructors (unnamed on page)",
+      "price": "Rp 7.800.000 per participant at Hotel Golden Flower, Bandung",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Dates can be adjusted to participant needs. Page asks prospective attendees to contact marketing for current fee and schedule confirmation before registration.",
+      "book_url": "https://mitrasolusitraining.com/training-supply-chain-management-scm/",
+      "contact": "WA 0822-6191-6890 (Nuri); WA 0852-8616-0733 (Zara); solusimitratraining@gmail.com",
+      "links": [
+        {
+          "label": "Organizer course and Batch 12 schedule",
+          "url": "https://mitrasolusitraining.com/training-supply-chain-management-scm/"
+        },
+        {
+          "label": "Marketing contact",
+          "url": "https://mitrasolusitraining.com/kontak/"
+        }
+      ],
+      "why": "Relevant to supply-chain and operations managers who can champion a cost-cutting system. Beer Game and case practice offer better peer interaction than a one-way webinar, but the fee is high.",
+      "verified": true,
+      "verified_note": "Organizer lists Batch 12 on 16–17 Dec 2026, Hotel Golden Flower Bandung, Rp7.8m, syllabus and marketing contacts. The page asks attendees to reconfirm price and schedule with marketing.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-16-iso28000-gip-bdg",
+      "name": "Training ISO 28000:2022 — Supply Chain Security Management System (GIP LSPRO)",
+      "score": 57,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Two-day public ISO workshop",
+      "description": "Workshop on ISO 28000:2022 covering supply-chain security, risk assessment, planning, implementation, operation, checking and corrective action. Intended for warehouse, logistics and supply-chain managers and staff.",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "14 hours over 2 days",
+      "deadline": "Group discount requires payment one week before training",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+berbintang+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "PT Ganesha Inti Persada (LSPRO)",
+      "organizer_url": "https://gip-lspro.com/",
+      "co_organizers": "",
+      "audience": "Warehouse managers/staff, supply-chain managers/staff and logistics managers/staff",
+      "crowd": "Commercial public class of operations and supply-chain staff; expected size not published",
+      "speakers": "GIP consultant team",
+      "price": "Rp 4.250.000; Rp 4.000.000 each for 3+ participants paid one week before training",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public registration via GIP form. Hotel name is not stated; group rate requires payment one week before.",
+      "book_url": "https://bit.ly/FormRegistrasiPTGIP",
+      "contact": "021-22830080; WA 0852-1159-7334; WA 0812-9679-1324",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "https://gip-lspro.com/blog/iso-269/training-iso-28000-2022-supply-chain-security-management-system-19-20-november-2026-bandung-26-27-november-2026-surabaya-2-3-desember-2026-bogor-09-10-desember-2026-jakarta-756"
+        },
+        {
+          "label": "GIP registration form",
+          "url": "https://bit.ly/FormRegistrasiPTGIP"
+        }
+      ],
+      "why": "Security and continuity risks make manual handoffs, supplier records and inventory visibility tangible. Managers can champion process and systems improvements, but it is a commercial class rather than an owner meetup.",
+      "verified": false,
+      "verified_note": "Organizer schedule lists 16–17 Dec 2026 in Bandung and prices. Hotel name and exact address are not stated; reconfirm before paying.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-14-iso28000-ptk-bdg",
+      "name": "Training ISO 28000 — Supply Chain Security Management System (Pusat Training Kesehatan)",
+      "score": 57,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Two-day public ISO workshop",
+      "description": "Pusat Training Kesehatan's ISO 28000 class on securing the supply chain, with PDCA-based risk identification, assessment, mitigation, implementation and review. Designed for warehouse, logistics and supply-chain staff.",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "time": "14 hours over 2 days",
+      "deadline": "Group discount requires payment one week before training",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+berbintang+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "Pusat Training Kesehatan / PT Ganesha Inti Persada",
+      "organizer_url": "https://www.pusattrainingkesehatan.id/",
+      "co_organizers": "",
+      "audience": "Warehouse managers/staff, supply-chain managers/staff and logistics managers/staff",
+      "crowd": "Commercial public class of operations and supply-chain staff; expected size not published",
+      "speakers": "PT Ganesha Inti Persada consultant team",
+      "price": "Rp 4.250.000; Rp 4.000.000 each for 3+ participants paid one week before training",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public registration via GIP form. Hotel name is not stated; group rate requires payment one week before.",
+      "book_url": "https://bit.ly/FormRegistrasiPTGIP",
+      "contact": "021-22830080; WA 0852-1159-7334; WA 0812-9679-1324",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "https://www.pusattrainingkesehatan.id/blog/iso-39/training-iso-28000-supply-chain-security-management-system-23-24-november-2026-bandung-1-2-desember-2026-surabaya-7-8-desember-2026-jakarta-14-15-desember-2026-bandung-21-22-desember-2026-yogyakarta-1146"
+        },
+        {
+          "label": "GIP registration form",
+          "url": "https://bit.ly/FormRegistrasiPTGIP"
+        }
+      ],
+      "why": "Alternate dates for the GIP supply-chain security cohort, giving access to managers handling supplier risk, damaged stock and operational disruptions. Good for discovery on cost and downtime rather than owner networking.",
+      "verified": false,
+      "verified_note": "Organizer schedule lists 14–15 Dec 2026 in Bandung and prices. Hotel name and exact address are not stated; reconfirm before paying.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
     },
     {
       "id": "2026-11-26-pajak-umkm-pp20-bdg",
@@ -688,7 +2220,270 @@
       ],
       "why": "Owners and finance managers facing bookkeeping and invoice pain right as the new tax rule bites: a natural opening for invoicing/finance apps. Ask who is enrolled before paying.",
       "verified": false,
-      "verified_note": "Rolling generic schedule shared across 9 cities; hotel not named; whether the Bandung class actually runs depends on enrolment. Price and contacts from organizer page."
+      "verified_note": "Rolling generic schedule shared across 9 cities; hotel not named; whether the Bandung class actually runs depends on enrolment. Price and contacts from organizer page.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-23-erudite-digital-marketing-jkt",
+      "name": "Pelatihan Digital Marketing / Google Ads (Erudite Training Provider)",
+      "score": 57,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Public workshop (berulang)",
+      "description": "Public workshop digital marketing & Google Ads: strategi penargetan, riset kata kunci, penulisan iklan, analisis kinerja, SEO/SEM/GDN. Fasilitator praktisi bersertifikasi Google. Jadwal berulang (hampir harian); venue & harga diinfo via WhatsApp setelah daftar.",
+      "start": "2026-11-23",
+      "end": "",
+      "time": "09:00 WIB (sesi berulang)",
+      "deadline": "",
+      "venue": "Central Jakarta (venue diinfo via WhatsApp setelah daftar)",
+      "address": "Central Jakarta, Jakarta 10220",
+      "maps_url": "https://maps.google.com/?q=Central+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "Erudite Training Provider",
+      "organizer_url": "https://www.eventbrite.com/o/10850266901",
+      "co_organizers": "",
+      "audience": "Profesional digital marketing, staf marketing perusahaan, pemilik usaha yang ingin pasang Google Ads sendiri",
+      "crowd": "Kelas public workshop berulang; testimoni peserta dari Bank Mandiri, Maybank, CIMB Niaga, Body Shop, Polytron, Prasetiya Mulya",
+      "speakers": "Agus Laifa, S.Kom (praktisi digital marketing sejak 2005, Google AdWords certified)",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Jadwal berulang (hampir harian, 'Tomorrow + 30 more' di Eventbrite); venue & harga diinfo via WhatsApp 08992899628 / hello@erudite.id setelah daftar. Disebut in-person Central Jakarta.",
+      "book_url": "https://www.eventbrite.com/e/digital-marketing-with-google-ads-tickets-1372411332239",
+      "contact": "WA 0899-2899-628; hello@erudite.id; erudite.id",
+      "links": [
+        {
+          "label": "Eventbrite (Google Ads)",
+          "url": "https://www.eventbrite.com/e/digital-marketing-with-google-ads-tickets-1372411332239"
+        },
+        {
+          "label": "Eventbrite (Belajar Digital Marketing)",
+          "url": "https://www.eventbrite.com/e/belajar-digital-marketing-di-jakarta-tickets-47541795791"
+        },
+        {
+          "label": "Organizer",
+          "url": "http://erudite.id/jasa/google-ads.html"
+        }
+      ],
+      "why": "Pemilik usaha & marketer yang belajar Google Ads - pain revenue (jangkauan, order). Bisa jadi buyer website/katalog/SEO atau WA automation; tapi audiens campuran staf korporat dan jadwal/venue perlu konfirmasi WA.",
+      "verified": false,
+      "verified_note": "Workshop in-person Central Jakarta + fasilitator dikonfirmasi Eventbrite organizer Erudite. Venue persis, harga & tanggal sesi spesifik hanya diinfo via WhatsApp (listing berulang).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-17-manajemen-pergudangan-gip-bdg",
+      "name": "Training Manajemen Pergudangan (GIP LSPRO)",
+      "score": 56,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Two-day warehouse-management workshop",
+      "description": "Practical warehouse class on receiving, storage, dispatch, stock reporting, returns, damaged goods, layout, stock opname and warehouse staff management. Targets logistics staff and supervisors responsible for daily stock balance and productivity.",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "time": "14 hours over 2 days",
+      "deadline": "",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+berbintang+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "PT Ganesha Inti Persada (LSPRO)",
+      "organizer_url": "https://gip-lspro.com/",
+      "co_organizers": "",
+      "audience": "Logistics staff and supervisors responsible for warehouse operations",
+      "crowd": "Commercial public class of warehouse/logistics staff; expected size not published",
+      "speakers": "GIP consultant team",
+      "price": "Rp 4.250.000 offline; Rp 3.500.000 online",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public registration via GIP form. Hotel name is not stated.",
+      "book_url": "https://bit.ly/FormRegistrasiPTGIP",
+      "contact": "WA 0811-996-1224; WA 0812-9679-1224",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "https://gip-lspro.com/blog/pergudangan-296/training-manajemen-pergudangan-19-20-november-2026-bandung-26-27-november-2026-surabaya-3-4-desember-2026-medan-10-11-desember-2026-jakarta-17-18-desember-2026-bandung-828"
+        },
+        {
+          "label": "GIP registration form",
+          "url": "https://bit.ly/FormRegistrasiPTGIP"
+        }
+      ],
+      "why": "Closely matches the user's inventory-loss and manual-process pain points: stock discrepancies, receiving, layout and reporting. Useful for managers who can quantify monthly stock loss or staff-hours.",
+      "verified": false,
+      "verified_note": "Organizer lists 17–18 Dec 2026 in Bandung and offline/online prices. Hotel name and exact address are not stated; reconfirm before paying.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-07-spectra-digital-marketing-growth-bdg",
+      "name": "Digital Marketing Strategy & Implementation for Business Growth (Spectra public training, Bandung)",
+      "score": 56,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang strategi dan implementasi digital marketing untuk pertumbuhan bisnis — diikuti owner bisnis dan profesional marketing yang ingin menaikkan penjualan lewat kanal digital.",
+      "start": "2026-12-07",
+      "end": "2026-12-08",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/66826/digital-marketing-strategy-and-implementation-for-business-growth",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/66826/digital-marketing-strategy-and-implementation-for-business-growth"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Peserta datang dengan pain revenue (leads, closing, reach) — persis wilayah penawaran user: website cepat + SEO, katalog, dan WA follow-up; owner yang bayar sendiri kelas ini punya wewenang beli.",
+      "verified": false,
+      "verified_note": "Tanggal (7–8 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": [],
+      "prep": {
+        "who": "Owner bisnis dan manajer marketing yang ikut kelas digital marketing untuk menaikkan penjualan. Pain: konten/iklan tidak menghasilkan, website lambat atau tidak muncul di Google, prospek masuk tapi tidak ter-follow up.",
+        "icebreakers": [
+          "Bisnisnya apa, Pak/Bu? Channel digital yang paling jalan selama ini yang mana?",
+          "Ikut kelas ini lagi cari apa — leads baru, closing, atau brand awareness?",
+          "Sudah punya website sendiri atau masih andalkan marketplace/IG?"
+        ],
+        "questions": {
+          "cost": [
+            "Berapa jam per minggu habis buat bikin konten dan balas prospek manual?",
+            "Iklan jalan terus — pernah hitung berapa persen prospek yang benar-benar di-follow up?",
+            "Admin yang pegang chat/WA berapa orang? Kewalahan tidak kalau order naik?"
+          ],
+          "revenue": [
+            "Website atau katalog sekarang loading-nya cepat? Pernah cek muncul di pencarian Google?",
+            "Prospek yang masuk dicatat di mana — ada yang nurture ulang atau hilang?",
+            "Kalau ada halaman cepat + SEO yang nangkep pencarian 'produk + kota', kira-kira ngaruh ke order?"
+          ]
+        },
+        "one_liner": "Saya bikin website & katalog bisnis yang cepat dan SEO-friendly — di Rumah123 saya pangkas halaman 2MB jadi 200–400KB dengan kenaikan SEO signifikan — plus WA automation buat follow up prospek.",
+        "solution": "Kalau prospek masuk tapi tidak ter-follow up, saya bisa pasangkan halaman cepat + pencatat prospek + follow up WA otomatis supaya tidak ada leads yang menguap.",
+        "follow_up": "Minta WA saat coffee break; dalam 24 jam kirim catatan kecil soal funnel mereka dan tawarkan audit halaman/SEO gratis 15 menit."
+      }
+    },
+    {
+      "id": "2026-12-14-spectra-ai-for-business-bdg",
+      "name": "Artificial Intelligence for Business (Spectra public training, Bandung, sesi Desember)",
+      "score": 56,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Public training / workshop 3 hari",
+      "description": "Kelas publik Spectra Centre tentang AI untuk bisnis (bukan untuk developer) — sesi Desember dari seri yang sama dengan kelas November yang sudah tercatat. Diikuti owner dan manajer yang ingin memakai AI untuk efisiensi dan keputusan bisnis.",
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 9.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra). Sesi November (23–25 Nov) sudah tercatat terpisah.",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/65969/artificial-intelligence-for-business",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/65969/artificial-intelligence-for-business"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Owner/manajer yang secara eksplisit cari AI untuk bisnis — audiens paling siap mendengar penawaran AI helper (RAG atas dokumen/produk) dan otomatisasi admin; engineer tetap minoritas di kelas bisnis seperti ini.",
+      "verified": false,
+      "verified_note": "Tanggal (14–16 Des 2026) dan harga Rp9jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-16-spectra-business-dev-marketing-bdg",
+      "name": "Business Development and Marketing Strategy (Spectra public training, Bandung, sesi Desember)",
+      "score": 56,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang business development dan strategi pemasaran — diikuti owner dan manajer yang sedang mencari jalur pertumbuhan baru (sesi November 25–26 juga ada, ini sesi Desember).",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/66628/business-development-and-marketing-strategy",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/66628/business-development-and-marketing-strategy"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Owner & business development manager yang fokus ekspansi — pain revenue (pasar baru, repeat order) cocok dengan penawaran katalog online, SEO, dan WA automation; keputusan beli ada di tangan owner yang hadir.",
+      "verified": false,
+      "verified_note": "Tanggal (16–17 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
     },
     {
       "id": "2026-12-21-spectra-warehousing-inventory-bdg",
@@ -729,7 +2524,243 @@
       ],
       "why": "Warehouse managers with stock-loss and manual-count pain, the exact cost pain you price against. Expensive, and managers rather than owners.",
       "verified": true,
-      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). 21-23 Dec 2026, Rp 9 jt confirmed on course page."
+      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). 21-23 Dec 2026, Rp 9 jt confirmed on course page.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-23-spectra-export-import-procedure-bdg",
+      "name": "Export–Import Procedure 2026 (Spectra public training, Bandung)",
+      "score": 55,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "export",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang prosedur ekspor-impor: fasilitas kepabeanan, Incoterms, metode pembayaran internasional (L/C), dokumen transportasi, dan penyelesaian dokumen komersial untuk menekan biaya tak terduga dalam transaksi ekspor-impor.",
+      "start": "2026-11-23",
+      "end": "2026-11-24",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; Spectra menyatakan kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; kelas publik terbuka untuk umum. Tanggal bisa bergeser menyesuaikan jadwal trainer dan jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/58871/export-import-procedure-2026",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/58871/export-import-procedure-2026"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Kelas kecil berisi staf/manajer ekspor-impor, ekspedisi, dan importir — pintu masuk ke perusahaan dagang & manufaktur yang butuh sistem dokumen dan tracking; beberapa owner importir biasanya hadir.",
+      "verified": false,
+      "verified_note": "Tanggal (23–24 Nov 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hanya disebut 'hotel berbintang' tanpa nama; jadwal bisa berubah menurut kebijakan tertulis Spectra.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-09-spectra-export-import-incoterms-bdg",
+      "name": "Export Import Procedure – Incoterms 2026 (Spectra public training, Bandung)",
+      "score": 55,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "export",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre: prosedur ekspor-impor update Incoterms 2026, fasilitas kepabeanan (KITE, kawasan berikat, vooruitslag), L/C dan metode pembayaran internasional, B/L/AWB, Certificate of Origin & FTA, portal INSW dan lartas — untuk meminimalisir high cost dan biaya tak terduga.",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "Eksekutif, supervisor, senior staf ekspor-impor perusahaan eksportir/importir, perusahaan pelayaran, pengusaha jasa titipan (ekspedisi), bank, lembaga pembiayaan ekspor-impor, PPJK",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta (pernyataan tertulis Spectra)",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form pendaftaran di halaman detail atau WA; penawaran resmi menyusul dari marketing Spectra. Tanggal bisa berubah menyesuaikan trainer & jumlah peserta; pelaksanaan di hotel berbintang.",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/66950/export-import-procedure-incoterms-2026",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Detail, silabus & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/66950/export-import-procedure-incoterms-2026"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Audiens resmi: eksekutif & senior staf ekspor-impor, ekspedisi, bank, PPJK — secondary buyer yang bisa jadi champion sistem dokumen/tracking; owner importir/eksportir juga sering ikut kelas ini.",
+      "verified": false,
+      "verified_note": "Tanggal (Rabu–Kamis 9–10 Des 2026), harga Rp8jt, jam 09.00–16.00, dan audiens dikonfirmasi di halaman detail spectracentre.com; venue hanya 'hotel berbintang' tanpa nama; tanggal bisa berubah (kebijakan tertulis).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-08-spectra-business-plan-bdg",
+      "name": "How to Write A Business Plan (Spectra public training, Bandung)",
+      "score": 55,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang menyusun business plan — diikuti calon pengusaha dan owner bisnis yang sedang merencanakan ekspansi atau mencari pembiayaan.",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/67020/how-to-write-a-business-plan",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/67020/how-to-write-a-business-plan"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Calon pengusaha & owner yang sedang menyusun rencana bisnis/ekspansi — momen tepat menawarkan sistem kasir/stok/keuangan sebagai fondasi operasional rencana mereka.",
+      "verified": false,
+      "verified_note": "Tanggal (8–9 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-10-spectra-corporate-tax-coretax-bdg",
+      "name": "Corporate Tax Management: Strategic Tax Planning, Compliance, Risk Management & Coretax Implementation (Spectra public training, Bandung)",
+      "score": 55,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang manajemen pajak korporat: tax planning strategis, kepatuhan, manajemen risiko, dan implementasi Coretax — topik pajak yang sedang trending di kalangan finance perusahaan dan owner bisnis.",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/66701/corporate-tax-management-strategic-tax-planning-compliance-risk-management-and-coretax-implementation",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/66701/corporate-tax-management-strategic-tax-planning-compliance-risk-management-and-coretax-implementation"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Finance manager, konsultan pajak, dan owner yang pusing Coretax/kepatuhan — pintu ke sistem pembukuan & invoicing yang rapi; konsultan pajak juga referrer yang kuat.",
+      "verified": false,
+      "verified_note": "Tanggal (10–11 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-16-spectra-ppic-bdg",
+      "name": "Production Planning and Inventory Management (Spectra public training, Bandung, sesi Desember)",
+      "score": 55,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "manufacturing",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang perencanaan produksi dan manajemen inventory untuk manufaktur — sesi Desember dari kelas yang sesi November-nya (25–26 Nov) sudah tercatat. Audiens: praktisi PPIC, produksi, dan gudang pabrik.",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/67241/production-planning-and-inventory-management",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/67241/production-planning-and-inventory-management"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Manajer PPIC/produksi/gudang pabrik (Bandung = kota manufaktur tekstil & makanan) — champion kuat untuk sistem inventory/stock-loss yang user bangun; owner pabrik kadang ikut langsung.",
+      "verified": false,
+      "verified_note": "Tanggal (16–17 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
     },
     {
       "id": "2026-12-16-gip-procurement-bdg",
@@ -770,7 +2801,55 @@
       ],
       "why": "Procurement people from hospitals/hotels/factories: PO, vendor and approval workflows still on Excel/WA are a common pain. Secondary buyers (managers).",
       "verified": false,
-      "verified_note": "Bandung 16-17 Dec 2026 and price listed on organizer blog schedule; hotel not named; class running depends on enrolment."
+      "verified_note": "Bandung 16-17 Dec 2026 and price listed on organizer blog schedule; hotel not named; class running depends on enrolment.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-26-industrial-relation-manager-bdg",
+      "name": "Certified Industrial Relation Manager / Manajer Hubungan Industrial — BNSP",
+      "score": 54,
+      "worth": "no",
+      "worth_reason": "Almost Running status means the class needs one more participant, and Rp 7.900.000 + PPN is far above budget. HR managers are useful secondary prospects, but owners are not the main audience.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Two-day BNSP public training and online assessment",
+      "description": "Industrial-relations training on Pancasila-based employment relations, unions, bipartite/tripartite bodies, company regulations, worker complaints, discipline, outsourcing, engagement and lockouts. Optional BNSP assessment for eligible HR managers.",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "time": "08:00–16:00 WIB over 2 days",
+      "deadline": "",
+      "venue": "Hotel Panen, Bandung",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+Panen+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "Training Center / PT Media Cendekia Utama",
+      "organizer_url": "https://www.trainingcenter.co.id/",
+      "co_organizers": "BNSP (optional online assessment)",
+      "audience": "HR managers and professionals working in industrial relations",
+      "crowd": "Small commercial class; one more participant required before it can run",
+      "speakers": "Isnantyo Widodo, ST; Catur Badihantoro and team",
+      "price": "Rp 7.900.000 offline + 11% PPN; optional online assessment Rp 5.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Almost Running: one more participant is required to reach the minimum. Public pre-registration is non-binding until verification. Certification requires D3+, one year as an HR manager and an HR-manager training certificate; assessment is optional.",
+      "book_url": "https://www.trainingcenter.co.id/certified-industrial-relation-manager-bnsp",
+      "contact": "WA 0813-1433-1331 or 0858-8282-8225",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "https://www.trainingcenter.co.id/certified-industrial-relation-manager-bnsp"
+        },
+        {
+          "label": "Training Center schedules",
+          "url": "https://www.trainingcenter.co.id/jadwal-training-2026-pasti-jalan"
+        }
+      ],
+      "why": "HR and operations managers can reveal costly manual HR/admin work and become internal champions for software. However, the class is not guaranteed yet and is very expensive for uncertain owner access.",
+      "verified": true,
+      "verified_note": "Organizer confirms Hotel Panen on 26–27 Nov 2026, Rp7.9m + PPN and Almost Running status. It needs one more participant; optional assessment eligibility is separate.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
     },
     {
       "id": "2026-12-10-spectra-leadership-managerial-bdg",
@@ -815,7 +2894,8 @@
       ],
       "why": "Managers from various Bandung companies; generic topic, so pain discovery is harder.",
       "verified": false,
-      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Date/price taken from the Bandung schedule listing only; course page not opened."
+      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Date/price taken from the Bandung schedule listing only; course page not opened.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-10-spectra-budgeting-cost-control-bdg",
@@ -856,7 +2936,147 @@
       ],
       "why": "Finance people who live in spreadsheets and chase cost data from other departments; fits finance/bookkeeping apps.",
       "verified": false,
-      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Date/price from Bandung schedule listing only; course page not opened."
+      "verified_note": "Spectracentre public class: venue is an unnamed starred hotel in Bandung; the page says dates can shift with trainer availability/participant count. Classmates are typically company-sponsored staff, so the room may be small (1-10 people). Date/price from Bandung schedule listing only; course page not opened.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-11-25-kontan-scp-bootcamp-jkt",
+      "name": "Supply Chain Planner Bootcamp (Kontan Academy)",
+      "score": 53,
+      "worth": "no",
+      "worth_reason": "Rp 6.500.000 — 26x di atas budget per-acara Rp 250.000. Audiens sangat cocok (planner, PPIC, gudang, logistik), tetapi biayanya tidak masuk akal untuk berburu klien; nilainya hanya jika dipakai sebagai investasi kompetensi pribadi.",
+      "region": "jabodetabek",
+      "city": "Jakarta Barat",
+      "category": "ops",
+      "format": "Bootcamp 2 hari",
+      "description": "Bootcamp intensif dua hari oleh Efrata Denny (MIT Alumni Affiliate) tentang perencanaan supply chain end-to-end: demand planning dan forecasting, supply, inventory, distribusi, produksi, transportasi, purchasing, sampai Sales & Operations Planning (S&OP), dengan studi kasus, simulasi bisnis, dan 1 jam konsultasi grup online pasca-pelatihan.",
+      "start": "2026-11-25",
+      "end": "2026-11-26",
+      "time": "09:00-17:00 WIB",
+      "deadline": "",
+      "venue": "Hotel Santika Premiere Slipi",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+Santika+Premiere+Slipi+Jakarta",
+      "distance": "Dari Bandung ~150 km, sekitar 3 jam (kereta ke Palmerah + taksi)",
+      "organizer": "Kontan Academy (KONTAN - KG Media)",
+      "organizer_url": "https://store.kontan.co.id/kontan-academy",
+      "co_organizers": "",
+      "audience": "Supply/Demand/Inventory/Production/Material/Distribution Planner, PPIC, Procurement Officer, Warehouse & Logistics Supervisor, Supply Chain Analyst, Operations Supervisor, supervisor-manajer fungsi supply chain planning",
+      "crowd": "Praktisi supply chain perusahaan menengah-besar; ukuran kelas tidak dipublikasikan",
+      "speakers": "Efrata Denny, ST, M.Com, M.IS, M.Ak, MMSCM (MIT Alumni Affiliate)",
+      "price": "Rp 6.500.000 (promo 18,75% dari harga normal Rp 8.000.000)",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Terbuka untuk umum (beli tiket online); jauh di atas budget per-acara. Bonus konsultasi grup online 1 jam pasca-bootcamp.",
+      "book_url": "https://store.kontan.co.id/product/supply-chain-planner-bootcamp",
+      "contact": "WA 0813 1111 6063 (panitia Kontan Academy)",
+      "links": [
+        {
+          "label": "Halaman produk resmi",
+          "url": "https://store.kontan.co.id/product/supply-chain-planner-bootcamp"
+        }
+      ],
+      "why": "Kelas berisi persis orang yang merasakan pain inventory dan planning setiap hari — pengguna akhir dan sponsor internal sistem perencanaan; sayang harganya jauh melampaui budget per-acara.",
+      "verified": true,
+      "verified_note": "Tanggal (25-26 Nov 2026), waktu, venue, harga, dan pembicara dikonfirmasi di halaman produk resmi store.kontan.co.id untuk edisi 2026.",
+      "scanned_with": "glm-5.3",
+      "also_found_by": [
+        "qwen4-max"
+      ]
+    },
+    {
+      "id": "2026-12-12-manajer-sdm-expertindo-bdg",
+      "name": "Manajer SDM – BNSP (Expertindo People Analytics)",
+      "score": 52,
+      "worth": "no",
+      "worth_reason": "Almost Running and hotel/running details are unconfirmed; Rp 7.900.000 + PPN is far above budget. HR managers are secondary prospects, not owners.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "training",
+      "format": "Two-day HR/people-analytics public training",
+      "description": "People-analytics training for HR managers and staff: HR data governance, KPI and metrics, Excel dashboards, workforce and talent analytics, employee engagement, turnover analysis and data-driven implementation. BNSP certification is mentioned in the organizer schedule; the course page covers practical people analytics.",
+      "start": "2026-12-12",
+      "end": "",
+      "time": "2 days (08:00–16:00 for offline class)",
+      "deadline": "",
+      "venue": "Bandung (hotel to be confirmed)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+training+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "PT Expertindo Training & Consulting",
+      "organizer_url": "https://expertindo-training.com/",
+      "co_organizers": "BNSP (per organizer schedule)",
+      "audience": "HR managers, HR specialists, SDM staff, data analysts and professionals making data-driven HR decisions",
+      "crowd": "Commercial public class; Almost Running, expected size and employer mix not published",
+      "speakers": "Expertindo senior trainer/consultant team",
+      "price": "Rp 7.900.000 offline + 11% PPN",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Almost Running. Public registration via Expertindo form; exact hotel and whether the cohort proceeds must be reconfirmed. Offline option requires at least two participants.",
+      "book_url": "http://bit.ly/PendaftaranExpertindo",
+      "contact": "Devinta 0895-8063-96874; Agung 0853-2607-5006; Anis 0853-8553-2986",
+      "links": [
+        {
+          "label": "People Analytics course",
+          "url": "https://expertindo-training.com/pelatihan-people-analytics/"
+        },
+        {
+          "label": "Organizer schedule (12 Dec Bandung)",
+          "url": "https://expertindo-training.com/jadwal-training/"
+        }
+      ],
+      "why": "Participants own HR reporting and manual admin, so custom dashboards and simple finance/HR workflow tools are relevant. The uncertain running status and high fee make it lower priority.",
+      "verified": false,
+      "verified_note": "Organizer schedule lists Manajer SDM on 12 Dec 2026 in Bandung as Almost Running. Exact hotel and current running status are unconfirmed; course page gives the Rp7.9m + PPN offline option.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-11-30-ppm-cpof-procurement-jkt",
+      "name": "Certified Procurement Officer (CPOf) BNSP - Batch 30 Nov-18 Des 2026 (PPM Manajemen)",
+      "score": 52,
+      "worth": "no",
+      "worth_reason": "Rp6jt paket offline (24x budget) dan komitmen multi-minggu (30 Nov-18 Des); peserta didominasi staf/officer pengadaan & buyer, bukan pemilik usaha. Nilai jaringan/referrer terbatas untuk target buyer UMKM.",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "Pelatihan + uji sertifikasi BNSP (multi-minggu)",
+      "description": "Program pelatihan & sertifikasi kompetensi pengadaan barang/jasa (SKKNI Pengadaan, Kepmenaker 70/2016). Enam topik: lingkungan pengadaan, kebutuhan & anggaran, memilih penyedia, dokumen pengadaan, kualifikasi penyedia, evaluasi penawaran. Uji via wawancara portofolio (~1 jam). Paket Professional = offline + uji.",
+      "start": "2026-11-30",
+      "end": "2026-12-18",
+      "time": "08:00-17:00 WIB",
+      "deadline": "30 Nov 2026 (batch mulai)",
+      "venue": "Gedung Bina Manajemen (PPM Manajemen), Menteng",
+      "address": "Jl. Menteng Raya No. 9-19, Menteng, Jakarta Pusat 10340",
+      "maps_url": "https://maps.google.com/?q=PPM+Manajemen+Menteng+Jakarta",
+      "distance": "Luar kota, ~3-4 jam dari Bandung (travel Rp300-500rb)",
+      "organizer": "PPM Manajemen (PT Pustaka Binaman Pressindo)",
+      "organizer_url": "https://registrasi.ppm-manajemen.ac.id/product/certification/cpof",
+      "co_organizers": "LSP PPM Manajemen / BNSP",
+      "audience": "Procurement/purchasing officer & staff, buyer, procurement administrator/analyst, sourcing staff, staf UKPBJ",
+      "crowd": "Kelas sertifikasi; profesional pengadaan pemerintah & swasta",
+      "speakers": "Fasilitator PPM Manajemen (bersertifikasi); asesor LSP",
+      "price": "Professional (offline+uji) Rp 6.000.000; Smart (online+uji) Rp 5.000.000; Basic (online tanpa uji) Rp 3.500.000; Uji Perpanjangan Rp 1.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja bisa daftar via portal registrasi PPM. Paket Professional = pelatihan offline + uji di Gedung Bina Manajemen. Syarat uji: min D3, pengalaman pengadaan, sertifikat pelatihan berbasis kompetensi, dokumen portofolio/bukti kerja.",
+      "book_url": "https://registrasi.ppm-manajemen.ac.id/product/certification/cpof",
+      "contact": "PPM Jakarta +62 813 5000 5314; customer@ppm-manajemen.ac.id; sales MEIDHITA +62 813 2020 356",
+      "links": [
+        {
+          "label": "Detail & jadwal batch",
+          "url": "https://registrasi.ppm-manajemen.ac.id/product/certification/cpof"
+        },
+        {
+          "label": "PPM sertifikasi procurement",
+          "url": "https://www.ppm-manajemen.ac.id/ppm-sertifikasi/procurement/"
+        }
+      ],
+      "why": "Profesional pengadaan = target sekunder (procurement) yang bisa jadi champion sistem e-procurement/inventory; tapi bukan pemilik dan tiket sangat mahal + multi-minggu.",
+      "verified": true,
+      "verified_note": "Batch 30 Nov-18 Des 2026, jam 08:00-17:00, venue Gedung Bina Manajemen Jakarta Pusat, pilihan paket & harga dikonfirmasi di portal registrasi PPM (Odoo).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -897,7 +3117,8 @@
       ],
       "why": "Everyone in the room has stock-loss pain; managers can champion a custom inventory tool internally.",
       "verified": true,
-      "verified_note": "Date, time, venue, price, audience confirmed on academy.kontan.co.id."
+      "verified_note": "Date, time, venue, price, audience confirmed on academy.kontan.co.id.",
+      "scanned_with": "claude"
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -938,7 +3159,149 @@
       ],
       "why": "Forecasting needs clean sales and stock data; attendees often run it in spreadsheets.",
       "verified": true,
-      "verified_note": "Confirmed on academy.kontan.co.id."
+      "verified_note": "Confirmed on academy.kontan.co.id.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-12-21-spectra-fleet-driver-bdg",
+      "name": "Operational Fleet & Driver Management (Spectra public training, Bandung)",
+      "score": 51,
+      "worth": "no",
+      "worth_reason": "Skor 51 < 55: bobot ops 6 dan harga Rp8jt jauh di atas budget; audiens manajer operasional/armada (secondary buyer). Sangat cocok dengan pain delivery/fleet/routing yang user serang — pertimbangkan jika ada budget lebih.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre (topik baru) tentang manajemen armada dan driver operasional — diikuti praktisi operasional, distribusi, dan logistik perusahaan.",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/88039/operational-fleet-and-driver-management",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/88039/operational-fleet-and-driver-management"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Persis pain yang user serang (delivery/fleet/routing): manajer armada yang hadir bisa jadi champion sistem tracking pengiriman & penjadwalan; tapi bukan owner dan harga kelas jauh di atas budget.",
+      "verified": false,
+      "verified_note": "Tanggal (21–22 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-08-spectra-logistics-scm-bdg",
+      "name": "Logistics and Supply Chain Management (Spectra public training, Bandung)",
+      "score": 50,
+      "worth": "no",
+      "worth_reason": "Skor 50 < 55: audiens mostly manajer/staf logistik & supply chain (secondary buyer, bukan owner), bobot ops hanya 6, dan Rp8jt jauh di atas budget Rp250k. Tetap relevan jika ingin masuk ke lingkar logistik/distribusi Bandung.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Public training / workshop 2 hari",
+      "description": "Kelas publik Spectra Centre tentang manajemen logistik dan supply chain end-to-end — diikuti praktisi logistik, distribusi, dan manufaktur.",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "time": "09:00–16:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel berbintang, nama belum diumumkan)",
+      "organizer": "Spectra Centre",
+      "organizer_url": "https://spectracentre.com",
+      "co_organizers": "",
+      "audience": "",
+      "crowd": "Kelas publik kecil lintas perusahaan; kelas tetap jalan meski hanya 1 peserta",
+      "speakers": "Spectracentre Trainer Team",
+      "price": "Rp 8.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Daftar via form di halaman jadwal atau WA; tanggal bisa bergeser menyesuaikan trainer & jumlah peserta (kebijakan tertulis Spectra).",
+      "book_url": "https://spectracentre.com/public_training/detail_schedule/67151/logistics-and-supply-chain-management",
+      "contact": "WA 0812-8333-6820 / 0812-9537-0690; (021) 8772 8131",
+      "links": [
+        {
+          "label": "Jadwal & pendaftaran (Spectra)",
+          "url": "https://spectracentre.com/public_training/detail_schedule/67151/logistics-and-supply-chain-management"
+        },
+        {
+          "label": "Jadwal Bandung Nov–Des 2026",
+          "url": "https://spectracentre.com/public_training/city_schedule/22/bandung"
+        }
+      ],
+      "why": "Manajer logistik/SCM yang hadir adalah champion potensial untuk sistem inventory, routing, dan fleet — pain yang user serang — tapi mereka bukan pengambil keputusan akhir.",
+      "verified": false,
+      "verified_note": "Tanggal (8–9 Des 2026) dan harga Rp8jt terkonfirmasi di jadwal Bandung 2026 spectracentre.com; venue hotel berbintang tanpa nama; jadwal bisa berubah (kebijakan tertulis Spectra).",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-11-24-pqm-negotiation-purchasing-jkt",
+      "name": "Negotiation Skills for Purchasing Professional (PQM Public Training)",
+      "score": 50,
+      "worth": "no",
+      "worth_reason": "The room is purchasing and operations managers rather than owners, and Rp 5 jt plus VAT is 20x the event budget before travel and two days away from work. Excellent interaction, but weak client-hunting ROI.",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "ops",
+      "format": "Two-day interactive public training with role play",
+      "description": "Practical purchasing-negotiation training on supplier market analysis, buyer–supplier relationships, ZOPA/BATNA, tactics and interpersonal skills. Includes case discussions, simulations and buyer–seller–observer role play.",
+      "start": "2026-11-24",
+      "end": "2026-11-25",
+      "time": "08:30–16:30 WIB",
+      "deadline": "",
+      "venue": "PQM Consultants Building",
+      "address": "Jl. Cempaka Putih Tengah 17 C No. 7A, Jakarta Pusat 10510",
+      "maps_url": "https://maps.app.goo.gl/qLUQsSG8fy6sCXMs7",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer",
+      "organizer": "PQM Consultants",
+      "organizer_url": "https://pqm.co.id/public-training/schedule/",
+      "co_organizers": "",
+      "audience": "Supervisors, managers, senior managers, purchasing professionals and operational staff working with suppliers",
+      "crowd": "Public training class; expected size not stated",
+      "speakers": "Septa Tiar Zulfikar, procurement and supply-chain consultant with 17+ years' experience",
+      "price": "Rp 5.000.000, excluding VAT",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public training; register by WhatsApp. Price is 20x the user's per-event budget and excludes VAT.",
+      "book_url": "https://api.whatsapp.com/send?phone=628111526646&text=Halo%20%F0%9F%98%8A,%20saya%20mau%20daftar%20Public%20Training%20topik%20%E2%80%A6.",
+      "contact": "WA +62 811-1526-646; pqmcons@pqm.co.id; +62 21 425 1887",
+      "links": [
+        {
+          "label": "Official 2026 training page",
+          "url": "https://pqm.co.id/event/negotiation-skills-for-purchasing-professional-2/"
+        },
+        {
+          "label": "PQM public schedule",
+          "url": "https://pqm.co.id/public-training/schedule/"
+        }
+      ],
+      "why": "Purchasing managers can champion supplier-portal and procurement-workflow tools, and role play makes conversation easier than a lecture. The high fee and manager-only audience keep it below the worth threshold.",
+      "verified": true,
+      "verified_note": "2026 dates, times, PQM Building venue, price, trainer, audience and interactive methods confirmed on PQM's official event page; address and phone cross-checked on PQM's site. Instagram was not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
     },
     {
       "venue": "Hotel Santika Premiere Slipi",
@@ -979,7 +3342,8 @@
       ],
       "why": "Factory managers with spreadsheet-based PPIC; useful only for mid/large manufacturing leads.",
       "verified": true,
-      "verified_note": "Confirmed on academy.kontan.co.id."
+      "verified_note": "Confirmed on academy.kontan.co.id.",
+      "scanned_with": "claude"
     },
     {
       "id": "2026-12-09-indonesia-hr-expo-jkt",
@@ -1020,7 +3384,196 @@
       ],
       "why": "Payroll/attendance admin pain is real but this room is saturated with HRIS vendors.",
       "verified": false,
-      "verified_note": "Dates 9-10 Dec come only from a third-party aggregator (cantonfair.net); official site shows no date, venue or price. 2025 edition was in December."
+      "verified_note": "Dates 9-10 Dec come only from a third-party aggregator (cantonfair.net); official site shows no date, venue or price. 2025 edition was in December.",
+      "scanned_with": "claude"
+    },
+    {
+      "id": "2026-12-10-mmd-procurement-vendor-bdg",
+      "name": "Training Procurement Excellence and Vendor Governance (MMD, kelas Bandung)",
+      "score": 49,
+      "worth": "no",
+      "worth_reason": "Skor 49 < 55: audiens campuran manajer pengadaan perusahaan + pejabat pengadaan pemerintah (referrer, bukan owner), bobot ops 6, harga Rp4,5jt di atas budget, dan jadwal rolling — kelas Bandung berjalan tergantung enrolmen.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Bimtek / training 2 hari (tatap muka di hotel)",
+      "description": "Training Mitra Manajemen Daerah (MMD) tentang procurement excellence, strategic sourcing, vendor governance, dan contract lifecycle management, termasuk digital procurement/e-procurement. Jadwal rolling 2026 mencakup kelas Bandung 26–27 Nov, 3–4 Des, 10–11 Des, dan 17–18 Des; entri ini untuk sesi Bandung 10–11 Desember 2026.",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "time": "",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city, Bandung (hotel belum disebut)",
+      "organizer": "Mitra Manajemen Daerah (MMD) — infoagendabimtek.com",
+      "organizer_url": "https://www.infoagendabimtek.com/",
+      "co_organizers": "",
+      "audience": "Direktur dan Manajer Pengadaan, Procurement Manager/Officer, Supply Chain Manager, Vendor Management Officer, Contract Management Officer, Legal Officer, Internal Auditor, Risk Management Officer, Pejabat Pengadaan BUMN/BUMD/BLUD/Instansi Pemerintah, profesional pengadaan",
+      "crowd": "Kelas bimtek 2 hari; peserta dari pemerintah daerah, BUMN/BUMD, dan swasta (jumlah tidak disebutkan)",
+      "speakers": "Narasumber dari kementerian/praktisi/expert profesional (nama tidak disebutkan)",
+      "price": "Rp 4.500.000 (non-penginapan); Rp 5.500.000 full fasilitas penginapan 3 malam; Rp 3.000.000/peserta in-house; Rp 2.500.000 online Zoom",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Siapa saja boleh daftar via WA admin (0821-1343-5450 / 0853-5520-1878) atau email; pilih kelas tatap muka Bandung 10–11 Des 2026 dari jadwal rolling. Hotel dan kepastian kelas tergantung jumlah pendaftar; biaya bisa berubah sesuai durasi/lokasi.",
+      "book_url": "https://www.infoagendabimtek.com/training-procurement-excellence-and-vendor-governance/",
+      "contact": "WA 0821-1343-5450 / 0853-5520-1878; mmdbimtekpelatihan@gmail.com; (021) 88997129",
+      "links": [
+        {
+          "label": "Halaman training & biaya (MMD)",
+          "url": "https://www.infoagendabimtek.com/training-procurement-excellence-and-vendor-governance/"
+        },
+        {
+          "label": "Jadwal rolling bimtek 2026 (termasuk Bandung)",
+          "url": "https://www.infoagendabimtek.com/jadwal/"
+        }
+      ],
+      "why": "Direktur/manajer pengadaan dan pejabat pengadaan BUMN/pemda — referrer dan champion potensial untuk sistem procurement/vendor management; tapi bukan owner UMKM dan kelas bergantung enrolmen.",
+      "verified": false,
+      "verified_note": "Topik, audiens, harga, dan jadwal rolling (Bandung 10–11 Des 2026 tercantum) dikonfirmasi di halaman resmi infoagendabimtek.com; hotel tidak disebut; jadwal dibagi rata 9 kota sehingga kelas Bandung berjalan tergantung enrolmen; jam tidak dicantumkan.",
+      "scanned_with": "qwen4-max",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-12-09-warehouse-management-bnsp-gip-bdg",
+      "name": "Training Warehouse Management Sertifikasi BNSP (GIP LSPRO)",
+      "score": 48,
+      "worth": "no",
+      "worth_reason": "Rp 9.300.000 is far beyond the event budget, and the audience is warehouse personnel pursuing certification rather than owners/referrers. Attend only for a very targeted ops-prospecting goal.",
+      "region": "bandung",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Three-day BNSP certification training",
+      "description": "BNSP warehouse-management certification class covering stock systems, facility monitoring, induction, team leadership, shipment consolidation, transport needs, data analysis and health/safety procedures. Requires D1–D3 education plus checker-level competence or two years' storage experience.",
+      "start": "2026-12-09",
+      "end": "2026-12-11",
+      "time": "3 days",
+      "deadline": "",
+      "venue": "Bandung (hotel not named)",
+      "address": "",
+      "maps_url": "https://maps.google.com/?q=Hotel+berbintang+Bandung",
+      "distance": "In city, ~20–30 min",
+      "organizer": "PT Ganesha Inti Persada (LSPRO)",
+      "organizer_url": "https://gip-lspro.com/",
+      "co_organizers": "BNSP (certification)",
+      "audience": "Personnel handling planning, receiving, storage and product dispatch",
+      "crowd": "Commercial certification class; expected size and employer mix not published",
+      "speakers": "GIP consultant team",
+      "price": "Rp 9.300.000 offline; Rp 8.000.000 online",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Anyone meeting the requirements can apply through GIP form: D1–D3 education, checker-level competence or 2 years' storage experience, plus supporting work documents and company reference. Hotel is not stated.",
+      "book_url": "https://bit.ly/FormRegistrasiPTGIP",
+      "contact": "021-22830080; WA 0811-996-1224; WA 0812-9679-1324",
+      "links": [
+        {
+          "label": "Organizer course and schedule",
+          "url": "http://gip-lspro.com:8069/blog/pergudangan-296/training-warehouse-management-sertifikasi-bnsp-16-18-november-2026-bandung-23-25-november-2026-malang-2-4-desember-2026-jakarta-09-11-desember-2026-bandung-921"
+        },
+        {
+          "label": "GIP registration form",
+          "url": "https://bit.ly/FormRegistrasiPTGIP"
+        }
+      ],
+      "why": "Certification brings warehouse staff with concrete stock and process problems, but price and certification focus make casual client-finding poor value.",
+      "verified": false,
+      "verified_note": "Organizer lists 9–11 Dec 2026 in Bandung and prices. Hotel name and current running status are not stated; eligibility documents and class confirmation must be checked with GIP.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-11-24-pqm-supervisory-management-jkt",
+      "name": "Supervisory Management: Enhancing Managerial Skills and Leadership (PQM)",
+      "score": 47,
+      "worth": "no",
+      "worth_reason": "First-line managers and supervisor candidates are secondary buyers, while Rp 6.5 jt plus VAT is 26x budget and the class runs for three weekdays. Useful interactions, but not a sensible prospecting spend.",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "training",
+      "format": "Three-day interactive public training",
+      "description": "Supervisory-management course on the POAC management cycle, team mapping, effective communication and continuous improvement. Uses interactive lectures, case studies, group activities and pre/post tests.",
+      "start": "2026-11-24",
+      "end": "2026-11-26",
+      "time": "08:30–16:30 WIB",
+      "deadline": "",
+      "venue": "PQM Consultants Building",
+      "address": "Jl. Cempaka Putih Tengah 17 C No. 7A, Jakarta Pusat 10510",
+      "maps_url": "https://maps.app.goo.gl/qLUQsSG8fy6sCXMs7",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer; three consecutive class days",
+      "organizer": "PQM Consultants",
+      "organizer_url": "https://pqm.co.id/public-training/schedule/",
+      "co_organizers": "",
+      "audience": "Supervisors, first-line managers, section heads and supervisor candidates",
+      "crowd": "Public training class; expected size not stated",
+      "speakers": "Fauzan Triadi",
+      "price": "Rp 6.500.000, excluding VAT",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public training; register by WhatsApp. Price is 26x the user's per-event budget and excludes VAT.",
+      "book_url": "https://api.whatsapp.com/send?phone=628111526646&text=Halo%20%F0%9F%98%8A,%20saya%20mau%20daftar%20Public%20Training%20topik%20%E2%80%A6.",
+      "contact": "WA +62 811-1526-646; pqmcons@pqm.co.id; +62 21 425 1887",
+      "links": [
+        {
+          "label": "Official 2026 training page",
+          "url": "https://pqm.co.id/event/supervisory-management-enhancing-managerial-skills-and-leadership-nov/"
+        },
+        {
+          "label": "PQM public schedule",
+          "url": "https://pqm.co.id/public-training/schedule/"
+        }
+      ],
+      "why": "Supervisors see manual coordination and reporting pain up close and group activities aid conversation. However, they rarely control software purchasing and the fee is disproportionate to the user's goal.",
+      "verified": true,
+      "verified_note": "2026 dates, times, venue, price, trainer, audience and methods confirmed on PQM's official event page; address and phone cross-checked on PQM's site. Instagram was not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
+    },
+    {
+      "id": "2026-11-23-pqm-lean-six-sigma-green-belt-jkt",
+      "name": "Lean Six Sigma Green Belt Certification (PQM Public Training)",
+      "score": 43,
+      "worth": "no",
+      "worth_reason": "Relevant operations audience, but Rp 12 jt plus VAT is 48x budget and the course consumes five working days. Manager-level leads do not justify that cost for this client search.",
+      "region": "jabodetabek",
+      "city": "Jakarta Pusat",
+      "category": "training",
+      "format": "Five-day certification training with Minitab and project simulation",
+      "description": "Lean Six Sigma Green Belt training on DMAIC, project selection, statistical analysis, improvement and control. Participants practise with Minitab, simulations and a project assignment.",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "time": "08:30–16:30 WIB",
+      "deadline": "",
+      "venue": "PQM Consultants Building",
+      "address": "Jl. Cempaka Putih Tengah 17 C No. 7A, Jakarta Pusat 10510",
+      "maps_url": "https://maps.google.com/?q=PQM+Consultants+Building+Jakarta",
+      "distance": "From Bandung: ~3–4 h total including Jakarta transfer; five consecutive class days",
+      "organizer": "PQM Consultants",
+      "organizer_url": "https://pqm.co.id/public-training/schedule/",
+      "co_organizers": "",
+      "audience": "Managers, leaders, management-system, business-process-improvement and operations-management professionals",
+      "crowd": "Public certification class; expected size not stated",
+      "speakers": "Ni Made Hindita, S.Si, M.M, LSSMBB; Alda Octavia, LSSMBB",
+      "price": "Rp 12.000.000, excluding VAT",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Public training; register by WhatsApp. Price is 48x the user's per-event budget, excludes VAT, and requires five days.",
+      "book_url": "https://api.whatsapp.com/send?phone=628111526646&text=Halo%20%F0%9F%98%8A,%20saya%20mau%20daftar%20Public%20Training%20topik%20%E2%80%A6.",
+      "contact": "WA +62 811-1526-646; pqmcons@pqm.co.id; +62 21 425 1887",
+      "links": [
+        {
+          "label": "Official 2026 training page",
+          "url": "https://pqm.co.id/event/lean-six-sigma-green-belt-nov/"
+        },
+        {
+          "label": "PQM public schedule",
+          "url": "https://pqm.co.id/public-training/schedule/"
+        }
+      ],
+      "why": "Operations-improvement managers have exactly the cost-reduction and measurement problems custom systems can support. Nevertheless, the certification premium and five-day commitment make this a poor prospecting purchase.",
+      "verified": true,
+      "verified_note": "2026 dates, times, venue, price, trainers, target audience and methods confirmed on PQM's official event page; address and phone cross-checked on PQM's site. Instagram was not checked.",
+      "scanned_with": "kimi-k3.1-pro",
+      "also_found_by": []
     }
   ]
 }
