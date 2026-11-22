@@ -1,6 +1,6 @@
 ---
 name: find-event
-description: Find the nearest worthwhile business events (UMKM/SME, export-import, manufacturing, property/finance/franchise, operations/supply chain, business training, business communities) in Bandung and Jakarta only where a software engineer can meet business owners and land clients. Runs the scan in a separate event-scanner subagent, writes networking prep, keeps a log, publishes events to GitHub Pages, and runs post-event debriefs that re-weight future rankings. Use when the user says "find event", "cari event", "what events are coming up", "debrief", or "mark event as going/attended".
+description: Find the nearest worthwhile business events (UMKM/SME, export-import, manufacturing, property/finance/franchise, operations/supply chain, business training, business communities) in Bandung and Jakarta only where a software engineer can meet business owners and land clients. Runs the scan in parallel scanner subagents on 3 models (Qwen4 Max, Kimi K3.1 Pro, GLM 5.3), labels every event with the model that scanned it, writes networking prep, keeps a log, publishes events to GitHub Pages, and runs post-event debriefs that re-weight future rankings. Use when the user says "find event", "cari event", "what events are coming up", "debrief", or "mark event as going/attended".
 ---
 
 # Find Event: finding clients at business events
@@ -55,18 +55,25 @@ Work from `F:\Personal\event`. Read first:
 
 ## Mode: Find
 
-### 1. Dispatch one scanner subagent per location (every run)
+### 1. Dispatch scanner subagents: 2 regions × 3 models (every run)
 
-**Every run spawns a separate `event-scanner` subagent for each location, all in
-parallel**, so each region gets a full search and their pages stay out of this
+**Every run spawns one scanner subagent per region per model, all in parallel**, so each
+region gets a full search from three different models and their pages stay out of this
 conversation. **Only two regions: Bandung and Jakarta.** No other West Java, no online
-events (user's rule, 2026-11-22). Send both Agent calls in **one message**, with
-`subagent_type: "event-scanner"` and `run_in_background: true`:
+events (user's rule, 2026-11-22).
 
-| Region | Covers | Output |
+In opencode, send all **6 Task calls in one message** with these `subagent_type`s
+(defined in `.opencode/agents/`, one model each):
+
+| Region | Covers | Scanner agents → output |
 |---|---|---|
-| `bandung` | Bandung, Cimahi, Kab. Bandung, Bandung Barat, Sumedang/Jatinangor | `scans/<today>/bandung.json` |
-| `jabodetabek` | **DKI Jakarta only** (JIExpo, JIS, JCC, Smesco, Balai Kartini…), same priority as Bandung. Key kept for old scans | `scans/<today>/jabodetabek.json` |
+| `bandung` | Bandung, Cimahi, Kab. Bandung, Bandung Barat, Sumedang/Jatinangor | `event-scanner-qwen` → `scans/<today>/bandung--qwen4-max.json` · `event-scanner-kimi` → `scans/<today>/bandung--kimi-k3.1-pro.json` · `event-scanner-glm` → `scans/<today>/bandung--glm-5.3.json` |
+| `jabodetabek` | **DKI Jakarta only** (JIExpo, JIS, JCC, Smesco, Balai Kartini…), same priority as Bandung. Key kept for old scans | `event-scanner-qwen` → `scans/<today>/jabodetabek--qwen4-max.json` · `event-scanner-kimi` → `scans/<today>/jabodetabek--kimi-k3.1-pro.json` · `event-scanner-glm` → `scans/<today>/jabodetabek--glm-5.3.json` |
+
+Every event carries `scanned_with` = the model that found it (`qwen4-max`,
+`kimi-k3.1-pro`, `glm-5.3`). Legacy single-model runs (Claude Code's `event-scanner`
+agent writing `scans/<today>/<region>.json`) are attributed to `claude`. If the user
+asks for a single model or region, spawn only those.
 
 Event types in scope (category in brackets): UMKM/SME (`umkm`), export/import
 (`export`), manufacturing (`manufacturing`), property/finance/franchise (`property`),
@@ -75,15 +82,18 @@ operations/supply chain/logistics incl. Lean/Six Sigma/ISO/K3/procurement/HR tra
 AI for business (`training`), and open business-community gatherings such as TDA kopdar
 (`community`). Never tech or developer events.
 
-If the user named another home base, center the regions on it. If they asked
-for only one region, spawn only that one. Give **each** scanner in its prompt:
+If the user named another home base, center the regions on it. Give **each** scanner
+in its prompt:
 
 - **its region** (search only that one) and its output path
+- **its model id** for `scanned_with` (the agent file also states it)
 - today's date and the window: today → +30 days, unless the user gave another
 - home base: Bandung, unless the user named another city
 - the Purpose section above: who counts as a potential client, open/apply only
 - the category weights table from `data/debriefs.md`, plus its Learnings section
-- every `id` already in `data/events.md`, so it skips repeats
+- every `id` already in `data/events.md`, so it skips repeats (coverage mode: models
+  hunt for events the other scanners missed; to compare models on the same events,
+  pass only older days' ids instead)
 - the full text of `data/profile.md`, which the prep needs
 - any event the user asked prep for
 
@@ -94,14 +104,16 @@ While they run, tell the user in one line that the scanners are running. Wait fo
 python .claude/skills/find-event/scripts/merge_scans.py scans/<today>
 ```
 
-That writes `scans/<today>/events.json`, drops duplicates and notes missing regions.
+That writes `scans/<today>/events.json`, drops duplicate ids (keeps the higher score,
+`scanned_with` = winning model, `also_found_by` = the other finders) and notes missing
+region/model files.
 
 ### 2. Check the result
 
 Load the merged `scans/<today>/events.json` and confirm every event has
-`id, name, score, region, category, access`. `start` may be `""` only when the
-organizer hasn't published a date. If a region's file is missing or broken, tell the
-user and re-dispatch **that region's** scanner once with the error, then merge again.
+`id, name, score, region, category, access, scanned_with`. `start` may be `""` only when the
+organizer hasn't published a date. If a region/model file is missing or broken, tell the
+user and re-dispatch **that scanner** once with the error, then merge again.
 Never fill gaps yourself from memory. Drop any event that is members-only or
 invite-only.
 
@@ -112,7 +124,8 @@ upcoming, as "Still open from last time" (one line each).
 
 English; event names stay in their original language.
 
-1. Summary table: `# | Event | Date | City | Category | Price | Score | Worth trip`
+1. Summary table: `# | Event | Date | City | Category | Price | Score | Scanner | Worth trip`
+   (Scanner = `scanned_with`, plus `also_found_by` when several models found it)
 2. The **top 3** as short cards: name · score · date/time · venue · organizer ·
    target audience · who can join (open / apply) · ticket + **book link** ·
    which buyers and referrers will be there
@@ -126,6 +139,7 @@ English; event names stay in their original language.
 
 1. Append each new event to `data/events.md` with status `shown`.
    Columns: `id | date | event | city | category | organizer | score | price | link | status | notes`.
+   Start notes with `scanned: <scanned_with>` (add `also: <also_found_by>` when present).
 2. Build both viewers:
    ```bash
    python .claude/skills/find-event/scripts/build_viewer.py            # private: scans/viewer.html (log + debriefs)

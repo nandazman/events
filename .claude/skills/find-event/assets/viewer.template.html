@@ -600,6 +600,7 @@ main { padding-top:22px; padding-bottom:64px; }
         row("Who can join", e.access === "apply" ? "Anyone can apply; organizer selects" + (e.access_note ? ". " + esc(e.access_note) : "") : e.access === "open" ? "Open to anyone who registers" : val("")) +
         row("Contact", val(e.contact)) +
         row("Checked", val(e.verified_note)) +
+        row("Scanned with", val(e.scanned_with) + (e.also_found_by && e.also_found_by.length ? ' <span class="nil">· also found by ' + esc(e.also_found_by.join(", ")) + "</span>" : "")) +
         (links.length ? row("Links", '<ul class="links">' + links.map(function (l) { return "<li>" + link(l.url, l.label) + "</li>"; }).join("") + "</ul>") : "") +
       "</dl>";
   }

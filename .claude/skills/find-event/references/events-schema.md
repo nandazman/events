@@ -48,6 +48,8 @@ The viewer (`assets/viewer.template.html`) reads exactly these keys. Unknown →
       "why": "1–2 lines on client potential",
       "verified": true,                 // false if any key fact is unconfirmed
       "verified_note": "Confirmed on loket.com and @dinaskukmjabar post",
+      "scanned_with": "qwen4-max",      // model that found this event: "claude" | "qwen4-max" | "kimi-k3.1-pro" | "glm-5.3"
+      "also_found_by": ["glm-5.3"],     // set on merge only: other models that found the same event ("" / [] when none)
       "prep": {                          // optional; include for the top 3 and any the user asked for
         "who": "Typical attendee and their daily pains",
         "icebreakers": ["...Bahasa Indonesia..."],
