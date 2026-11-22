@@ -281,6 +281,7 @@ main { padding-top:22px; padding-bottom:64px; }
 .seg-b { font:500 13px var(--mono); padding:0 12px; border:1.5px solid var(--rule); background:var(--card); color:var(--ink-2); border-radius:4px;
   transition:background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 160ms var(--ease-out); }
 .seg-b[aria-pressed="true"] { border-color:var(--ink); background:var(--ink); color:var(--card); }
+.seg-b .pri { font-size:10px; vertical-align:super; margin-left:3px; opacity:0.75; }
 @media (hover:hover) and (pointer:fine) { .seg-b:hover { border-color:var(--ink); } }
 .toggle { font:500 13px var(--mono); color:var(--ink-2); }
 .sw { background:var(--rule); border:1.5px solid var(--ink); width:32px; height:20px; }
@@ -429,7 +430,7 @@ main { padding-top:22px; padding-bottom:64px; }
   function foundBy(e, m) { return e.scanned_with === m || (e.also_found_by || []).indexOf(m) >= 0; }
   var STATUS_LBL = { going:"Going", attended:"Attended", skipped:"Skipped" };
 
-  var state = { run:0, view:"events", region:"all", cat:"all", price:"all", scanner:"all", worth:false, q:"", order:"date", open:{}, first:true };
+  var state = { run:0, view:"events", region:"all", cat:"all", price:"all", scanner:"all", worth:false, q:"", sort:["date"], open:{}, first:true };
 
   /* ---------- helpers ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -446,17 +447,20 @@ main { padding-top:22px; padding-bottom:64px; }
   function subName(n) { var m = /\(([^)]+)\)/.exec(n || ""); return m ? m[1] : ""; }
   function shortPrice(p) { if (!p || /^not stated/i.test(p)) return ""; var s = p.split(/\s\(/)[0]; return s.length > 34 ? s.slice(0, 32) + "…" : s; }
   /* Price band for the filter: "free", "budget" (<= Rp250k, the user's budget), "over", or "" when unknown. */
-  function priceBand(e) {
+  function priceValue(e) {
     var p = String(e.price || "");
-    if (/^\s*(free|gratis)(?![a-z])/i.test(p)) return "free";
+    if (/^\s*(free|gratis)(?![a-z])/i.test(p)) return 0;
     var m = p.match(/Rp\s*([\d.,]+)\s*(jt|juta|rb|ribu|k)?/i);
-    if (m) {
-      var n = parseFloat(m[1].replace(/\.(?=\d{3}(?!\d))/g, "").replace(",", "."));
-      var u = (m[2] || "").toLowerCase();
-      if (u === "jt" || u === "juta") n *= 1e6; else if (u === "rb" || u === "ribu" || u === "k") n *= 1e3;
-      if (n === 0) return "free";
-      return n <= 250000 ? "budget" : "over";
-    }
+    if (!m) return null;
+    var n = parseFloat(m[1].replace(/\.(?=\d{3}(?!\d))/g, "").replace(",", "."));
+    var u = (m[2] || "").toLowerCase();
+    if (u === "jt" || u === "juta") n *= 1e6; else if (u === "rb" || u === "ribu" || u === "k") n *= 1e3;
+    return n;
+  }
+  function priceBand(e) {
+    var n = priceValue(e);
+    if (n === 0) return "free";
+    if (n !== null) return n <= 250000 ? "budget" : "over";
     return e.price_flag ? "over" : "";
   }
   function scoreWord(n) { return n >= 70 ? "Strong" : n >= 55 ? "Good" : n >= 45 ? "Fair" : "Weak"; }
@@ -542,6 +546,30 @@ main { padding-top:22px; padding-bottom:64px; }
   }
   function byDate(a, b) { var x = parse(a.start), y = parse(b.start); if (!x && !y) return (b.score || 0) - (a.score || 0); if (!x) return 1; if (!y) return -1; return x - y || (b.score || 0) - (a.score || 0); }
   function byScore(a, b) { return (b.score || 0) - (a.score || 0); }
+  /* Multi-key sort: state.sort holds keys in click order (first clicked = primary).
+     Natural directions: date asc (no date last), score desc, price asc (unknown last). */
+  var SORTS = { date:"Date", score:"Score", price:"Price" };
+  function sortKeyCmp(k, a, b) {
+    if (k === "score") return (b.score || 0) - (a.score || 0);
+    if (k === "price") {
+      var x = priceValue(a), y = priceValue(b);
+      return (x === null ? Infinity : x) - (y === null ? Infinity : y);
+    }
+    var x = parse(a.start), y = parse(b.start);
+    if (!x && !y) return 0; if (!x) return 1; if (!y) return -1; return x - y;
+  }
+  function makeCmp(chain) {
+    return function (a, b) {
+      for (var i = 0; i < chain.length; i++) { var c = sortKeyCmp(chain[i], a, b); if (c) return c; }
+      return (b.score || 0) - (a.score || 0) || String(a.name).localeCompare(String(b.name));
+    };
+  }
+  function sortSeg() {
+    return '<div class="seg" role="group" aria-label="Sort">' + Object.keys(SORTS).map(function (k) {
+      var i = state.sort.indexOf(k);
+      return '<button class="seg-b" aria-pressed="' + (i >= 0) + '" data-sort="' + k + '">' + SORTS[k] + (i >= 0 ? '<span class="pri">' + (i + 1) + "</span>" : "") + "</button>";
+    }).join("") + "</div>";
+  }
 
   function weekKey(e) {
     var w = when(e);
@@ -720,16 +748,16 @@ main { padding-top:22px; padding-bottom:64px; }
       seg("Price", [["all", "Any price"], ["free", "Free"], ["budget", "Up to Rp250k"], ["over", "Over Rp250k"], ["unknown", "Price not stated"]], state.price) +
       seg("Scanner", [["all", "All scanners"]].concat(scanners.map(function (k) { return [k, SCANNERS[k]]; })), state.scanner) +
       '<div class="ctl-row"><button class="toggle" aria-pressed="' + state.worth + '" data-worth="1"><span class="sw" aria-hidden="true"></span>Worth going only</button>' +
-      seg("Order", [["date", "By date"], ["score", "By score"]], state.order) +
+      sortSeg() +
       '<input type="search" id="q" placeholder="Search events" aria-label="Search events" value="' + esc(state.q) + '">' +
       '<span class="count">' + shown.length + " of " + all.length + "</span></div></div>";
 
     if (!shown.length) { h += '<div class="empty">Nothing matches these filters.</div>'; }
-    else if (state.order === "score") {
-      h += '<section class="group"><div class="list">' + shown.sort(byScore).map(card).join("") + "</div></section>";
+    else if (state.sort[0] !== "date") {
+      h += '<section class="group"><div class="list">' + shown.sort(makeCmp(state.sort)).map(card).join("") + "</div></section>";
     } else {
       var groups = [], idx = {}, n = 0;
-      shown.sort(byDate).forEach(function (e) { var k = weekKey(e); if (!idx[k[0]]) { idx[k[0]] = { k: k, items: [] }; groups.push(idx[k[0]]); } idx[k[0]].items.push(e); });
+      shown.sort(makeCmp(state.sort)).forEach(function (e) { var k = weekKey(e); if (!idx[k[0]]) { idx[k[0]] = { k: k, items: [] }; groups.push(idx[k[0]]); } idx[k[0]].items.push(e); });
       var rank = function (g) { return g.k[0] === "now" ? -1 : g.k[0] === "rolling" ? 999 : g.k[0] === "past" ? 1000 : +g.k[0].slice(1); };
       groups.sort(function (a, b) { return rank(a) - rank(b); });
       groups.forEach(function (g) {
@@ -827,7 +855,12 @@ main { padding-top:22px; padding-bottom:64px; }
       else if (d.cat) { state.cat = d.cat; renderEvents(); }
       else if (d.price) { state.price = d.price; renderEvents(); }
       else if (d.scanner) { state.scanner = d.scanner; renderEvents(); }
-      else if (d.order) { state.order = d.order; renderEvents(); }
+      else if (d.sort) {
+        var si = state.sort.indexOf(d.sort);
+        if (si >= 0) { if (state.sort.length > 1) state.sort.splice(si, 1); }
+        else state.sort.push(d.sort);
+        renderEvents();
+      }
       else if (d.worth) { state.worth = !state.worth; renderEvents(); }
       else if (d.toggle) { toggle(d.toggle); }
       else if (d.jump) { jump(d.jump, !!d.openprep); }
