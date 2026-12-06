@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-06",
+  "home": "Bandung",
+  "window": {
+    "from": "2026-12-06",
+    "to": "2027-01-05"
+  },
+  "sources": "bandung/claude: WebSearch ~35 queries · 10 pages read (WebFetch); Instagram/loket not reachable via search index · jabodetabek/claude: WebSearch ~35 queries (ID+EN) · 8 pages read (ukmindonesia.id, investortrust, industry.co.id, markplusconference.id, auto2000, kumparan, talenta)",
+  "note": "bandung/claude: Thin Bandung calendar for 6 Dec 2026 - 5 Jan 2027: most obvious events are already logged or outside the window. Only 4 new candidates found. · jabodetabek/claude: Jakarta is nearly empty for 6 Dec 2026 - 5 Jan 2027 (year-end lull; the big JIExpo/JCC expos ended in Nov, FLEI/Inacraft/Fortune Summit/GovInsider fall after the window). Only 5 candidates found; 3 are unverified. Jan 22-24 2027 IBOS Expo is in Bekasi (out of scope). Instagram not browsed.",
+  "events": [
+    {
+      "id": "2026-12-14-smesco-dhl-gotrade-export-workshop-jkt",
+      "name": "Export Workshop SMESCO x DHL GoTrade",
+      "score": 72,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "export",
+      "format": "workshop (curated cohort)",
+      "description": "Two-day export workshop by SMESCO Indonesia with DHL GoTrade. Topics: export/import customs permits in destination countries, marketplaces to start exporting, DHL special rates, export financing access. Max 100 participants, selected by curation.",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "time": "",
+      "deadline": "Not stated (limited quota, apply early)",
+      "venue": "Not stated (SMESCO Indonesia is based in Jakarta Selatan; venue unconfirmed)",
+      "address": "",
+      "maps_url": "",
+      "distance": "Jakarta ~3 h by train/car from Bandung; day trip",
+      "organizer": "SMESCO Indonesia",
+      "organizer_url": "https://smesco.go.id",
+      "co_organizers": "DHL GoTrade Program (DHL Group)",
+      "audience": "UMKM experts, active exporters and businesses with export potential (must already have a product and be ready for overseas markets)",
+      "crowd": "Up to 100 curated participants, so small and exporter-dense",
+      "speakers": "Not stated",
+      "price": "Not stated in the publication",
+      "price_flag": false,
+      "access": "apply",
+      "access_note": "Open to UMKM experts, active exporters and export-potential businesses with a ready product; SMESCO curates (max 100). Apply via https://bit.ly/4ABF0Ev. Deadline and selection date not stated. A pure software freelancer may not qualify; the user should apply only if they can honestly show an export-ready business or client, or ask SMESCO about guest attendance.",
+      "book_url": "https://bit.ly/4ABF0Ev",
+      "contact": "No phone/email published; follow IG @smescoindonesia and smesco.go.id",
+      "links": [
+        {
+          "label": "UKMINDONESIA article (23 Nov 2026)",
+          "url": "https://ukmindonesia.id/baca-deskripsi-program/smesco-dan-dhl-gotrade-gelar-workshop-ekspor-1415-desember-2026-untuk-100-peserta"
+        },
+        {
+          "label": "Registration",
+          "url": "https://bit.ly/4ABF0Ev"
+        }
+      ],
+      "why": "Concentrated room of active and aspiring UMKM exporters who need product catalogs, order/invoice handling and export-buyer websites. Small cohort means real conversations, and almost no engineers.",
+      "verified": false,
+      "verified_note": "Single source (ukmindonesia.id). Time, venue, fee and registration deadline unconfirmed; curated selection means a seat is not guaranteed. Check the bit.ly form and @smescoindonesia.",
+      "scanned_with": "claude",
+      "also_found_by": [],
+      "prep": {
+        "who": "Owners of small product businesses (food, craft, fashion, cosmetics) that already sell and want to export. Daily pains: export paperwork and customs permits, quoting and invoicing foreign buyers, tracking shipments and stock across marketplaces and WhatsApp, and finding buyers.",
+        "icebreakers": [
+          "Produk Bapak/Ibu apa dan rencananya mau ekspor ke negara mana?",
+          "Dari materi perizinan tadi, bagian mana yang paling bikin pusing buat usaha Anda?",
+          "Sekarang pesanan dari buyer luar negeri biasanya masuk lewat mana, WhatsApp atau marketplace?"
+        ],
+        "questions": {
+          "cost": [
+            "Untuk bikin invoice dan dokumen ekspor, siapa yang ngerjain dan butuh berapa jam per pengiriman?",
+            "Pernah ada kesalahan data atau dokumen yang bikin pengiriman tertahan atau kena biaya tambahan?",
+            "Stok antara toko, gudang, dan marketplace dicatat manual atau pakai sistem?"
+          ],
+          "revenue": [
+            "Buyer luar negeri sekarang tahu produk Anda dari mana, dan apakah punya katalog yang bisa langsung dikirim?",
+            "Berapa persen calon buyer yang tanya lalu tidak lanjut order, dan kira-kira kenapa?"
+          ]
+        },
+        "one_liner": "Saya engineer yang bikin aplikasi kasir, invoice dan katalog produk untuk usaha kecil, misalnya Nota Toko yang dipakai toko bahan kue, plus katalog web yang cepat untuk buyer luar negeri.",
+        "solution": "Katalog produk berbahasa Inggris yang cepat dibuka plus alur invoice otomatis yang bisa dikirim ke buyer lewat WhatsApp.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang mereka sebut (misalnya invoice ekspor atau katalog), dan tawarkan 15 menit melihat alur kerja mereka secara gratis."
+      }
+    },
+    {
+      "region": "bandung",
+      "scanned_with": "claude",
+      "id": "tbd-rumah-bumn-bri-training-bdg",
+      "name": "Rumah BUMN BRI Bandung: pelatihan & pendampingan UMKM (rutin, harian/mingguan)",
+      "score": 70,
+      "worth": "yes",
+      "worth_reason": "",
+      "city": "Bandung",
+      "category": "umkm",
+      "format": "Small workshops / coaching (recurring)",
+      "description": "Rumah BUMN BRI Bandung (Jl. Jurang) runs free in-person and online trainings for UMKM every day or week on marketing, product development, packaging and digital tools, about 12 participants per session. Also hosts curated business matching (Brilliantpreneur) and BRIncubator.",
+      "start": "",
+      "end": "",
+      "time": "",
+      "deadline": "",
+      "venue": "Rumah BUMN BRI Bandung",
+      "address": "Jl. Jurang, Kota Bandung (per Metro TV; exact number not confirmed)",
+      "maps_url": "https://maps.google.com/?q=Rumah+BUMN+BRI+Bandung+Jl.+Jurang",
+      "distance": "In city, ~20 min",
+      "organizer": "BRI (Rumah BUMN Bandung)",
+      "organizer_url": "https://www.metrotvnews.com/play/KZmC4xjx-rumah-bumn-bandung-bina-10-ribu-umkm-biar-naik-kelas",
+      "co_organizers": "Kementerian Keuangan (Ruang Kita UMKM Fest)",
+      "audience": "UMKM owners in Bandung Raya (about 25,000 registered)",
+      "crowd": "Small cohorts (~12 UMKM per session); owners themselves, almost no engineers",
+      "speakers": "",
+      "price": "Free",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free for UMKM; sign up via Rumah BUMN Bandung Instagram / BRI. Business matching and BRIncubator use a 3-stage curation. No fixed December session dates found, ask which classes run in the coming weeks.",
+      "book_url": "",
+      "contact": "Check Rumah BUMN Bandung Instagram / BRI Bandung office",
+      "links": [
+        {
+          "label": "Kontan, 29 Nov 2026",
+          "url": "https://keuangan.kontan.co.id/news/bri-dampingi-25000-umkm-di-bandung-ada-yang-sukses-tembus-pasar-ekspor"
+        },
+        {
+          "label": "Metro TV",
+          "url": "https://www.metrotvnews.com/play/KZmC4xjx-rumah-bumn-bandung-bina-10-ribu-umkm-biar-naik-kelas"
+        }
+      ],
+      "why": "Small-group classes full of UMKM owners who decide on the spot; the best chance of repeated one-to-one conversation in Bandung this window. Also meets BRI program officers (referrers).",
+      "verified": false,
+      "verified_note": "Program and Jl. Jurang location confirmed in news (Kontan 29 Nov 2026); no dated December session or registration link found. Instagram not opened.",
+      "prep": {
+        "who": "Pemilik UMKM Bandung (kuliner, fesyen, kriya) yang sedang belajar pemasaran dan digital; pusing urus pesanan via WA, catat stok manual, tidak punya website/katalog.",
+        "icebreakers": [
+          "Kak, usaha apa yang lagi dikembangkan? Sudah lama ikut kelas di sini?",
+          "Materi hari ini paling berguna buat usaha Kakak yang mana?",
+          "Biasanya pesanan masuknya lewat apa, WA atau marketplace?"
+        ],
+        "questions": {
+          "cost": [
+            "Nyatat stok dan nota sehari-hari masih manual atau pakai aplikasi? Berapa jam seminggu habis di situ?",
+            "Pernah salah hitung stok atau nota sampai rugi?",
+            "Kalau pesanan banyak lewat WA, ada yang sering terlewat?"
+          ],
+          "revenue": [
+            "Pembeli ulang datangnya dari mana sekarang, dan berapa persen yang balik lagi?",
+            "Sudah punya katalog online atau website untuk calon pembeli baru?",
+            "Kalau mau tembus buyer luar kota/ekspor, apa kendala terbesarnya?"
+          ]
+        },
+        "one_liner": "Saya software engineer di Bandung, bikin aplikasi kasir dan nota untuk toko (Nota Toko untuk toko bahan kue dan plastik) plus otomatisasi WhatsApp supaya admin lebih ringan.",
+        "solution": "Kalau pencatatan stok/nota atau balasan WA memang makan waktu, saya bisa buatkan aplikasi kasir-nota sederhana yang jadi dalam sekitar sebulan.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang mereka sebut, tawarkan lihat gratis 15 menit."
+      }
+    },
+    {
+      "id": "tbd-selasa-ngopi-tda-jaktim-jkt",
+      "name": "Selasa Ngopi / Rabu Ngopi TDA Jakarta Timur (recurring pengusaha kopdar)",
+      "score": 58,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta Timur",
+      "category": "community",
+      "format": "community gathering at a member's business",
+      "description": "Routine informal gatherings of TDA (Tangan Di Atas) Jakarta Timur entrepreneurs, hosted at a member's office or shop each time. Seen: Selasa Ngopi on 3 Mar 2026 at Batavia Uniform (Cakung), Rabu Ngopi on 26 Nov 2025 at PT Sinergi Cakra Sinatria (Duren Sawit).",
+      "start": "",
+      "end": "",
+      "time": "Rabu Ngopi was 10:00-12:00 WIB; Selasa time not stated",
+      "deadline": "",
+      "venue": "Rotates; hosted at a member's business in Jakarta Timur",
+      "address": "",
+      "maps_url": "",
+      "distance": "Jakarta ~3 h from Bandung",
+      "organizer": "TDA Jakarta Timur",
+      "organizer_url": "https://kumparan.com/TDA/tda-jakarta-timur-gelar-selasa-ngopi-dan-launching-road-to-halal-bihalal-2026-26yi4xMwbfg",
+      "co_organizers": "",
+      "audience": "TDA Jakarta Timur members and entrepreneurs; the article mentions members, non-member access unconfirmed",
+      "crowd": "Small (a dozen or so owners per session, estimate); owner-dense",
+      "speakers": "Host member shares business and facility visit",
+      "price": "Not stated (likely free or coffee-only)",
+      "price_flag": false,
+      "access": "apply",
+      "access_note": "Non-member access is not stated. Contact TDA Jakarta Timur committee (or the Rabu Ngopi coordinator) via the TDA Jaktim Instagram/WhatsApp and ask to join as a guest. No December 2026 date found.",
+      "book_url": "",
+      "contact": "Via TDA Jakarta Timur channels; no number published in the article",
+      "links": [
+        {
+          "label": "Selasa Ngopi article (kumparan, Mar 2026)",
+          "url": "https://kumparan.com/TDA/tda-jakarta-timur-gelar-selasa-ngopi-dan-launching-road-to-halal-bihalal-2026-26yi4xMwbfg"
+        },
+        {
+          "label": "TDA Jakarta Timur silaturahmi",
+          "url": "https://kumparan.com/TDA/tda-jakarta-timur-gelar-silaturahmi-pengusaha-26Nr5GwKbvg"
+        }
+      ],
+      "why": "Small, owner-only room with facility visits: you can see a real business's operations and talk to the decision-maker directly. Many TDA members run konveksi, retail and F&B.",
+      "verified": false,
+      "verified_note": "No December 2026 or January 2027 session date found; the latest evidence is from Mar 2026 and Nov 2025. Non-member access unconfirmed. Score is discounted for that.",
+      "scanned_with": "claude",
+      "also_found_by": [],
+      "prep": {
+        "who": "Small-business owners (konveksi, retail, F&B, services) in Jakarta Timur who run their own operations. Daily pains: manual order and stock recording, cash/credit tracking, finding repeat buyers, staff handling admin.",
+        "icebreakers": [
+          "Usaha Bapak/Ibu bergerak di bidang apa, dan sudah berapa lama jalan?",
+          "Saya baru pertama ikut, boleh tahu cerita awal Bapak/Ibu bergabung di TDA?",
+          "Dari tur tempat usaha tadi, bagian mana yang paling repot dikelola setiap hari?"
+        ],
+        "questions": {
+          "cost": [
+            "Pencatatan stok dan nota sekarang dikerjakan siapa, dan butuh berapa jam per minggu?",
+            "Pernah rugi karena stok selisih atau nota salah catat? Kira-kira berapa sebulan?",
+            "Pengiriman atau pengantaran barang diatur manual lewat grup WhatsApp?"
+          ],
+          "revenue": [
+            "Pelanggan repeat order datang dari mana, ada cara untuk mengingatkan mereka order lagi?",
+            "Pesanan baru lebih banyak dari marketplace, WhatsApp, atau jaringan teman?"
+          ]
+        },
+        "one_liner": "Saya engineer, biasa bikin aplikasi kasir dan nota untuk toko kecil, seperti Nota Toko untuk toko bahan kue, dan pengingat WhatsApp otomatis ke pelanggan.",
+        "solution": "Aplikasi nota plus stok sederhana dan pengingat WhatsApp otomatis supaya pencatatan tidak lagi manual.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang diceritakan, tawarkan 15 menit lihat cara mereka mencatat sekarang secara gratis."
+      }
+    },
+    {
+      "id": "2026-12-09-markplus-conference-2027-jkt",
+      "name": "MarkPlus Conference 2027 (12th ASEAN Marketing Summit + 5th Indonesia Marketing Convention)",
+      "score": 57,
+      "worth": "yes",
+      "worth_reason": "",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "training",
+      "format": "conference with networking night",
+      "description": "Two-day marketing and business strategy conference, theme RISE & RACE. Day 1 ASEAN Marketing Summit, Day 2 Indonesia Marketing Convention, closing WOW Night. Targets marketers, business owners, investors.",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "time": "",
+      "deadline": "",
+      "venue": "Day 1: Balai Kota Jakarta; Day 2: Ritz-Carlton Jakarta Pacific Place (per Investortrust report)",
+      "address": "Balai Kota: Jl. Medan Merdeka Selatan 8-9; Ritz-Carlton: Pacific Place, SCBD",
+      "maps_url": "https://maps.google.com/?q=Ritz-Carlton+Jakarta+Pacific+Place",
+      "distance": "Jakarta ~3 h from Bandung",
+      "organizer": "MarkPlus Inc. / Marketeers",
+      "organizer_url": "https://www.markplusconference.id",
+      "co_organizers": "",
+      "audience": "Marketing professionals, business owners and entrepreneurs, investors, academics",
+      "crowd": "Organizer says thousands of attendees; mostly corporate marketers, owners a minority",
+      "speakers": "Hermawan Kartajaya, Christian Sarkar, Adhi S. Lukman (GAPMMI), Transjakarta, Antam, Ismaya Group marketing heads (named at the press conference)",
+      "price": "Regular 2-day Rp 2.500.000; Day 2 only Rp 1.500.000; VIP Gold Rp 5.000.000",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Anyone can buy a ticket on markplusconference.id. Cheapest is Day 2 only at Rp 1.5 jt (includes WOW Night).",
+      "book_url": "https://www.markplusconference.id",
+      "contact": "WA +62 811-1111-2803 (Marketeers)",
+      "links": [
+        {
+          "label": "Official page",
+          "url": "https://www.markplusconference.id"
+        },
+        {
+          "label": "Investortrust report",
+          "url": "https://investortrust.id/business/124343/markplus-conference-2027-bahas-strategi-bisnis-di-tahun-penentuan"
+        },
+        {
+          "label": "Bisnis.com report",
+          "url": "https://market.bisnis.com/read/20261201/192/2025777/markplus-conference-kembali-hadir-usung-tema-rise-race"
+        }
+      ],
+      "why": "Owners and CMOs of mid/large brands in one place, with a networking night, and almost no engineers. But the ticket is 6-10x the Rp250k budget, and the crowd is marketers more than owners.",
+      "verified": true,
+      "verified_note": "Prices from markplusconference.id; dates from 2 news reports. Official page lists no venue; venue taken from Investortrust only.",
+      "scanned_with": "claude",
+      "also_found_by": [],
+      "prep": {
+        "who": "Marketing heads and owners of mid/large brands, consultants, agencies. Pains: proving marketing ROI, customer data scattered across channels, slow reporting, loyalty and CRM follow-up that is still manual.",
+        "icebreakers": [
+          "Dari sesi tadi, mana yang paling bisa langsung dipakai di bisnis Bapak/Ibu?",
+          "Bapak/Ibu dari brand atau industri apa, dan tantangan marketing terbesar tahun depan apa?",
+          "Kalau soal data pelanggan, sekarang dikumpulkan dan dipakai oleh tim lewat apa?"
+        ],
+        "questions": {
+          "cost": [
+            "Laporan penjualan dan marketing masih disusun manual? Berapa jam tim habis per bulan untuk itu?",
+            "Pernah salah target atau salah kirim promo karena data pelanggan tidak rapi? Dampaknya kira-kira berapa?",
+            "Follow-up lead atau pelanggan lewat WhatsApp dikerjakan siapa, dan berapa orang?"
+          ],
+          "revenue": [
+            "Pelanggan yang sudah pernah beli, bagaimana cara mengajak mereka beli lagi?",
+            "Dari lead yang masuk, berapa persen yang benar-benar closing dan di tahap mana paling banyak hilang?"
+          ]
+        },
+        "one_liner": "Saya engineer yang bikin sistem kecil untuk bisnis, dari kasir dan invoice sampai pengingat WhatsApp otomatis, dan saya juga memperbaiki kecepatan dan SEO web (di Rumah123 halaman dari 2MB jadi 200-400KB).",
+        "solution": "Halaman web yang cepat dan SEO-friendly plus follow-up WhatsApp otomatis supaya lead tidak hilang.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang mereka sebut, tawarkan 15 menit melihat website atau alur lead mereka secara gratis."
+      }
+    },
+    {
+      "region": "bandung",
+      "scanned_with": "claude",
+      "id": "2026-12-07-prima-x-ceo-summit-itb-bdg",
+      "name": "PRIMA X CEO Summit ITB 2026",
+      "score": 44,
+      "worth": "no",
+      "worth_reason": "Academic/innovation summit by ITB WRRI (disaster tech exhibition, startup graduation, PRIMA Award); few owner-buyers expected, registration and price unstated.",
+      "city": "Bandung",
+      "category": "community",
+      "format": "Summit / keynote + CEO talk + exhibition",
+      "description": "Two-day ITB summit with keynotes, CEO conversations, talk shows, a disaster technology exhibition, Scholar ITB launch, startup graduation and PRIMA Award. Audience listed as general public.",
+      "start": "2026-12-07",
+      "end": "2026-12-08",
+      "time": "08:00-16:00",
+      "deadline": "",
+      "venue": "Aula Barat & Aula Timur ITB",
+      "address": "Kampus Ganesha, Jl. Ganesa 10, Coblong, Bandung 40132",
+      "maps_url": "https://maps.google.com/?q=Aula+Barat+ITB+Jl.+Ganesa+10+Bandung",
+      "distance": "In city, ~20 min",
+      "organizer": "Kantor WRRI ITB",
+      "organizer_url": "https://itb.ac.id/agenda/info/prima-x-ceo-summit-itb-2026-inovasi-untuk-masa-depan-indonesia-yang-berkelanjutan-dan-inklusif:527",
+      "co_organizers": "",
+      "audience": "Umum (academics, industry leaders, innovators, public)",
+      "crowd": "Unknown; likely academics, students, corporate/industry execs",
+      "speakers": "CEO conversations (names not listed)",
+      "price": "",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Listed as 'Umum peserta' on ITB agenda; registration and price not stated, contact humas@itb.ac.id.",
+      "book_url": "",
+      "contact": "humas@itb.ac.id",
+      "links": [
+        {
+          "label": "ITB agenda",
+          "url": "https://itb.ac.id/agenda/info/prima-x-ceo-summit-itb-2026-inovasi-untuk-masa-depan-indonesia-yang-berkelanjutan-dan-inklusif:527"
+        }
+      ],
+      "why": "Some corporate executives and CEO talk panels, but skewed academic/tech; weak for UMKM owners.",
+      "verified": false,
+      "verified_note": "Date/venue from ITB agenda page only; registration, price and public access not confirmed; no other source found.",
+      "prep": {
+        "who": "Akademisi, eksekutif perusahaan dan inovator; pusing soal hilirisasi riset, pendanaan, dan efisiensi operasional.",
+        "icebreakers": [
+          "Dari industri apa, Pak/Bu? Kenapa tertarik hadir di summit ini?",
+          "Topik CEO talk tadi relevan untuk perusahaan Bapak/Ibu yang mana?",
+          "Biasanya perusahaan Bapak/Ibu kerja sama dengan kampus untuk apa?"
+        ],
+        "questions": {
+          "cost": [
+            "Proses mana di perusahaan yang masih banyak input data manual?",
+            "Berapa jam staf per minggu habis untuk rekap laporan?",
+            "Pernah ada kerugian karena data tidak sinkron antar bagian?"
+          ],
+          "revenue": [
+            "Apa kanal penjualan yang sedang ingin dikembangkan?",
+            "Bagaimana pelanggan menemukan produk Bapak/Ibu sekarang?"
+          ]
+        },
+        "one_liner": "Saya software engineer di Bandung yang membuat sistem kasir, invoice dan otomatisasi WhatsApp untuk bisnis; sebelumnya memangkas halaman portal properti dari 2MB jadi 200-400KB.",
+        "solution": "Kalau ada proses rekap manual yang mahal, saya bisa otomatisasi dengan aplikasi internal kecil.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang mereka sebut, tawarkan lihat gratis 15 menit."
+      }
+    },
+    {
+      "id": "tbd-kadin-ruang-umkm-naik-kelas-roadshow-jkt",
+      "name": "Ruang UMKM Naik Kelas roadshow (Kadin + Garuda Entertainment) - Jakarta stop",
+      "score": 42,
+      "worth": "no",
+      "worth_reason": "No Jakarta date, venue, registration or eligibility published; the roadshow is endorsement-by-artists format, not a business-matching room. Re-check Kadin and Garuda Entertainment channels.",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "umkm",
+      "format": "roadshow / UMKM promotion",
+      "description": "Program launched 23 Nov 2026 at Midaz Senayan Golf by Kadin Indonesia's UMKM deputy chair and Garuda Entertainment. Includes 'Gerebek UMKM' (artists endorse UMKM products free), a UMKM podcast and mentoring; 30-location roadshow through Dec 2026, ending in Jakarta.",
+      "start": "",
+      "end": "",
+      "time": "",
+      "deadline": "",
+      "venue": "Not stated",
+      "address": "",
+      "maps_url": "",
+      "distance": "Jakarta ~3 h from Bandung",
+      "organizer": "Kadin Indonesia (UMKM committee) / Garuda Entertainment",
+      "organizer_url": "https://www.industry.co.id/read/159898/ruang-umkm-naik-kelas-hadirkan-program-mentoring-hingga-endorse-gratis-artis",
+      "co_organizers": "Kementerian UMKM (attended launch)",
+      "audience": "UMKM owners (eligibility not stated)",
+      "crowd": "Unknown",
+      "speakers": "Raden Tedy (Kadin), Aura Jasmin (Garuda Entertainment)",
+      "price": "",
+      "price_flag": false,
+      "access": "apply",
+      "access_note": "How to join is not published. Contact Kadin UMKM committee or Garuda Entertainment.",
+      "book_url": "",
+      "contact": "",
+      "links": [
+        {
+          "label": "Industry.co.id report",
+          "url": "https://www.industry.co.id/read/159898/ruang-umkm-naik-kelas-hadirkan-program-mentoring-hingga-endorse-gratis-artis"
+        }
+      ],
+      "why": "Direct access to UMKM owners and a Kadin referrer, but timing and format are unknown.",
+      "verified": false,
+      "verified_note": "Only a launch article; Jakarta date, venue, registration and eligibility all unconfirmed.",
+      "scanned_with": "claude",
+      "also_found_by": []
+    },
+    {
+      "region": "bandung",
+      "scanned_with": "claude",
+      "id": "2026-12-10-echai-bandung-startup-mixer-bdg",
+      "name": "eChai Bandung Startup Mixer (proposed)",
+      "score": 32,
+      "worth": "no",
+      "worth_reason": "Founder mixer for startups (engineer-heavy), only proposed: needs 10 interested founders and a venue, currently 0 of 10.",
+      "city": "Bandung",
+      "category": "community",
+      "format": "Networking mixer",
+      "description": "Free evening mixer for founders in Bandung, starting with quick introductions. Event goes live only if 10 founders show interest and a venue is confirmed.",
+      "start": "2026-12-10",
+      "end": "",
+      "time": "18:00-20:00",
+      "deadline": "",
+      "venue": "",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city",
+      "organizer": "eChai Ventures",
+      "organizer_url": "https://echai.ventures/events/echai-bandung-startup-mixer-dec-10-2026",
+      "co_organizers": "",
+      "audience": "Founders in Bandung",
+      "crowd": "Small; an earlier October mixer was moved to 12 Nov for low interest",
+      "speakers": "",
+      "price": "Free",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Free and open; show interest via the event page (Google/LinkedIn sign-in).",
+      "book_url": "https://echai.ventures/events/echai-bandung-startup-mixer-dec-10-2026",
+      "contact": "",
+      "links": [
+        {
+          "label": "Event page",
+          "url": "https://echai.ventures/events/echai-bandung-startup-mixer-dec-10-2026"
+        }
+      ],
+      "why": "Founders can buy software, but startup crowd is full of engineers and event may not happen.",
+      "verified": false,
+      "verified_note": "Marked 'Proposed event'; no venue; 0/10 interested at time of reading.",
+      "prep": {
+        "who": "Founder startup Bandung; pusing validasi produk, tim kecil, uang terbatas.",
+        "icebreakers": [
+          "Lagi bangun apa sekarang?",
+          "Sudah punya pelanggan berbayar?",
+          "Bagian mana yang paling bikin waktu habis?"
+        ],
+        "questions": {
+          "cost": [
+            "Pekerjaan admin apa yang masih manual di tim?",
+            "Berapa jam per minggu habis untuk itu?"
+          ],
+          "revenue": [
+            "Dari mana pelanggan pertama didapat?",
+            "Apa kendala terbesar untuk naik omzet?"
+          ]
+        },
+        "one_liner": "Saya software engineer di Bandung, bikin aplikasi kasir, invoice dan otomatisasi WhatsApp untuk bisnis.",
+        "solution": "Kalau ada proses admin yang memakan waktu, saya bisa bikin alat kecil untuk menggantikannya.",
+        "follow_up": "Minta nomor WhatsApp, kirim pesan dalam 24 jam yang mengingatkan masalah yang mereka sebut, tawarkan lihat gratis 15 menit."
+      }
+    },
+    {
+      "id": "2026-12-25-big-bang-festival-jkt",
+      "name": "Big Bang Festival 2026 (year-end warehouse sale + Big Bang Auto Festival)",
+      "score": 30,
+      "worth": "no",
+      "worth_reason": "Consumer bargain-shopping festival and auto bursa; visitors are the general public, exhibitors are sales staff. Low owner-to-engineer fit. Only worth a look if you want to meet brand/UMKM tenants.",
+      "region": "jabodetabek",
+      "city": "Jakarta",
+      "category": "umkm",
+      "format": "consumer expo / bazaar",
+      "description": "12-day year-end shopping and entertainment festival at JIExpo; the 2026 edition adds Big Bang Auto Festival in Hall B2. Earlier editions included brand and UMKM bazaar areas; 2026 UMKM presence not confirmed.",
+      "start": "2026-12-25",
+      "end": "2027-01-05",
+      "time": "",
+      "deadline": "",
+      "venue": "JIExpo Kemayoran",
+      "address": "Jl. Benyamin Sueb, Kemayoran, Jakarta Pusat",
+      "maps_url": "https://maps.google.com/?q=JIExpo+Kemayoran",
+      "distance": "Jakarta ~3 h from Bandung",
+      "organizer": "PT Expo Indonesia Jaya (Expoindo)",
+      "organizer_url": "https://auto2000.co.id/berita-dan-tips/big-bang-auto-festival-2026",
+      "co_organizers": "Rev Matrix Factory (auto partner)",
+      "audience": "General public",
+      "crowd": "Large consumer crowd; exhibitors are brands and some UMKM",
+      "speakers": "",
+      "price": "Not listed (tickets via the BBO app)",
+      "price_flag": false,
+      "access": "open",
+      "access_note": "Public tickets via the BBO app; price unconfirmed.",
+      "book_url": "",
+      "contact": "",
+      "links": [
+        {
+          "label": "Auto2000 article",
+          "url": "https://auto2000.co.id/berita-dan-tips/big-bang-auto-festival-2026"
+        }
+      ],
+      "why": "Low. Some UMKM tenants may be reachable, but at a sales event they are busy.",
+      "verified": false,
+      "verified_note": "Dates and venue from auto-news pages only; ticket price and exhibitor list unconfirmed; UMKM presence for 2026 unconfirmed.",
+      "scanned_with": "claude",
+      "also_found_by": []
+    },
+    {
+      "region": "bandung",
+      "scanned_with": "claude",
+      "id": "2026-12-07-applied-ergonomics-k3-bdg",
+      "name": "Applied Ergonomics at Workplace (public training, 4 days)",
+      "score": 24,
+      "worth": "no",
+      "worth_reason": "Audience is HSE/K3 engineers and plant managers, price Rp 8.25-8.5 juta, low owner density, outside the user's software offer.",
+      "city": "Bandung",
+      "category": "ops",
+      "format": "Public training (4 days)",
+      "description": "Four-day public training on workplace ergonomics for K3/HSE staff, plant and maintenance managers. Run in Bandung hotels in rolling batches (1-4, 7-10, 14-17, 21-24, 28-31 Dec 2026).",
+      "start": "2026-12-07",
+      "end": "2026-12-10",
+      "time": "",
+      "deadline": "",
+      "venue": "Bandung hotel (Kagum Group, Amaroossa, Noor, Grand Setiabudi; exact venue per batch)",
+      "address": "",
+      "maps_url": "",
+      "distance": "In city",
+      "organizer": "PT Mairodi Mandiri Sejahtera (pelatihan-indonesia.id)",
+      "organizer_url": "https://pelatihan-indonesia.id/?p=4108",
+      "co_organizers": "",
+      "audience": "K3 managers/staff, HSE, plant and maintenance managers",
+      "crowd": "Class of company employees",
+      "speakers": "",
+      "price": "Rp 8.500.000 regular / Rp 8.250.000 early bird / Rp 7.950.000 for 3+ from one company",
+      "price_flag": true,
+      "access": "open",
+      "access_note": "Anyone can register and pay; several batches in December.",
+      "book_url": "https://pelatihan-indonesia.id/registrasi/",
+      "contact": "WA Dinda 0813-1277-7608, Hana 0821-2943-8690",
+      "links": [
+        {
+          "label": "Training page",
+          "url": "https://pelatihan-indonesia.id/?p=4108"
+        }
+      ],
+      "why": "Factory-side managers (secondary buyers) but expensive and not a fit for the offer.",
+      "verified": true,
+      "verified_note": "Dates, price and contacts from the provider page; exact hotel per batch unconfirmed."
+    }
+  ]
+}
